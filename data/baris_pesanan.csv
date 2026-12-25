@@ -1,0 +1,3847 @@
+tanggal,pelanggan,kode,jumlah,sebab,tunda_hari,tepat
+2026-05-25,Tani Jaya Mekar,TR09,1,tepat,0,1
+2026-05-25,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-05-25,Tani Jaya Mekar,TR14,2,tepat,0,1
+2026-05-25,Tani Jaya Mekar,TR15,1,tepat,0,1
+2026-05-25,Gula Timur Lestari,TR17,1,tepat,0,1
+2026-05-25,Gula Timur Lestari,TF03,2,salah kirim,2,0
+2026-05-25,Tani Jaya Mekar,TF05,5,tepat,0,1
+2026-05-25,Pembeli tanpa kontrak,TF07,5,tepat,0,1
+2026-05-25,Tani Jaya Mekar,TF08,2,tepat,0,1
+2026-05-25,Gula Timur Lestari,TF09,1,tepat,0,1
+2026-05-25,Tani Jaya Mekar,TF10,1,tepat,0,1
+2026-05-25,Pembeli tanpa kontrak,TF11,3,tepat,0,1
+2026-05-25,Pembeli tanpa kontrak,TF13,2,tepat,0,1
+2026-05-25,Pembeli tanpa kontrak,TF15,4,tepat,0,1
+2026-05-25,Pembeli tanpa kontrak,TF16,2,tepat,0,1
+2026-05-25,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-05-25,Gula Timur Lestari,TK13,1,tepat,0,1
+2026-05-25,Gula Timur Lestari,TH02,1,tepat,0,1
+2026-05-25,Tani Jaya Mekar,TH06,1,tepat,0,1
+2026-05-25,Pembeli tanpa kontrak,FR09,4,tepat,0,1
+2026-05-25,Gudang Rantai Dingin Utama,FR14,2,tepat,0,1
+2026-05-25,Menara Sinyal Nusa,GF01,7,tepat,0,1
+2026-05-25,Pembeli tanpa kontrak,GF07,4,stok hantu,5,0
+2026-05-25,Pembeli tanpa kontrak,GF13,2,stok hantu,6,0
+2026-05-25,Pembeli tanpa kontrak,GF15,2,tepat,0,1
+2026-05-25,Menara Sinyal Nusa,GF17,1,tepat,0,1
+2026-05-25,Pembeli tanpa kontrak,GA02,2,tepat,0,1
+2026-05-26,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-05-26,Tani Jaya Mekar,TR11,1,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,TR14,2,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,TF02,1,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,TF07,1,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,TF09,3,tepat,0,1
+2026-05-26,Tani Jaya Mekar,TF10,2,tepat,0,1
+2026-05-26,Gula Timur Lestari,TF12,1,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,TF14,1,tepat,0,1
+2026-05-26,Gula Timur Lestari,TF16,2,tepat,0,1
+2026-05-26,Gula Timur Lestari,TF18,2,tepat,0,1
+2026-05-26,Gula Timur Lestari,TK13,3,stok habis,17,0
+2026-05-26,Gula Timur Lestari,TH06,6,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,FR02,1,tepat,0,1
+2026-05-26,Gudang Rantai Dingin Utama,FR18,1,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,GF06,2,tepat,0,1
+2026-05-26,Menara Sinyal Nusa,GF07,2,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,GF08,2,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,GF11,2,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-05-26,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-05-26,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-05-27,Tani Jaya Mekar,TR02,1,tepat,0,1
+2026-05-27,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-05-27,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-05-27,Pembeli tanpa kontrak,TR10,2,tepat,0,1
+2026-05-27,Gula Timur Lestari,TR11,1,tepat,0,1
+2026-05-27,Pembeli tanpa kontrak,TR19,3,tepat,0,1
+2026-05-27,Gula Timur Lestari,TF02,5,tepat,0,1
+2026-05-27,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-05-27,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-05-27,Gula Timur Lestari,TF09,2,tepat,0,1
+2026-05-27,Gula Timur Lestari,TF10,6,tepat,0,1
+2026-05-27,Gula Timur Lestari,TF11,2,tepat,0,1
+2026-05-27,Tani Jaya Mekar,TF14,6,tepat,0,1
+2026-05-27,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-05-27,Gula Timur Lestari,TF17,1,tepat,0,1
+2026-05-27,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-05-27,Gula Timur Lestari,TH06,1,tepat,0,1
+2026-05-27,Gudang Rantai Dingin Utama,FR04,3,stok habis,8,0
+2026-05-27,Kertas Brantas,FR05,1,tepat,0,1
+2026-05-27,Pembeli tanpa kontrak,FR06,2,tepat,0,1
+2026-05-27,Pembeli tanpa kontrak,FR17,3,tepat,0,1
+2026-05-27,Pembeli tanpa kontrak,FB09,3,tepat,0,1
+2026-05-27,Kertas Brantas,FB14,1,tepat,0,1
+2026-05-27,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-05-27,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-05-27,Pembeli tanpa kontrak,GF08,2,tepat,0,1
+2026-05-27,Pembeli tanpa kontrak,GF11,3,tepat,0,1
+2026-05-27,Menara Sinyal Nusa,GF14,2,tepat,0,1
+2026-05-27,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-05-27,Menara Sinyal Nusa,GF17,9,tepat,0,1
+2026-05-27,Menara Sinyal Nusa,GF18,3,tepat,0,1
+2026-05-28,Tani Jaya Mekar,TR06,1,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,TR08,1,salah kirim,2,1
+2026-05-28,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-05-28,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-05-28,Gula Timur Lestari,TR12,1,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-05-28,Gula Timur Lestari,TF09,10,tepat,0,1
+2026-05-28,Tani Jaya Mekar,TF10,3,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,TF13,1,salah kirim,2,1
+2026-05-28,Tani Jaya Mekar,TF14,2,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-05-28,Gula Timur Lestari,TF17,2,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,TH05,2,tepat,0,1
+2026-05-28,Tani Jaya Mekar,TH08,1,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,FR04,3,stok habis,11,0
+2026-05-28,Kertas Brantas,FR05,1,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,FR14,3,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-05-28,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,GF05,3,stok habis,8,0
+2026-05-28,Menara Sinyal Nusa,GF06,4,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,GF08,3,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,GF09,7,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,GF14,5,tepat,0,1
+2026-05-28,Menara Sinyal Nusa,GF16,4,tepat,0,1
+2026-05-28,Pembeli tanpa kontrak,GF17,4,tepat,0,1
+2026-05-29,Gula Timur Lestari,TR04,2,tepat,0,1
+2026-05-29,Tani Jaya Mekar,TR09,1,tepat,0,1
+2026-05-29,Tani Jaya Mekar,TR11,3,tepat,0,1
+2026-05-29,Tani Jaya Mekar,TR12,2,tepat,0,1
+2026-05-29,Gula Timur Lestari,TR15,2,tepat,0,1
+2026-05-29,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-05-29,Tani Jaya Mekar,TF01,1,tepat,0,1
+2026-05-29,Pembeli tanpa kontrak,TF05,2,tepat,0,1
+2026-05-29,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-05-29,Tani Jaya Mekar,TF07,2,tepat,0,1
+2026-05-29,Tani Jaya Mekar,TF08,4,tepat,0,1
+2026-05-29,Gula Timur Lestari,TF09,4,tepat,0,1
+2026-05-29,Tani Jaya Mekar,TH06,3,stok habis,10,0
+2026-05-29,Gula Timur Lestari,TH08,1,tepat,0,1
+2026-05-29,Gula Timur Lestari,TH12,1,tepat,0,1
+2026-05-29,Kertas Brantas,FR13,2,tepat,0,1
+2026-05-29,Pembeli tanpa kontrak,FB11,1,tepat,0,1
+2026-05-29,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-05-29,Menara Sinyal Nusa,GF09,1,tepat,0,1
+2026-05-29,Pembeli tanpa kontrak,GF11,2,tepat,0,1
+2026-05-30,Tani Jaya Mekar,TR02,2,tepat,0,1
+2026-05-30,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-05-30,Pembeli tanpa kontrak,TR07,9,tepat,0,1
+2026-05-30,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-05-30,Gula Timur Lestari,TR14,2,tepat,0,1
+2026-05-30,Gula Timur Lestari,TR15,5,tepat,0,1
+2026-05-30,Tani Jaya Mekar,TR16,2,tepat,0,1
+2026-05-30,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-05-30,Tani Jaya Mekar,TR20,2,tepat,0,1
+2026-05-30,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-05-30,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-05-30,Gula Timur Lestari,TF06,3,tepat,0,1
+2026-05-30,Gula Timur Lestari,TF07,1,tepat,0,1
+2026-05-30,Tani Jaya Mekar,TF08,1,stok hantu,6,0
+2026-05-30,Tani Jaya Mekar,TF09,2,tepat,0,1
+2026-05-30,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-05-30,Gula Timur Lestari,TF15,7,tepat,0,1
+2026-05-30,Gula Timur Lestari,TF17,4,tepat,0,1
+2026-05-30,Gula Timur Lestari,TF18,3,tepat,0,1
+2026-05-30,Tani Jaya Mekar,TH14,1,tepat,0,1
+2026-05-30,Gudang Rantai Dingin Utama,FR02,3,tepat,0,1
+2026-05-30,Pembeli tanpa kontrak,FR09,1,tepat,0,1
+2026-05-30,Kertas Brantas,FB10,2,tepat,0,1
+2026-05-30,Pembeli tanpa kontrak,GF01,2,tepat,0,1
+2026-05-30,Menara Sinyal Nusa,GF06,1,tepat,0,1
+2026-05-30,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-05-30,Pembeli tanpa kontrak,GF17,1,tepat,0,1
+2026-05-30,Pembeli tanpa kontrak,GF18,3,tepat,0,1
+2026-05-30,Pembeli tanpa kontrak,GA02,2,tepat,0,1
+2026-06-01,Tani Jaya Mekar,TR07,7,salah kirim,2,0
+2026-06-01,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-06-01,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-06-01,Pembeli tanpa kontrak,TR16,6,tepat,0,1
+2026-06-01,Tani Jaya Mekar,TR20,3,tepat,0,1
+2026-06-01,Tani Jaya Mekar,TF02,3,tepat,0,1
+2026-06-01,Gula Timur Lestari,TF03,5,tepat,0,1
+2026-06-01,Tani Jaya Mekar,TF04,10,tepat,0,1
+2026-06-01,Gula Timur Lestari,TF09,1,tepat,0,1
+2026-06-01,Gula Timur Lestari,TF10,1,tepat,0,1
+2026-06-01,Tani Jaya Mekar,TF12,1,tepat,0,1
+2026-06-01,Gula Timur Lestari,TF15,2,tepat,0,1
+2026-06-01,Tani Jaya Mekar,TF16,4,tepat,0,1
+2026-06-01,Pembeli tanpa kontrak,TF17,1,tepat,0,1
+2026-06-01,Pembeli tanpa kontrak,TH02,1,salah rak,5,0
+2026-06-01,Tani Jaya Mekar,TH06,1,stok habis,9,0
+2026-06-01,Pembeli tanpa kontrak,FR02,2,tepat,0,1
+2026-06-01,Gudang Rantai Dingin Utama,FR18,2,tepat,0,1
+2026-06-01,Kertas Brantas,FB09,1,tepat,0,1
+2026-06-01,Kertas Brantas,FB10,1,tepat,0,1
+2026-06-01,Menara Sinyal Nusa,GF02,3,tepat,0,1
+2026-06-01,Pembeli tanpa kontrak,GF06,1,tepat,0,1
+2026-06-01,Pembeli tanpa kontrak,GF08,3,tepat,0,1
+2026-06-01,Pembeli tanpa kontrak,GF09,1,tepat,0,1
+2026-06-01,Menara Sinyal Nusa,GF13,1,tepat,0,1
+2026-06-01,Menara Sinyal Nusa,GF14,3,tepat,0,1
+2026-06-01,Menara Sinyal Nusa,GF18,4,tepat,0,1
+2026-06-02,Pembeli tanpa kontrak,TR04,2,tepat,0,1
+2026-06-02,Pembeli tanpa kontrak,TR07,2,stok habis,6,0
+2026-06-02,Gula Timur Lestari,TR10,5,tepat,0,1
+2026-06-02,Pembeli tanpa kontrak,TR16,1,tepat,0,1
+2026-06-02,Tani Jaya Mekar,TF04,6,tepat,0,1
+2026-06-02,Tani Jaya Mekar,TF05,3,tepat,0,1
+2026-06-02,Gula Timur Lestari,TF07,1,tepat,0,1
+2026-06-02,Tani Jaya Mekar,TF10,3,tepat,0,1
+2026-06-02,Tani Jaya Mekar,TF14,1,tepat,0,1
+2026-06-02,Pembeli tanpa kontrak,TF15,4,tepat,0,1
+2026-06-02,Gula Timur Lestari,TF17,1,tepat,0,1
+2026-06-02,Tani Jaya Mekar,TF18,2,tepat,0,1
+2026-06-02,Gula Timur Lestari,TH03,6,tepat,0,1
+2026-06-02,Tani Jaya Mekar,TH04,4,stok habis,8,0
+2026-06-02,Pembeli tanpa kontrak,FR02,1,tepat,0,1
+2026-06-02,Kertas Brantas,FR16,1,tepat,0,1
+2026-06-02,Pembeli tanpa kontrak,FB04,2,tepat,0,1
+2026-06-02,Pembeli tanpa kontrak,GF01,3,tepat,0,1
+2026-06-02,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-06-02,Pembeli tanpa kontrak,GF08,3,tepat,0,1
+2026-06-02,Pembeli tanpa kontrak,GF11,2,tepat,0,1
+2026-06-02,Menara Sinyal Nusa,GF13,2,tepat,0,1
+2026-06-02,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-06-02,Pembeli tanpa kontrak,GF17,3,tepat,0,1
+2026-06-03,Gula Timur Lestari,TR02,3,tepat,0,1
+2026-06-03,Gula Timur Lestari,TR08,2,tepat,0,1
+2026-06-03,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,TR10,3,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,TR12,2,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,TR16,3,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,TF01,1,tepat,0,1
+2026-06-03,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-06-03,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-06-03,Gula Timur Lestari,TF06,3,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,TF13,1,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,TF14,1,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,TF15,3,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,TF16,4,tepat,0,1
+2026-06-03,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-06-03,Gula Timur Lestari,TK05,1,tepat,0,1
+2026-06-03,Tani Jaya Mekar,TH02,2,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,TH12,3,tepat,0,1
+2026-06-03,Menara Sinyal Nusa,GF03,3,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-06-03,Menara Sinyal Nusa,GF07,1,stok hantu,7,0
+2026-06-03,Pembeli tanpa kontrak,GF11,2,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,GF15,5,tepat,0,1
+2026-06-03,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-06-04,Gula Timur Lestari,TR04,2,tepat,0,1
+2026-06-04,Tani Jaya Mekar,TR07,3,stok habis,5,0
+2026-06-04,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,TR11,1,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,TR15,1,tepat,0,1
+2026-06-04,Gula Timur Lestari,TR16,2,tepat,0,1
+2026-06-04,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-06-04,Tani Jaya Mekar,TF02,4,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,TF05,1,tepat,0,1
+2026-06-04,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,TF09,2,tepat,0,1
+2026-06-04,Tani Jaya Mekar,TF10,1,tepat,0,1
+2026-06-04,Gula Timur Lestari,TF14,1,tepat,0,1
+2026-06-04,Tani Jaya Mekar,TF16,4,tepat,0,1
+2026-06-04,Tani Jaya Mekar,TF17,1,tepat,0,1
+2026-06-04,Tani Jaya Mekar,TH05,3,tepat,0,1
+2026-06-04,Tani Jaya Mekar,TH12,1,tepat,0,1
+2026-06-04,Gudang Rantai Dingin Utama,FR01,4,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,FR02,1,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,FR06,3,stok habis,13,0
+2026-06-04,Gudang Rantai Dingin Utama,FR17,5,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,FR19,2,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,GF05,3,tepat,0,1
+2026-06-04,Menara Sinyal Nusa,GF08,1,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,GF10,1,tepat,0,1
+2026-06-04,Menara Sinyal Nusa,GF12,2,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,GF13,2,tepat,0,1
+2026-06-04,Menara Sinyal Nusa,GF15,1,salah kirim,2,0
+2026-06-04,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,GF17,6,tepat,0,1
+2026-06-04,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-06-04,Menara Sinyal Nusa,GA05,1,tepat,0,1
+2026-06-05,Tani Jaya Mekar,TR06,2,tepat,0,1
+2026-06-05,Tani Jaya Mekar,TR08,2,tepat,0,1
+2026-06-05,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-06-05,Pembeli tanpa kontrak,TR11,4,tepat,0,1
+2026-06-05,Gula Timur Lestari,TR17,1,tepat,0,1
+2026-06-05,Tani Jaya Mekar,TR20,2,tepat,0,1
+2026-06-05,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-06-05,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-06-05,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-06-05,Pembeli tanpa kontrak,TF08,3,stok hantu,5,0
+2026-06-05,Tani Jaya Mekar,TF09,5,tepat,0,1
+2026-06-05,Gula Timur Lestari,TF10,1,tepat,0,1
+2026-06-05,Pembeli tanpa kontrak,TF12,1,tepat,0,1
+2026-06-05,Tani Jaya Mekar,TF13,4,tepat,0,1
+2026-06-05,Gula Timur Lestari,TF14,1,tepat,0,1
+2026-06-05,Gula Timur Lestari,TF17,1,tepat,0,1
+2026-06-05,Pembeli tanpa kontrak,TF18,1,tepat,0,1
+2026-06-05,Pembeli tanpa kontrak,TK13,1,tepat,0,1
+2026-06-05,Kertas Brantas,FR02,1,tepat,0,1
+2026-06-05,Kertas Brantas,FR06,3,stok habis,15,0
+2026-06-05,Gudang Rantai Dingin Utama,FR10,2,tepat,0,1
+2026-06-05,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-06-05,Pembeli tanpa kontrak,GF05,5,tepat,0,1
+2026-06-05,Pembeli tanpa kontrak,GF06,3,tepat,0,1
+2026-06-05,Menara Sinyal Nusa,GF09,2,tepat,0,1
+2026-06-05,Pembeli tanpa kontrak,GF13,4,tepat,0,1
+2026-06-05,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-06-05,Menara Sinyal Nusa,GF17,1,tepat,0,1
+2026-06-06,Tani Jaya Mekar,TR07,3,stok habis,5,0
+2026-06-06,Tani Jaya Mekar,TR09,1,tepat,0,1
+2026-06-06,Tani Jaya Mekar,TR19,2,tepat,0,1
+2026-06-06,Pembeli tanpa kontrak,TF09,1,tepat,0,1
+2026-06-06,Pembeli tanpa kontrak,TF10,3,tepat,0,1
+2026-06-06,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-06-06,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-06-06,Tani Jaya Mekar,TF14,2,tepat,0,1
+2026-06-06,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-06-06,Tani Jaya Mekar,TF18,1,tepat,0,1
+2026-06-06,Tani Jaya Mekar,TK15,1,tepat,0,1
+2026-06-06,Pembeli tanpa kontrak,TH01,4,stok habis,11,0
+2026-06-06,Tani Jaya Mekar,TH06,3,stok habis,11,0
+2026-06-06,Tani Jaya Mekar,TH12,7,stok habis,12,0
+2026-06-06,Pembeli tanpa kontrak,TH14,3,tepat,0,1
+2026-06-06,Kertas Brantas,FB04,1,tepat,0,1
+2026-06-06,Gudang Rantai Dingin Utama,FB05,3,tepat,0,1
+2026-06-06,Pembeli tanpa kontrak,FB08,1,tepat,0,1
+2026-06-06,Pembeli tanpa kontrak,GF01,5,tepat,0,1
+2026-06-06,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-06-06,Menara Sinyal Nusa,GF08,2,tepat,0,1
+2026-06-06,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-06-06,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-06-08,Tani Jaya Mekar,TR06,1,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-06-08,Gula Timur Lestari,TR15,4,tepat,0,1
+2026-06-08,Tani Jaya Mekar,TR16,3,tepat,0,1
+2026-06-08,Gula Timur Lestari,TR17,3,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,TR19,3,tepat,0,1
+2026-06-08,Tani Jaya Mekar,TR20,2,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,TF02,2,tepat,0,1
+2026-06-08,Gula Timur Lestari,TF04,1,tepat,0,1
+2026-06-08,Gula Timur Lestari,TF05,3,tepat,0,1
+2026-06-08,Gula Timur Lestari,TF06,2,tepat,0,1
+2026-06-08,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,TF09,1,tepat,0,1
+2026-06-08,Gula Timur Lestari,TF12,2,tepat,0,1
+2026-06-08,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-06-08,Tani Jaya Mekar,TF18,2,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,TH02,3,tepat,0,1
+2026-06-08,Gudang Rantai Dingin Utama,FR02,1,tepat,0,1
+2026-06-08,Gudang Rantai Dingin Utama,FR04,1,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,FR09,1,tepat,0,1
+2026-06-08,Gudang Rantai Dingin Utama,FR16,1,tepat,0,1
+2026-06-08,Kertas Brantas,FR19,3,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,GF01,6,tepat,0,1
+2026-06-08,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,GF04,1,tepat,0,1
+2026-06-08,Menara Sinyal Nusa,GF07,1,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,GF09,1,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,GF12,1,tepat,0,1
+2026-06-08,Menara Sinyal Nusa,GF13,1,tepat,0,1
+2026-06-08,Menara Sinyal Nusa,GF16,3,tepat,0,1
+2026-06-08,Pembeli tanpa kontrak,GF17,3,tepat,0,1
+2026-06-08,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-06-08,Menara Sinyal Nusa,GA12,1,tepat,0,1
+2026-06-09,Gula Timur Lestari,TR04,1,tepat,0,1
+2026-06-09,Tani Jaya Mekar,TR07,3,stok habis,5,0
+2026-06-09,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-06-09,Gula Timur Lestari,TR15,2,tepat,0,1
+2026-06-09,Pembeli tanpa kontrak,TR16,2,tepat,0,1
+2026-06-09,Gula Timur Lestari,TR19,4,tepat,0,1
+2026-06-09,Tani Jaya Mekar,TF01,1,tepat,0,1
+2026-06-09,Pembeli tanpa kontrak,TF02,1,salah kirim,2,1
+2026-06-09,Gula Timur Lestari,TF03,3,tepat,0,1
+2026-06-09,Pembeli tanpa kontrak,TF04,5,tepat,0,1
+2026-06-09,Tani Jaya Mekar,TF08,1,tepat,0,1
+2026-06-09,Gula Timur Lestari,TF10,3,tepat,0,1
+2026-06-09,Tani Jaya Mekar,TF15,3,tepat,0,1
+2026-06-09,Pembeli tanpa kontrak,TH12,1,tepat,0,1
+2026-06-09,Tani Jaya Mekar,TH14,1,tepat,0,1
+2026-06-09,Pembeli tanpa kontrak,FR19,2,tepat,0,1
+2026-06-09,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-06-09,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-06-09,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-06-09,Pembeli tanpa kontrak,GF06,6,tepat,0,1
+2026-06-09,Menara Sinyal Nusa,GF07,1,tepat,0,1
+2026-06-09,Menara Sinyal Nusa,GF12,2,tepat,0,1
+2026-06-09,Menara Sinyal Nusa,GF13,2,tepat,0,1
+2026-06-09,Menara Sinyal Nusa,GF14,2,tepat,0,1
+2026-06-09,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-06-09,Menara Sinyal Nusa,GF18,3,tepat,0,1
+2026-06-10,Tani Jaya Mekar,TR10,5,tepat,0,1
+2026-06-10,Gula Timur Lestari,TR12,1,tepat,0,1
+2026-06-10,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-06-10,Pembeli tanpa kontrak,TF04,1,tepat,0,1
+2026-06-10,Pembeli tanpa kontrak,TF05,1,tepat,0,1
+2026-06-10,Gula Timur Lestari,TF06,2,tepat,0,1
+2026-06-10,Tani Jaya Mekar,TF09,2,tepat,0,1
+2026-06-10,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-06-10,Tani Jaya Mekar,TF14,3,tepat,0,1
+2026-06-10,Tani Jaya Mekar,TF15,4,tepat,0,1
+2026-06-10,Gula Timur Lestari,TF18,2,tepat,0,1
+2026-06-10,Tani Jaya Mekar,TH02,2,tepat,0,1
+2026-06-10,Kertas Brantas,FR01,1,tepat,0,1
+2026-06-10,Pembeli tanpa kontrak,FR06,1,tepat,0,1
+2026-06-10,Kertas Brantas,FB11,1,tepat,0,1
+2026-06-10,Gudang Rantai Dingin Utama,FB14,3,tepat,0,1
+2026-06-10,Pembeli tanpa kontrak,GF01,2,tepat,0,1
+2026-06-10,Pembeli tanpa kontrak,GF06,2,stok habis,6,0
+2026-06-10,Pembeli tanpa kontrak,GF09,5,stok hantu,5,0
+2026-06-10,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-06-10,Menara Sinyal Nusa,GF12,3,tepat,0,1
+2026-06-10,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-06-10,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-06-11,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-06-11,Gula Timur Lestari,TR11,1,tepat,0,1
+2026-06-11,Gula Timur Lestari,TR12,5,tepat,0,1
+2026-06-11,Pembeli tanpa kontrak,TR14,1,tepat,0,1
+2026-06-11,Pembeli tanpa kontrak,TF01,2,tepat,0,1
+2026-06-11,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-06-11,Pembeli tanpa kontrak,TF04,4,tepat,0,1
+2026-06-11,Tani Jaya Mekar,TF07,2,tepat,0,1
+2026-06-11,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-06-11,Gula Timur Lestari,TF13,2,tepat,0,1
+2026-06-11,Gula Timur Lestari,TF14,5,tepat,0,1
+2026-06-11,Gula Timur Lestari,TF15,2,tepat,0,1
+2026-06-11,Gula Timur Lestari,TF17,3,tepat,0,1
+2026-06-11,Gula Timur Lestari,TH02,2,tepat,0,1
+2026-06-11,Tani Jaya Mekar,TH05,1,tepat,0,1
+2026-06-11,Tani Jaya Mekar,TH09,3,salah rak,2,0
+2026-06-11,Gudang Rantai Dingin Utama,FR02,1,tepat,0,1
+2026-06-11,Pembeli tanpa kontrak,FR09,1,tepat,0,1
+2026-06-11,Kertas Brantas,FR13,1,tepat,0,1
+2026-06-11,Gudang Rantai Dingin Utama,FB08,2,tepat,0,1
+2026-06-11,Pembeli tanpa kontrak,GF02,6,tepat,0,1
+2026-06-11,Pembeli tanpa kontrak,GF12,1,tepat,0,1
+2026-06-11,Pembeli tanpa kontrak,GF16,2,tepat,0,1
+2026-06-12,Tani Jaya Mekar,TR07,2,tepat,0,1
+2026-06-12,Gula Timur Lestari,TR08,3,tepat,0,1
+2026-06-12,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-06-12,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-06-12,Tani Jaya Mekar,TR12,2,tepat,0,1
+2026-06-12,Pembeli tanpa kontrak,TR14,2,tepat,0,1
+2026-06-12,Tani Jaya Mekar,TR15,1,tepat,0,1
+2026-06-12,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-06-12,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-06-12,Pembeli tanpa kontrak,TF02,1,tepat,0,1
+2026-06-12,Gula Timur Lestari,TF04,2,tepat,0,1
+2026-06-12,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-06-12,Pembeli tanpa kontrak,TF09,1,tepat,0,1
+2026-06-12,Gula Timur Lestari,TF10,1,tepat,0,1
+2026-06-12,Pembeli tanpa kontrak,TF11,3,tepat,0,1
+2026-06-12,Pembeli tanpa kontrak,TF14,4,tepat,0,1
+2026-06-12,Gula Timur Lestari,TF18,2,tepat,0,1
+2026-06-12,Tani Jaya Mekar,TH03,3,tepat,0,1
+2026-06-12,Gudang Rantai Dingin Utama,FR04,1,tepat,0,1
+2026-06-12,Gudang Rantai Dingin Utama,FR14,1,tepat,0,1
+2026-06-12,Pembeli tanpa kontrak,FB03,2,tepat,0,1
+2026-06-12,Pembeli tanpa kontrak,GF17,1,tepat,0,1
+2026-06-12,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-06-13,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-06-13,Pembeli tanpa kontrak,TR07,1,tepat,0,1
+2026-06-13,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-06-13,Pembeli tanpa kontrak,TR12,1,tepat,0,1
+2026-06-13,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-06-13,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-06-13,Tani Jaya Mekar,TF03,1,tepat,0,1
+2026-06-13,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-06-13,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-06-13,Gula Timur Lestari,TF09,3,tepat,0,1
+2026-06-13,Tani Jaya Mekar,TF10,1,tepat,0,1
+2026-06-13,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-06-13,Gula Timur Lestari,TF14,2,tepat,0,1
+2026-06-13,Tani Jaya Mekar,TF18,1,tepat,0,1
+2026-06-13,Pembeli tanpa kontrak,TH05,1,tepat,0,1
+2026-06-13,Gula Timur Lestari,TH07,2,tepat,0,1
+2026-06-13,Gula Timur Lestari,TH09,1,tepat,0,1
+2026-06-13,Tani Jaya Mekar,TH13,7,stok habis,15,0
+2026-06-13,Kertas Brantas,FR01,1,tepat,0,1
+2026-06-13,Gudang Rantai Dingin Utama,FR09,3,stok habis,12,0
+2026-06-13,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-06-13,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-06-13,Pembeli tanpa kontrak,GF16,2,tepat,0,1
+2026-06-13,Pembeli tanpa kontrak,GF17,2,stok hantu,7,0
+2026-06-15,Gula Timur Lestari,TR07,2,tepat,0,1
+2026-06-15,Tani Jaya Mekar,TR08,3,tepat,0,1
+2026-06-15,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-06-15,Gula Timur Lestari,TR10,2,tepat,0,1
+2026-06-15,Pembeli tanpa kontrak,TR15,3,tepat,0,1
+2026-06-15,Tani Jaya Mekar,TR19,3,tepat,0,1
+2026-06-15,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-06-15,Gula Timur Lestari,TF01,1,tepat,0,1
+2026-06-15,Pembeli tanpa kontrak,TF04,1,tepat,0,1
+2026-06-15,Tani Jaya Mekar,TF08,1,tepat,0,1
+2026-06-15,Gula Timur Lestari,TF09,4,tepat,0,1
+2026-06-15,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-06-15,Pembeli tanpa kontrak,TF13,2,tepat,0,1
+2026-06-15,Gula Timur Lestari,TF15,2,tepat,0,1
+2026-06-15,Pembeli tanpa kontrak,TH02,1,tepat,0,1
+2026-06-15,Tani Jaya Mekar,TH04,1,tepat,0,1
+2026-06-15,Tani Jaya Mekar,TH05,5,tepat,0,1
+2026-06-15,Tani Jaya Mekar,TH12,1,tepat,0,1
+2026-06-15,Gudang Rantai Dingin Utama,FR02,1,tepat,0,1
+2026-06-15,Pembeli tanpa kontrak,FR04,2,tepat,0,1
+2026-06-15,Gudang Rantai Dingin Utama,FR14,3,tepat,0,1
+2026-06-15,Kertas Brantas,FR20,2,tepat,0,1
+2026-06-15,Gudang Rantai Dingin Utama,FB05,4,stok habis,8,0
+2026-06-15,Gudang Rantai Dingin Utama,FB08,2,tepat,0,1
+2026-06-15,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-06-15,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-06-15,Pembeli tanpa kontrak,GA02,1,stok habis,14,0
+2026-06-15,Pembeli tanpa kontrak,GA09,1,salah kirim,2,1
+2026-06-16,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-06-16,Gula Timur Lestari,TR12,2,tepat,0,1
+2026-06-16,Pembeli tanpa kontrak,TR19,2,tepat,0,1
+2026-06-16,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-06-16,Pembeli tanpa kontrak,TF04,1,tepat,0,1
+2026-06-16,Pembeli tanpa kontrak,TF05,1,tepat,0,1
+2026-06-16,Tani Jaya Mekar,TF06,2,tepat,0,1
+2026-06-16,Pembeli tanpa kontrak,TF09,4,tepat,0,1
+2026-06-16,Gula Timur Lestari,TF10,3,tepat,0,1
+2026-06-16,Gula Timur Lestari,TF15,3,tepat,0,1
+2026-06-16,Tani Jaya Mekar,TF17,3,tepat,0,1
+2026-06-16,Tani Jaya Mekar,TF18,6,tepat,0,1
+2026-06-16,Tani Jaya Mekar,TK13,3,stok habis,12,0
+2026-06-16,Gula Timur Lestari,TH03,2,tepat,0,1
+2026-06-16,Tani Jaya Mekar,TH06,2,stok habis,12,0
+2026-06-16,Gula Timur Lestari,TH12,1,tepat,0,1
+2026-06-16,Pembeli tanpa kontrak,FR02,1,tepat,0,1
+2026-06-16,Gudang Rantai Dingin Utama,FR09,1,stok habis,18,0
+2026-06-16,Gudang Rantai Dingin Utama,FR15,1,tepat,0,1
+2026-06-16,Gudang Rantai Dingin Utama,FB04,2,tepat,0,1
+2026-06-16,Pembeli tanpa kontrak,GF01,2,tepat,0,1
+2026-06-16,Menara Sinyal Nusa,GF13,1,tepat,0,1
+2026-06-16,Pembeli tanpa kontrak,GF15,3,tepat,0,1
+2026-06-16,Menara Sinyal Nusa,GF17,1,stok hantu,8,0
+2026-06-16,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-06-17,Tani Jaya Mekar,TR02,5,tepat,0,1
+2026-06-17,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-06-17,Tani Jaya Mekar,TR07,3,tepat,0,1
+2026-06-17,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-06-17,Tani Jaya Mekar,TR11,1,tepat,0,1
+2026-06-17,Tani Jaya Mekar,TR15,2,tepat,0,1
+2026-06-17,Tani Jaya Mekar,TR16,1,tepat,0,1
+2026-06-17,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-06-17,Pembeli tanpa kontrak,TF01,5,tepat,0,1
+2026-06-17,Pembeli tanpa kontrak,TF02,1,tepat,0,1
+2026-06-17,Tani Jaya Mekar,TF03,1,tepat,0,1
+2026-06-17,Gula Timur Lestari,TF04,1,tepat,0,1
+2026-06-17,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-06-17,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-06-17,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-06-17,Pembeli tanpa kontrak,TF11,1,tepat,0,1
+2026-06-17,Gula Timur Lestari,TF14,5,stok hantu,5,0
+2026-06-17,Tani Jaya Mekar,TH06,1,stok habis,12,0
+2026-06-17,Gula Timur Lestari,TH11,2,tepat,0,1
+2026-06-17,Kertas Brantas,FR01,1,stok habis,15,0
+2026-06-17,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-06-17,Menara Sinyal Nusa,GF07,3,tepat,0,1
+2026-06-17,Menara Sinyal Nusa,GF08,5,tepat,0,1
+2026-06-17,Pembeli tanpa kontrak,GF09,3,stok hantu,6,0
+2026-06-17,Menara Sinyal Nusa,GF11,2,tepat,0,1
+2026-06-17,Menara Sinyal Nusa,GF13,1,tepat,0,1
+2026-06-17,Pembeli tanpa kontrak,GF14,4,tepat,0,1
+2026-06-17,Menara Sinyal Nusa,GF16,1,tepat,0,1
+2026-06-18,Tani Jaya Mekar,TR02,2,tepat,0,1
+2026-06-18,Tani Jaya Mekar,TR08,2,tepat,0,1
+2026-06-18,Tani Jaya Mekar,TR09,2,salah kirim,2,0
+2026-06-18,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-06-18,Pembeli tanpa kontrak,TR11,1,tepat,0,1
+2026-06-18,Tani Jaya Mekar,TR12,2,tepat,0,1
+2026-06-18,Gula Timur Lestari,TR15,1,tepat,0,1
+2026-06-18,Pembeli tanpa kontrak,TF01,1,tepat,0,1
+2026-06-18,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-06-18,Gula Timur Lestari,TF03,4,tepat,0,1
+2026-06-18,Pembeli tanpa kontrak,TF08,2,tepat,0,1
+2026-06-18,Gula Timur Lestari,TF09,3,tepat,0,1
+2026-06-18,Gula Timur Lestari,TF12,3,tepat,0,1
+2026-06-18,Gula Timur Lestari,TF14,1,tepat,0,1
+2026-06-18,Pembeli tanpa kontrak,TH06,3,stok habis,13,0
+2026-06-18,Menara Sinyal Nusa,GF01,2,tepat,0,1
+2026-06-18,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-06-18,Menara Sinyal Nusa,GF05,1,tepat,0,1
+2026-06-18,Pembeli tanpa kontrak,GF08,3,tepat,0,1
+2026-06-18,Menara Sinyal Nusa,GF11,2,tepat,0,1
+2026-06-18,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-06-19,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-06-19,Tani Jaya Mekar,TR15,3,tepat,0,1
+2026-06-19,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-06-19,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-06-19,Pembeli tanpa kontrak,TF09,2,tepat,0,1
+2026-06-19,Gula Timur Lestari,TF10,2,tepat,0,1
+2026-06-19,Pembeli tanpa kontrak,TF13,7,tepat,0,1
+2026-06-19,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-06-19,Tani Jaya Mekar,TF17,1,tepat,0,1
+2026-06-19,Pembeli tanpa kontrak,TF18,3,tepat,0,1
+2026-06-19,Tani Jaya Mekar,TK09,1,tepat,0,1
+2026-06-19,Pembeli tanpa kontrak,TK15,3,tepat,0,1
+2026-06-19,Kertas Brantas,FR01,2,stok habis,13,0
+2026-06-19,Pembeli tanpa kontrak,FR05,2,tepat,0,1
+2026-06-19,Pembeli tanpa kontrak,FR16,4,tepat,0,1
+2026-06-19,Pembeli tanpa kontrak,FR17,2,tepat,0,1
+2026-06-19,Kertas Brantas,FB09,1,tepat,0,1
+2026-06-19,Gudang Rantai Dingin Utama,FB14,2,stok habis,20,0
+2026-06-19,Menara Sinyal Nusa,GF01,3,tepat,0,1
+2026-06-19,Menara Sinyal Nusa,GF05,2,tepat,0,1
+2026-06-19,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-06-19,Menara Sinyal Nusa,GF16,1,tepat,0,1
+2026-06-19,Pembeli tanpa kontrak,GF17,1,stok hantu,8,0
+2026-06-19,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-06-20,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-06-20,Pembeli tanpa kontrak,TR10,2,tepat,0,1
+2026-06-20,Gula Timur Lestari,TR12,2,tepat,0,1
+2026-06-20,Pembeli tanpa kontrak,TR19,1,tepat,0,1
+2026-06-20,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-06-20,Gula Timur Lestari,TF01,1,tepat,0,1
+2026-06-20,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-06-20,Gula Timur Lestari,TF08,3,tepat,0,1
+2026-06-20,Pembeli tanpa kontrak,TF09,3,tepat,0,1
+2026-06-20,Gula Timur Lestari,TF10,2,tepat,0,1
+2026-06-20,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-06-20,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-06-20,Gula Timur Lestari,TF14,4,tepat,0,1
+2026-06-20,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-06-20,Tani Jaya Mekar,TF18,5,stok hantu,6,0
+2026-06-20,Pembeli tanpa kontrak,TH14,1,tepat,0,1
+2026-06-20,Kertas Brantas,FR04,2,tepat,0,1
+2026-06-20,Menara Sinyal Nusa,GF03,1,tepat,0,1
+2026-06-20,Menara Sinyal Nusa,GF05,2,tepat,0,1
+2026-06-20,Menara Sinyal Nusa,GF07,2,tepat,0,1
+2026-06-20,Menara Sinyal Nusa,GF15,2,tepat,0,1
+2026-06-20,Pembeli tanpa kontrak,GF18,1,tepat,0,1
+2026-06-22,Tani Jaya Mekar,TR06,1,tepat,0,1
+2026-06-22,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-06-22,Pembeli tanpa kontrak,TR16,2,tepat,0,1
+2026-06-22,Pembeli tanpa kontrak,TR17,2,tepat,0,1
+2026-06-22,Tani Jaya Mekar,TR19,2,tepat,0,1
+2026-06-22,Gula Timur Lestari,TF01,5,stok hantu,3,0
+2026-06-22,Pembeli tanpa kontrak,TF02,1,tepat,0,1
+2026-06-22,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-06-22,Tani Jaya Mekar,TF08,2,tepat,0,1
+2026-06-22,Pembeli tanpa kontrak,TF09,1,tepat,0,1
+2026-06-22,Tani Jaya Mekar,TF10,1,tepat,0,1
+2026-06-22,Gula Timur Lestari,TF11,2,tepat,0,1
+2026-06-22,Pembeli tanpa kontrak,TF14,1,tepat,0,1
+2026-06-22,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-06-22,Tani Jaya Mekar,TF16,2,tepat,0,1
+2026-06-22,Gula Timur Lestari,TF17,3,tepat,0,1
+2026-06-22,Pembeli tanpa kontrak,TK08,1,tepat,0,1
+2026-06-22,Gula Timur Lestari,TK09,2,tepat,0,1
+2026-06-22,Tani Jaya Mekar,TH06,2,stok habis,12,0
+2026-06-22,Kertas Brantas,FR09,3,stok habis,14,0
+2026-06-22,Kertas Brantas,FR17,1,tepat,0,1
+2026-06-22,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-06-22,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-06-22,Pembeli tanpa kontrak,GF13,2,tepat,0,1
+2026-06-22,Menara Sinyal Nusa,GF15,4,tepat,0,1
+2026-06-22,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-06-22,Menara Sinyal Nusa,GF17,4,tepat,0,1
+2026-06-22,Menara Sinyal Nusa,GF18,3,tepat,0,1
+2026-06-23,Pembeli tanpa kontrak,TR07,2,tepat,0,1
+2026-06-23,Tani Jaya Mekar,TR08,2,tepat,0,1
+2026-06-23,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-06-23,Tani Jaya Mekar,TR11,1,tepat,0,1
+2026-06-23,Tani Jaya Mekar,TR16,2,tepat,0,1
+2026-06-23,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-06-23,Pembeli tanpa kontrak,TR19,1,tepat,0,1
+2026-06-23,Gula Timur Lestari,TF03,1,tepat,0,1
+2026-06-23,Pembeli tanpa kontrak,TF04,5,tepat,0,1
+2026-06-23,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-06-23,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-06-23,Tani Jaya Mekar,TF16,1,tepat,0,1
+2026-06-23,Tani Jaya Mekar,TF17,2,tepat,0,1
+2026-06-23,Tani Jaya Mekar,TF18,2,tepat,0,1
+2026-06-23,Gula Timur Lestari,TK13,1,tepat,0,1
+2026-06-23,Tani Jaya Mekar,TH02,2,tepat,0,1
+2026-06-23,Kertas Brantas,FR17,2,tepat,0,1
+2026-06-23,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-06-23,Pembeli tanpa kontrak,GF02,2,tepat,0,1
+2026-06-23,Menara Sinyal Nusa,GF08,4,tepat,0,1
+2026-06-23,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-06-23,Pembeli tanpa kontrak,GF15,2,tepat,0,1
+2026-06-23,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-06-23,Pembeli tanpa kontrak,GF18,1,tepat,0,1
+2026-06-24,Pembeli tanpa kontrak,TR02,1,tepat,0,1
+2026-06-24,Gula Timur Lestari,TR04,2,tepat,0,1
+2026-06-24,Pembeli tanpa kontrak,TR08,4,tepat,0,1
+2026-06-24,Tani Jaya Mekar,TR17,1,tepat,0,1
+2026-06-24,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-06-24,Gula Timur Lestari,TF01,1,tepat,0,1
+2026-06-24,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-06-24,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-06-24,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-06-24,Pembeli tanpa kontrak,TF09,2,tepat,0,1
+2026-06-24,Gula Timur Lestari,TF10,1,tepat,0,1
+2026-06-24,Pembeli tanpa kontrak,TF11,3,tepat,0,1
+2026-06-24,Gula Timur Lestari,TF13,3,tepat,0,1
+2026-06-24,Pembeli tanpa kontrak,TF14,2,tepat,0,1
+2026-06-24,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-06-24,Tani Jaya Mekar,TF18,2,tepat,0,1
+2026-06-24,Gula Timur Lestari,TH03,1,tepat,0,1
+2026-06-24,Tani Jaya Mekar,TH05,1,tepat,0,1
+2026-06-24,Tani Jaya Mekar,TH08,2,tepat,0,1
+2026-06-24,Tani Jaya Mekar,TH13,7,stok habis,10,0
+2026-06-24,Pembeli tanpa kontrak,FR02,4,stok habis,7,0
+2026-06-24,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-06-24,Pembeli tanpa kontrak,GF08,3,tepat,0,1
+2026-06-24,Pembeli tanpa kontrak,GF09,3,tepat,0,1
+2026-06-24,Menara Sinyal Nusa,GF11,3,salah rak,2,0
+2026-06-24,Pembeli tanpa kontrak,GF14,3,tepat,0,1
+2026-06-24,Menara Sinyal Nusa,GF16,3,tepat,0,1
+2026-06-25,Tani Jaya Mekar,TR02,5,tepat,0,1
+2026-06-25,Gula Timur Lestari,TR04,4,tepat,0,1
+2026-06-25,Gula Timur Lestari,TR07,2,tepat,0,1
+2026-06-25,Pembeli tanpa kontrak,TR08,3,tepat,0,1
+2026-06-25,Pembeli tanpa kontrak,TR10,4,tepat,0,1
+2026-06-25,Gula Timur Lestari,TR11,8,tepat,0,1
+2026-06-25,Tani Jaya Mekar,TR15,2,tepat,0,1
+2026-06-25,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-06-25,Tani Jaya Mekar,TR19,6,tepat,0,1
+2026-06-25,Pembeli tanpa kontrak,TR20,3,tepat,0,1
+2026-06-25,Pembeli tanpa kontrak,TF04,2,tepat,0,1
+2026-06-25,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-06-25,Tani Jaya Mekar,TF06,5,tepat,0,1
+2026-06-25,Tani Jaya Mekar,TF07,4,tepat,0,1
+2026-06-25,Tani Jaya Mekar,TF11,2,tepat,0,1
+2026-06-25,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-06-25,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-06-25,Tani Jaya Mekar,TK13,1,tepat,0,1
+2026-06-25,Gula Timur Lestari,TH02,1,tepat,0,1
+2026-06-25,Gudang Rantai Dingin Utama,FR04,4,stok habis,11,0
+2026-06-25,Kertas Brantas,FR14,1,salah kirim,2,0
+2026-06-25,Kertas Brantas,FB09,1,tepat,0,1
+2026-06-25,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-06-25,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-06-25,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-06-25,Menara Sinyal Nusa,GF14,2,tepat,0,1
+2026-06-25,Pembeli tanpa kontrak,GF16,2,tepat,0,1
+2026-06-25,Pembeli tanpa kontrak,GA02,2,stok habis,20,0
+2026-06-26,Pembeli tanpa kontrak,TR10,3,tepat,0,1
+2026-06-26,Tani Jaya Mekar,TR15,1,tepat,0,1
+2026-06-26,Gula Timur Lestari,TR16,1,tepat,0,1
+2026-06-26,Pembeli tanpa kontrak,TR19,2,tepat,0,1
+2026-06-26,Tani Jaya Mekar,TR20,5,tepat,0,1
+2026-06-26,Tani Jaya Mekar,TF01,2,stok hantu,5,0
+2026-06-26,Tani Jaya Mekar,TF02,5,tepat,0,1
+2026-06-26,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-06-26,Gula Timur Lestari,TF07,1,tepat,0,1
+2026-06-26,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-06-26,Pembeli tanpa kontrak,TF10,3,tepat,0,1
+2026-06-26,Tani Jaya Mekar,TF13,1,tepat,0,1
+2026-06-26,Gula Timur Lestari,TF15,2,tepat,0,1
+2026-06-26,Gula Timur Lestari,TF16,1,tepat,0,1
+2026-06-26,Tani Jaya Mekar,TF17,1,tepat,0,1
+2026-06-26,Gula Timur Lestari,TF18,2,tepat,0,1
+2026-06-26,Gudang Rantai Dingin Utama,FR02,3,tepat,0,1
+2026-06-26,Kertas Brantas,FR06,3,tepat,0,1
+2026-06-26,Kertas Brantas,FR17,5,stok habis,10,0
+2026-06-26,Pembeli tanpa kontrak,FB04,3,stok hantu,13,0
+2026-06-26,Pembeli tanpa kontrak,FB08,5,stok habis,9,0
+2026-06-26,Pembeli tanpa kontrak,GF01,2,tepat,0,1
+2026-06-26,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-06-26,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-06-26,Menara Sinyal Nusa,GF06,1,tepat,0,1
+2026-06-26,Menara Sinyal Nusa,GF08,2,tepat,0,1
+2026-06-26,Menara Sinyal Nusa,GF10,2,tepat,0,1
+2026-06-26,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-06-26,Pembeli tanpa kontrak,GF15,5,tepat,0,1
+2026-06-26,Menara Sinyal Nusa,GF16,1,tepat,0,1
+2026-06-26,Menara Sinyal Nusa,GA02,1,stok habis,15,0
+2026-06-27,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-06-27,Tani Jaya Mekar,TR06,1,salah kirim,2,0
+2026-06-27,Tani Jaya Mekar,TR07,1,tepat,0,1
+2026-06-27,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-06-27,Gula Timur Lestari,TR15,5,tepat,0,1
+2026-06-27,Tani Jaya Mekar,TR16,1,tepat,0,1
+2026-06-27,Tani Jaya Mekar,TR19,3,tepat,0,1
+2026-06-27,Tani Jaya Mekar,TF02,2,tepat,0,1
+2026-06-27,Pembeli tanpa kontrak,TF07,3,tepat,0,1
+2026-06-27,Pembeli tanpa kontrak,TF15,4,tepat,0,1
+2026-06-27,Gula Timur Lestari,TF17,1,stok hantu,4,0
+2026-06-27,Tani Jaya Mekar,TH14,5,tepat,0,1
+2026-06-27,Kertas Brantas,FR17,1,tepat,0,1
+2026-06-27,Pembeli tanpa kontrak,FR19,1,tepat,0,1
+2026-06-27,Menara Sinyal Nusa,GF01,5,tepat,0,1
+2026-06-27,Pembeli tanpa kontrak,GF02,4,tepat,0,1
+2026-06-27,Menara Sinyal Nusa,GF12,1,tepat,0,1
+2026-06-27,Menara Sinyal Nusa,GF16,4,salah rak,6,0
+2026-06-27,Pembeli tanpa kontrak,GF18,3,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,TR06,1,tepat,0,1
+2026-06-29,Gula Timur Lestari,TR07,4,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,TR10,9,tepat,0,1
+2026-06-29,Tani Jaya Mekar,TR11,2,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,TR12,1,tepat,0,1
+2026-06-29,Gula Timur Lestari,TR16,3,tepat,0,1
+2026-06-29,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,TR19,1,tepat,0,1
+2026-06-29,Gula Timur Lestari,TR20,1,tepat,0,1
+2026-06-29,Tani Jaya Mekar,TF02,5,tepat,0,1
+2026-06-29,Gula Timur Lestari,TF03,1,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,TF04,2,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,TF05,2,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,TF06,4,tepat,0,1
+2026-06-29,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-06-29,Tani Jaya Mekar,TF11,4,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,TF12,2,tepat,0,1
+2026-06-29,Gula Timur Lestari,TF13,4,tepat,0,1
+2026-06-29,Tani Jaya Mekar,TF14,2,tepat,0,1
+2026-06-29,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-06-29,Gula Timur Lestari,TF17,3,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,TK13,1,tepat,0,1
+2026-06-29,Tani Jaya Mekar,TH02,3,tepat,0,1
+2026-06-29,Gula Timur Lestari,TH03,1,tepat,0,1
+2026-06-29,Tani Jaya Mekar,TH05,1,tepat,0,1
+2026-06-29,Gula Timur Lestari,TH15,4,tepat,0,1
+2026-06-29,Gudang Rantai Dingin Utama,FR11,3,tepat,0,1
+2026-06-29,Kertas Brantas,FR17,2,tepat,0,1
+2026-06-29,Gudang Rantai Dingin Utama,FB04,1,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,GF01,1,salah kirim,2,1
+2026-06-29,Pembeli tanpa kontrak,GF04,1,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,GF09,1,tepat,0,1
+2026-06-29,Pembeli tanpa kontrak,GF12,2,tepat,0,1
+2026-06-29,Menara Sinyal Nusa,GF13,2,tepat,0,1
+2026-06-30,Tani Jaya Mekar,TR06,3,tepat,0,1
+2026-06-30,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-06-30,Tani Jaya Mekar,TR11,1,tepat,0,1
+2026-06-30,Tani Jaya Mekar,TR15,1,tepat,0,1
+2026-06-30,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,TF02,1,tepat,0,1
+2026-06-30,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-06-30,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-06-30,Gula Timur Lestari,TF10,1,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,TF12,3,tepat,0,1
+2026-06-30,Gula Timur Lestari,TF13,2,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,TF14,1,tepat,0,1
+2026-06-30,Tani Jaya Mekar,TF17,1,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,TF18,1,tepat,0,1
+2026-06-30,Tani Jaya Mekar,TK09,1,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,TK15,1,tepat,0,1
+2026-06-30,Gula Timur Lestari,TH09,1,tepat,0,1
+2026-06-30,Tani Jaya Mekar,TH12,4,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,FR02,2,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,FR04,1,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,FR09,7,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,FR12,2,tepat,0,1
+2026-06-30,Kertas Brantas,FR17,1,tepat,0,1
+2026-06-30,Kertas Brantas,FB03,1,tepat,0,1
+2026-06-30,Gudang Rantai Dingin Utama,FB11,4,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,GF01,2,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,GF10,4,tepat,0,1
+2026-06-30,Menara Sinyal Nusa,GF13,2,tepat,0,1
+2026-06-30,Pembeli tanpa kontrak,GF14,2,tepat,0,1
+2026-06-30,Menara Sinyal Nusa,GF16,6,salah rak,9,0
+2026-06-30,Pembeli tanpa kontrak,GF18,1,tepat,0,1
+2026-07-01,Pembeli tanpa kontrak,TR04,1,tepat,0,1
+2026-07-01,Pembeli tanpa kontrak,TR16,1,tepat,0,1
+2026-07-01,Pembeli tanpa kontrak,TR20,1,tepat,0,1
+2026-07-01,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-07-01,Gula Timur Lestari,TF06,4,tepat,0,1
+2026-07-01,Pembeli tanpa kontrak,TF07,2,tepat,0,1
+2026-07-01,Pembeli tanpa kontrak,TF08,6,tepat,0,1
+2026-07-01,Tani Jaya Mekar,TF09,2,tepat,0,1
+2026-07-01,Pembeli tanpa kontrak,TF10,1,tepat,0,1
+2026-07-01,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-07-01,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-07-01,Gula Timur Lestari,TF14,2,tepat,0,1
+2026-07-01,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-07-01,Pembeli tanpa kontrak,TF17,1,tepat,0,1
+2026-07-01,Tani Jaya Mekar,TK05,2,tepat,0,1
+2026-07-01,Gudang Rantai Dingin Utama,FR13,2,tepat,0,1
+2026-07-01,Gudang Rantai Dingin Utama,FB06,3,tepat,0,1
+2026-07-01,Gudang Rantai Dingin Utama,FB08,9,stok habis,9,0
+2026-07-01,Pembeli tanpa kontrak,GF01,3,tepat,0,1
+2026-07-01,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-07-01,Pembeli tanpa kontrak,GF10,5,salah rak,2,1
+2026-07-01,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-07-01,Menara Sinyal Nusa,GA09,4,tepat,0,1
+2026-07-02,Gula Timur Lestari,TR02,3,tepat,0,1
+2026-07-02,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-07-02,Pembeli tanpa kontrak,TR07,1,tepat,0,1
+2026-07-02,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-07-02,Tani Jaya Mekar,TR09,1,tepat,0,1
+2026-07-02,Pembeli tanpa kontrak,TR10,2,tepat,0,1
+2026-07-02,Tani Jaya Mekar,TR12,1,tepat,0,1
+2026-07-02,Tani Jaya Mekar,TR20,7,tepat,0,1
+2026-07-02,Gula Timur Lestari,TF11,2,tepat,0,1
+2026-07-02,Gula Timur Lestari,TF15,5,tepat,0,1
+2026-07-02,Tani Jaya Mekar,TF17,2,tepat,0,1
+2026-07-02,Pembeli tanpa kontrak,TF18,3,tepat,0,1
+2026-07-02,Pembeli tanpa kontrak,FR02,1,tepat,0,1
+2026-07-02,Pembeli tanpa kontrak,FR17,2,tepat,0,1
+2026-07-02,Gudang Rantai Dingin Utama,FR20,5,stok habis,6,0
+2026-07-02,Kertas Brantas,FB05,2,tepat,0,1
+2026-07-02,Pembeli tanpa kontrak,FB08,3,stok habis,10,0
+2026-07-02,Pembeli tanpa kontrak,FB10,5,tepat,0,1
+2026-07-02,Kertas Brantas,FB11,2,salah kirim,2,0
+2026-07-02,Pembeli tanpa kontrak,GF01,2,tepat,0,1
+2026-07-02,Menara Sinyal Nusa,GF02,2,tepat,0,1
+2026-07-02,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-07-02,Pembeli tanpa kontrak,GF05,4,tepat,0,1
+2026-07-02,Menara Sinyal Nusa,GF06,2,tepat,0,1
+2026-07-02,Pembeli tanpa kontrak,GF08,4,tepat,0,1
+2026-07-02,Pembeli tanpa kontrak,GF15,5,tepat,0,1
+2026-07-02,Menara Sinyal Nusa,GF16,2,tepat,0,1
+2026-07-03,Tani Jaya Mekar,TR02,1,tepat,0,1
+2026-07-03,Tani Jaya Mekar,TR07,1,tepat,0,1
+2026-07-03,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-07-03,Gula Timur Lestari,TR17,9,tepat,0,1
+2026-07-03,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-07-03,Gula Timur Lestari,TR20,4,tepat,0,1
+2026-07-03,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-07-03,Tani Jaya Mekar,TF04,2,tepat,0,1
+2026-07-03,Tani Jaya Mekar,TF06,2,tepat,0,1
+2026-07-03,Tani Jaya Mekar,TF07,2,tepat,0,1
+2026-07-03,Pembeli tanpa kontrak,TF09,1,tepat,0,1
+2026-07-03,Gula Timur Lestari,TF11,5,salah kirim,2,0
+2026-07-03,Pembeli tanpa kontrak,TF14,1,tepat,0,1
+2026-07-03,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-07-03,Tani Jaya Mekar,TF17,1,tepat,0,1
+2026-07-03,Tani Jaya Mekar,TH11,2,tepat,0,1
+2026-07-03,Gula Timur Lestari,TH12,2,tepat,0,1
+2026-07-03,Gula Timur Lestari,TH14,1,tepat,0,1
+2026-07-03,Kertas Brantas,FB03,1,tepat,0,1
+2026-07-03,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-07-03,Pembeli tanpa kontrak,GF06,1,tepat,0,1
+2026-07-03,Pembeli tanpa kontrak,GF13,2,tepat,0,1
+2026-07-03,Menara Sinyal Nusa,GF15,5,tepat,0,1
+2026-07-03,Menara Sinyal Nusa,GF17,4,tepat,0,1
+2026-07-04,Gula Timur Lestari,TR06,2,tepat,0,1
+2026-07-04,Gula Timur Lestari,TR10,2,salah kirim,2,0
+2026-07-04,Gula Timur Lestari,TR16,2,tepat,0,1
+2026-07-04,Tani Jaya Mekar,TR17,2,stok habis,6,0
+2026-07-04,Gula Timur Lestari,TR19,1,salah kirim,2,0
+2026-07-04,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-07-04,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-07-04,Pembeli tanpa kontrak,TF05,1,tepat,0,1
+2026-07-04,Gula Timur Lestari,TF06,3,tepat,0,1
+2026-07-04,Pembeli tanpa kontrak,TF07,2,tepat,0,1
+2026-07-04,Gula Timur Lestari,TF09,2,tepat,0,1
+2026-07-04,Gula Timur Lestari,TF10,2,tepat,0,1
+2026-07-04,Gula Timur Lestari,TF12,1,tepat,0,1
+2026-07-04,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-07-04,Pembeli tanpa kontrak,TF17,1,tepat,0,1
+2026-07-04,Gula Timur Lestari,TH11,1,stok habis,9,0
+2026-07-04,Gudang Rantai Dingin Utama,FR05,1,tepat,0,1
+2026-07-04,Gudang Rantai Dingin Utama,FR15,2,tepat,0,1
+2026-07-04,Pembeli tanpa kontrak,FR18,2,tepat,0,1
+2026-07-04,Gudang Rantai Dingin Utama,FR20,2,tepat,0,1
+2026-07-04,Pembeli tanpa kontrak,GF04,1,tepat,0,1
+2026-07-04,Menara Sinyal Nusa,GF06,1,tepat,0,1
+2026-07-04,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-07-04,Pembeli tanpa kontrak,GF09,1,salah kirim,2,1
+2026-07-04,Menara Sinyal Nusa,GF13,3,tepat,0,1
+2026-07-06,Tani Jaya Mekar,TR02,2,tepat,0,1
+2026-07-06,Tani Jaya Mekar,TR09,2,tepat,0,1
+2026-07-06,Pembeli tanpa kontrak,TR10,2,tepat,0,1
+2026-07-06,Tani Jaya Mekar,TR15,1,tepat,0,1
+2026-07-06,Gula Timur Lestari,TR16,2,tepat,0,1
+2026-07-06,Pembeli tanpa kontrak,TR17,2,stok habis,8,0
+2026-07-06,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-07-06,Gula Timur Lestari,TR20,3,tepat,0,1
+2026-07-06,Pembeli tanpa kontrak,TF01,3,tepat,0,1
+2026-07-06,Gula Timur Lestari,TF04,5,tepat,0,1
+2026-07-06,Pembeli tanpa kontrak,TF05,6,tepat,0,1
+2026-07-06,Tani Jaya Mekar,TF07,3,tepat,0,1
+2026-07-06,Pembeli tanpa kontrak,TF11,5,tepat,0,1
+2026-07-06,Tani Jaya Mekar,TF13,3,tepat,0,1
+2026-07-06,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-07-06,Pembeli tanpa kontrak,TF17,2,tepat,0,1
+2026-07-06,Gula Timur Lestari,TH02,3,tepat,0,1
+2026-07-06,Pembeli tanpa kontrak,TH04,4,tepat,0,1
+2026-07-06,Gula Timur Lestari,TH09,4,stok habis,11,0
+2026-07-06,Pembeli tanpa kontrak,FR17,2,tepat,0,1
+2026-07-06,Gudang Rantai Dingin Utama,FB04,2,salah kirim,2,0
+2026-07-06,Kertas Brantas,FB10,1,stok habis,4,0
+2026-07-06,Pembeli tanpa kontrak,GF13,2,tepat,0,1
+2026-07-06,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-07-06,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-07-06,Menara Sinyal Nusa,GF18,2,tepat,0,1
+2026-07-07,Tani Jaya Mekar,TR06,5,tepat,0,1
+2026-07-07,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-07-07,Tani Jaya Mekar,TR10,3,salah kirim,2,0
+2026-07-07,Tani Jaya Mekar,TR17,1,stok habis,9,0
+2026-07-07,Tani Jaya Mekar,TR18,8,stok habis,4,0
+2026-07-07,Gula Timur Lestari,TF02,2,tepat,0,1
+2026-07-07,Pembeli tanpa kontrak,TF09,2,tepat,0,1
+2026-07-07,Gula Timur Lestari,TF10,3,tepat,0,1
+2026-07-07,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-07-07,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-07-07,Gula Timur Lestari,TF16,1,tepat,0,1
+2026-07-07,Tani Jaya Mekar,TF17,1,tepat,0,1
+2026-07-07,Tani Jaya Mekar,TF18,1,tepat,0,1
+2026-07-07,Tani Jaya Mekar,TK09,1,tepat,0,1
+2026-07-07,Pembeli tanpa kontrak,TK14,1,tepat,0,1
+2026-07-07,Pembeli tanpa kontrak,TK15,1,stok habis,11,0
+2026-07-07,Gula Timur Lestari,TH03,3,tepat,0,1
+2026-07-07,Tani Jaya Mekar,TH12,2,tepat,0,1
+2026-07-07,Tani Jaya Mekar,TH14,2,tepat,0,1
+2026-07-07,Kertas Brantas,FR05,2,tepat,0,1
+2026-07-07,Kertas Brantas,FB05,4,stok hantu,5,0
+2026-07-07,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-07-07,Menara Sinyal Nusa,GF05,1,tepat,0,1
+2026-07-07,Menara Sinyal Nusa,GF08,2,tepat,0,1
+2026-07-07,Pembeli tanpa kontrak,GF09,1,tepat,0,1
+2026-07-07,Menara Sinyal Nusa,GF11,4,tepat,0,1
+2026-07-07,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-07-08,Gula Timur Lestari,TR04,1,tepat,0,1
+2026-07-08,Tani Jaya Mekar,TR06,6,salah rak,5,0
+2026-07-08,Tani Jaya Mekar,TR09,1,tepat,0,1
+2026-07-08,Gula Timur Lestari,TR16,2,tepat,0,1
+2026-07-08,Tani Jaya Mekar,TR17,4,stok habis,8,0
+2026-07-08,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-07-08,Tani Jaya Mekar,TF01,2,tepat,0,1
+2026-07-08,Tani Jaya Mekar,TF02,2,tepat,0,1
+2026-07-08,Gula Timur Lestari,TF06,2,tepat,0,1
+2026-07-08,Tani Jaya Mekar,TF07,3,tepat,0,1
+2026-07-08,Gula Timur Lestari,TF09,2,tepat,0,1
+2026-07-08,Pembeli tanpa kontrak,TF10,2,tepat,0,1
+2026-07-08,Tani Jaya Mekar,TF11,5,tepat,0,1
+2026-07-08,Tani Jaya Mekar,TF12,6,tepat,0,1
+2026-07-08,Tani Jaya Mekar,TF13,3,tepat,0,1
+2026-07-08,Gula Timur Lestari,TF15,2,tepat,0,1
+2026-07-08,Tani Jaya Mekar,TF17,3,salah kirim,2,0
+2026-07-08,Pembeli tanpa kontrak,TF18,1,tepat,0,1
+2026-07-08,Tani Jaya Mekar,TK13,1,tepat,0,1
+2026-07-08,Gula Timur Lestari,TH12,1,tepat,0,1
+2026-07-08,Gudang Rantai Dingin Utama,FR10,1,tepat,0,1
+2026-07-08,Kertas Brantas,FR19,1,tepat,0,1
+2026-07-08,Pembeli tanpa kontrak,FB08,1,tepat,0,1
+2026-07-08,Pembeli tanpa kontrak,GF01,6,tepat,0,1
+2026-07-08,Menara Sinyal Nusa,GF05,3,tepat,0,1
+2026-07-08,Pembeli tanpa kontrak,GF08,2,tepat,0,1
+2026-07-08,Pembeli tanpa kontrak,GF09,1,tepat,0,1
+2026-07-08,Pembeli tanpa kontrak,GF12,2,tepat,0,1
+2026-07-08,Menara Sinyal Nusa,GF16,5,tepat,0,1
+2026-07-08,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-07-08,Pembeli tanpa kontrak,GA05,1,tepat,0,1
+2026-07-09,Tani Jaya Mekar,TR02,1,tepat,0,1
+2026-07-09,Gula Timur Lestari,TR04,2,tepat,0,1
+2026-07-09,Gula Timur Lestari,TR10,3,tepat,0,1
+2026-07-09,Pembeli tanpa kontrak,TR12,1,tepat,0,1
+2026-07-09,Gula Timur Lestari,TR16,1,tepat,0,1
+2026-07-09,Gula Timur Lestari,TR17,6,stok habis,8,0
+2026-07-09,Pembeli tanpa kontrak,TR19,2,tepat,0,1
+2026-07-09,Pembeli tanpa kontrak,TR20,2,tepat,0,1
+2026-07-09,Pembeli tanpa kontrak,TF01,5,tepat,0,1
+2026-07-09,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-07-09,Gula Timur Lestari,TF09,9,tepat,0,1
+2026-07-09,Gula Timur Lestari,TF10,1,tepat,0,1
+2026-07-09,Tani Jaya Mekar,TF12,1,tepat,0,1
+2026-07-09,Tani Jaya Mekar,TF14,3,tepat,0,1
+2026-07-09,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-07-09,Pembeli tanpa kontrak,TF16,3,tepat,0,1
+2026-07-09,Gula Timur Lestari,TH01,3,salah rak,2,0
+2026-07-09,Tani Jaya Mekar,TH02,1,tepat,0,1
+2026-07-09,Tani Jaya Mekar,TH05,1,tepat,0,1
+2026-07-09,Tani Jaya Mekar,TH09,3,stok habis,13,0
+2026-07-09,Tani Jaya Mekar,TH14,1,tepat,0,1
+2026-07-09,Pembeli tanpa kontrak,FR02,1,tepat,0,1
+2026-07-09,Pembeli tanpa kontrak,FR17,2,tepat,0,1
+2026-07-09,Kertas Brantas,FR19,2,tepat,0,1
+2026-07-09,Kertas Brantas,FB09,2,tepat,0,1
+2026-07-09,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-07-09,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-07-09,Menara Sinyal Nusa,GF06,2,tepat,0,1
+2026-07-09,Menara Sinyal Nusa,GF09,1,tepat,0,1
+2026-07-09,Menara Sinyal Nusa,GF13,3,tepat,0,1
+2026-07-09,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-07-09,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-07-09,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-07-09,Pembeli tanpa kontrak,GF17,1,tepat,0,1
+2026-07-10,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-07-10,Tani Jaya Mekar,TR15,3,tepat,0,1
+2026-07-10,Tani Jaya Mekar,TR17,2,tepat,0,1
+2026-07-10,Pembeli tanpa kontrak,TR19,1,tepat,0,1
+2026-07-10,Pembeli tanpa kontrak,TR20,1,tepat,0,1
+2026-07-10,Gula Timur Lestari,TF03,3,tepat,0,1
+2026-07-10,Tani Jaya Mekar,TF05,2,tepat,0,1
+2026-07-10,Tani Jaya Mekar,TF08,2,stok hantu,7,0
+2026-07-10,Tani Jaya Mekar,TF11,4,tepat,0,1
+2026-07-10,Tani Jaya Mekar,TF13,1,tepat,0,1
+2026-07-10,Gula Timur Lestari,TF14,2,tepat,0,1
+2026-07-10,Tani Jaya Mekar,TK14,2,tepat,0,1
+2026-07-10,Tani Jaya Mekar,TH05,1,tepat,0,1
+2026-07-10,Pembeli tanpa kontrak,TH06,2,tepat,0,1
+2026-07-10,Pembeli tanpa kontrak,FR03,4,salah kirim,2,1
+2026-07-10,Kertas Brantas,FR05,1,tepat,0,1
+2026-07-10,Gudang Rantai Dingin Utama,FR17,1,tepat,0,1
+2026-07-10,Gudang Rantai Dingin Utama,FR19,7,stok habis,9,0
+2026-07-10,Gudang Rantai Dingin Utama,FB05,1,tepat,0,1
+2026-07-10,Pembeli tanpa kontrak,GF08,2,tepat,0,1
+2026-07-10,Pembeli tanpa kontrak,GF13,2,tepat,0,1
+2026-07-10,Menara Sinyal Nusa,GF14,2,tepat,0,1
+2026-07-10,Pembeli tanpa kontrak,GF18,3,tepat,0,1
+2026-07-11,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-07-11,Tani Jaya Mekar,TR09,3,tepat,0,1
+2026-07-11,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-07-11,Tani Jaya Mekar,TR11,2,tepat,0,1
+2026-07-11,Tani Jaya Mekar,TR16,2,tepat,0,1
+2026-07-11,Pembeli tanpa kontrak,TF05,1,tepat,0,1
+2026-07-11,Pembeli tanpa kontrak,TF06,4,tepat,0,1
+2026-07-11,Gula Timur Lestari,TF07,3,tepat,0,1
+2026-07-11,Gula Timur Lestari,TF09,5,tepat,0,1
+2026-07-11,Pembeli tanpa kontrak,TF10,12,tepat,0,1
+2026-07-11,Tani Jaya Mekar,TF11,3,tepat,0,1
+2026-07-11,Pembeli tanpa kontrak,TF12,1,tepat,0,1
+2026-07-11,Tani Jaya Mekar,TH14,5,stok habis,5,0
+2026-07-11,Pembeli tanpa kontrak,FR05,1,tepat,0,1
+2026-07-11,Pembeli tanpa kontrak,FB05,1,tepat,0,1
+2026-07-11,Pembeli tanpa kontrak,GF02,1,tepat,0,1
+2026-07-11,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-07-11,Menara Sinyal Nusa,GF12,1,tepat,0,1
+2026-07-11,Pembeli tanpa kontrak,GF13,2,tepat,0,1
+2026-07-11,Pembeli tanpa kontrak,GF14,2,tepat,0,1
+2026-07-13,Gula Timur Lestari,TR06,2,salah rak,2,0
+2026-07-13,Tani Jaya Mekar,TR12,1,tepat,0,1
+2026-07-13,Gula Timur Lestari,TF01,1,tepat,0,1
+2026-07-13,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-07-13,Gula Timur Lestari,TF05,2,tepat,0,1
+2026-07-13,Tani Jaya Mekar,TF06,2,tepat,0,1
+2026-07-13,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-07-13,Pembeli tanpa kontrak,TF12,1,tepat,0,1
+2026-07-13,Pembeli tanpa kontrak,TF14,1,tepat,0,1
+2026-07-13,Pembeli tanpa kontrak,TF15,2,tepat,0,1
+2026-07-13,Gula Timur Lestari,TF16,1,tepat,0,1
+2026-07-13,Tani Jaya Mekar,TF17,2,tepat,0,1
+2026-07-13,Gula Timur Lestari,TF18,4,tepat,0,1
+2026-07-13,Gula Timur Lestari,TK11,2,tepat,0,1
+2026-07-13,Pembeli tanpa kontrak,TH06,1,tepat,0,1
+2026-07-13,Gula Timur Lestari,TH12,4,stok habis,17,0
+2026-07-13,Pembeli tanpa kontrak,FR02,2,tepat,0,1
+2026-07-13,Pembeli tanpa kontrak,GF09,2,tepat,0,1
+2026-07-13,Menara Sinyal Nusa,GF16,2,tepat,0,1
+2026-07-13,Pembeli tanpa kontrak,GF17,2,tepat,0,1
+2026-07-13,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-07-14,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-07-14,Tani Jaya Mekar,TR14,1,tepat,0,1
+2026-07-14,Gula Timur Lestari,TF01,1,tepat,0,1
+2026-07-14,Tani Jaya Mekar,TF02,5,tepat,0,1
+2026-07-14,Pembeli tanpa kontrak,TF05,3,tepat,0,1
+2026-07-14,Pembeli tanpa kontrak,TF06,3,tepat,0,1
+2026-07-14,Pembeli tanpa kontrak,TF09,2,tepat,0,1
+2026-07-14,Gula Timur Lestari,TF12,1,tepat,0,1
+2026-07-14,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-07-14,Pembeli tanpa kontrak,TK12,4,stok habis,13,0
+2026-07-14,Pembeli tanpa kontrak,FR04,2,tepat,0,1
+2026-07-14,Kertas Brantas,FR17,4,stok habis,17,0
+2026-07-14,Kertas Brantas,FR19,2,tepat,0,1
+2026-07-14,Menara Sinyal Nusa,GF12,5,tepat,0,1
+2026-07-14,Pembeli tanpa kontrak,GF15,4,tepat,0,1
+2026-07-14,Pembeli tanpa kontrak,GF17,5,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,TR07,1,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,TR09,3,tepat,0,1
+2026-07-15,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-07-15,Tani Jaya Mekar,TR12,1,tepat,0,1
+2026-07-15,Tani Jaya Mekar,TR14,3,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,TR16,3,tepat,0,1
+2026-07-15,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,TF05,3,tepat,0,1
+2026-07-15,Tani Jaya Mekar,TF07,3,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,TF10,2,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,TF11,1,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,TF13,1,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,TF14,1,tepat,0,1
+2026-07-15,Gula Timur Lestari,TF17,1,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,TK05,1,tepat,0,1
+2026-07-15,Tani Jaya Mekar,TH03,1,tepat,0,1
+2026-07-15,Gudang Rantai Dingin Utama,FR01,3,tepat,0,1
+2026-07-15,Gudang Rantai Dingin Utama,FR04,1,tepat,0,1
+2026-07-15,Kertas Brantas,FB04,3,tepat,0,1
+2026-07-15,Gudang Rantai Dingin Utama,FB10,1,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,GF09,3,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-07-15,Pembeli tanpa kontrak,GF13,3,tepat,0,1
+2026-07-15,Menara Sinyal Nusa,GF18,2,tepat,0,1
+2026-07-16,Gula Timur Lestari,TR02,2,tepat,0,1
+2026-07-16,Tani Jaya Mekar,TR08,2,tepat,0,1
+2026-07-16,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-07-16,Tani Jaya Mekar,TR12,1,tepat,0,1
+2026-07-16,Gula Timur Lestari,TR15,5,tepat,0,1
+2026-07-16,Pembeli tanpa kontrak,TR16,1,tepat,0,1
+2026-07-16,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-07-16,Gula Timur Lestari,TR20,1,tepat,0,1
+2026-07-16,Pembeli tanpa kontrak,TF02,3,tepat,0,1
+2026-07-16,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-07-16,Pembeli tanpa kontrak,TF07,3,tepat,0,1
+2026-07-16,Gula Timur Lestari,TF10,4,tepat,0,1
+2026-07-16,Pembeli tanpa kontrak,TF15,2,tepat,0,1
+2026-07-16,Tani Jaya Mekar,TF16,1,tepat,0,1
+2026-07-16,Pembeli tanpa kontrak,TF18,6,tepat,0,1
+2026-07-16,Kertas Brantas,FR09,2,tepat,0,1
+2026-07-16,Kertas Brantas,FR19,4,stok habis,10,0
+2026-07-16,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-07-16,Pembeli tanpa kontrak,GF04,2,tepat,0,1
+2026-07-16,Menara Sinyal Nusa,GF05,5,tepat,0,1
+2026-07-16,Pembeli tanpa kontrak,GF10,4,tepat,0,1
+2026-07-16,Pembeli tanpa kontrak,GF11,5,tepat,0,1
+2026-07-16,Pembeli tanpa kontrak,GF15,3,tepat,0,1
+2026-07-16,Menara Sinyal Nusa,GF16,1,tepat,0,1
+2026-07-16,Menara Sinyal Nusa,GA02,1,tepat,0,1
+2026-07-17,Gula Timur Lestari,TR02,1,tepat,0,1
+2026-07-17,Pembeli tanpa kontrak,TR04,1,tepat,0,1
+2026-07-17,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-07-17,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-07-17,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-07-17,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-07-17,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-07-17,Gula Timur Lestari,TF08,2,tepat,0,1
+2026-07-17,Gula Timur Lestari,TF09,5,tepat,0,1
+2026-07-17,Gula Timur Lestari,TF11,6,tepat,0,1
+2026-07-17,Pembeli tanpa kontrak,TF12,4,tepat,0,1
+2026-07-17,Gula Timur Lestari,TF13,3,tepat,0,1
+2026-07-17,Pembeli tanpa kontrak,TF16,1,tepat,0,1
+2026-07-17,Pembeli tanpa kontrak,TF17,2,tepat,0,1
+2026-07-17,Gula Timur Lestari,TH02,2,tepat,0,1
+2026-07-17,Gula Timur Lestari,TH06,1,tepat,0,1
+2026-07-17,Kertas Brantas,FR06,3,tepat,0,1
+2026-07-17,Kertas Brantas,FR19,1,tepat,0,1
+2026-07-17,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-07-17,Menara Sinyal Nusa,GF13,2,tepat,0,1
+2026-07-17,Pembeli tanpa kontrak,GF16,5,tepat,0,1
+2026-07-18,Tani Jaya Mekar,TR04,2,tepat,0,1
+2026-07-18,Tani Jaya Mekar,TR07,1,tepat,0,1
+2026-07-18,Pembeli tanpa kontrak,TR08,2,tepat,0,1
+2026-07-18,Tani Jaya Mekar,TR09,4,stok hantu,3,0
+2026-07-18,Gula Timur Lestari,TR12,4,tepat,0,1
+2026-07-18,Gula Timur Lestari,TR19,5,tepat,0,1
+2026-07-18,Tani Jaya Mekar,TF03,2,tepat,0,1
+2026-07-18,Pembeli tanpa kontrak,TF04,5,tepat,0,1
+2026-07-18,Pembeli tanpa kontrak,TF05,3,tepat,0,1
+2026-07-18,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-07-18,Gula Timur Lestari,TF07,3,tepat,0,1
+2026-07-18,Tani Jaya Mekar,TF08,2,tepat,0,1
+2026-07-18,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-07-18,Gula Timur Lestari,TF10,3,tepat,0,1
+2026-07-18,Gula Timur Lestari,TF11,2,tepat,0,1
+2026-07-18,Tani Jaya Mekar,TF12,2,tepat,0,1
+2026-07-18,Tani Jaya Mekar,TF13,2,tepat,0,1
+2026-07-18,Tani Jaya Mekar,TF14,1,tepat,0,1
+2026-07-18,Pembeli tanpa kontrak,TF18,1,tepat,0,1
+2026-07-18,Gula Timur Lestari,TH14,1,tepat,0,1
+2026-07-18,Gudang Rantai Dingin Utama,FR11,1,stok habis,17,0
+2026-07-18,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-07-18,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-07-18,Pembeli tanpa kontrak,GF06,2,tepat,0,1
+2026-07-18,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-07-18,Pembeli tanpa kontrak,GF16,1,salah kirim,2,1
+2026-07-20,Gula Timur Lestari,TR04,1,tepat,0,1
+2026-07-20,Tani Jaya Mekar,TR06,1,tepat,0,1
+2026-07-20,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-07-20,Pembeli tanpa kontrak,TF03,1,tepat,0,1
+2026-07-20,Pembeli tanpa kontrak,TF04,1,tepat,0,1
+2026-07-20,Pembeli tanpa kontrak,TF07,2,tepat,0,1
+2026-07-20,Tani Jaya Mekar,TF09,3,tepat,0,1
+2026-07-20,Tani Jaya Mekar,TF10,1,tepat,0,1
+2026-07-20,Tani Jaya Mekar,TF11,2,tepat,0,1
+2026-07-20,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-07-20,Gula Timur Lestari,TF16,1,tepat,0,1
+2026-07-20,Pembeli tanpa kontrak,TF18,2,tepat,0,1
+2026-07-20,Pembeli tanpa kontrak,TK09,3,tepat,0,1
+2026-07-20,Pembeli tanpa kontrak,TH06,1,tepat,0,1
+2026-07-20,Gula Timur Lestari,TH14,2,tepat,0,1
+2026-07-20,Pembeli tanpa kontrak,FR01,3,tepat,0,1
+2026-07-20,Kertas Brantas,FR14,2,tepat,0,1
+2026-07-20,Pembeli tanpa kontrak,FB09,4,stok hantu,8,0
+2026-07-20,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-07-20,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-07-20,Menara Sinyal Nusa,GF08,2,tepat,0,1
+2026-07-20,Menara Sinyal Nusa,GF10,1,tepat,0,1
+2026-07-20,Pembeli tanpa kontrak,GF15,3,tepat,0,1
+2026-07-20,Menara Sinyal Nusa,GF17,2,tepat,0,1
+2026-07-20,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-07-21,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-07-21,Tani Jaya Mekar,TR07,1,tepat,0,1
+2026-07-21,Pembeli tanpa kontrak,TR12,6,tepat,0,1
+2026-07-21,Tani Jaya Mekar,TR16,2,tepat,0,1
+2026-07-21,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-07-21,Pembeli tanpa kontrak,TF04,3,tepat,0,1
+2026-07-21,Gula Timur Lestari,TF09,2,tepat,0,1
+2026-07-21,Gula Timur Lestari,TF10,1,tepat,0,1
+2026-07-21,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-07-21,Tani Jaya Mekar,TF14,2,tepat,0,1
+2026-07-21,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-07-21,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-07-21,Tani Jaya Mekar,TH02,1,tepat,0,1
+2026-07-21,Pembeli tanpa kontrak,FR01,6,stok habis,15,0
+2026-07-21,Pembeli tanpa kontrak,FR17,2,tepat,0,1
+2026-07-21,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-07-21,Menara Sinyal Nusa,GF02,3,tepat,0,1
+2026-07-21,Pembeli tanpa kontrak,GF05,5,tepat,0,1
+2026-07-21,Pembeli tanpa kontrak,GF08,5,tepat,0,1
+2026-07-21,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-07-21,Pembeli tanpa kontrak,GF12,1,tepat,0,1
+2026-07-21,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-07-22,Gula Timur Lestari,TR08,2,tepat,0,1
+2026-07-22,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-07-22,Pembeli tanpa kontrak,TR14,2,tepat,0,1
+2026-07-22,Tani Jaya Mekar,TR16,1,tepat,0,1
+2026-07-22,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-07-22,Pembeli tanpa kontrak,TF03,2,tepat,0,1
+2026-07-22,Pembeli tanpa kontrak,TF05,3,tepat,0,1
+2026-07-22,Tani Jaya Mekar,TF06,2,tepat,0,1
+2026-07-22,Tani Jaya Mekar,TF07,4,tepat,0,1
+2026-07-22,Gula Timur Lestari,TF10,4,salah kirim,2,0
+2026-07-22,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-07-22,Pembeli tanpa kontrak,TF16,2,tepat,0,1
+2026-07-22,Gudang Rantai Dingin Utama,FR01,3,stok habis,10,0
+2026-07-22,Kertas Brantas,FR06,1,tepat,0,1
+2026-07-22,Gudang Rantai Dingin Utama,FB08,5,tepat,0,1
+2026-07-22,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-07-22,Pembeli tanpa kontrak,GF02,3,tepat,0,1
+2026-07-22,Pembeli tanpa kontrak,GF04,3,tepat,0,1
+2026-07-22,Menara Sinyal Nusa,GF08,3,tepat,0,1
+2026-07-22,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-07-22,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-07-22,Pembeli tanpa kontrak,GF14,4,tepat,0,1
+2026-07-22,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-07-22,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-07-23,Tani Jaya Mekar,TR06,6,tepat,0,1
+2026-07-23,Gula Timur Lestari,TR08,2,tepat,0,1
+2026-07-23,Gula Timur Lestari,TR10,2,tepat,0,1
+2026-07-23,Pembeli tanpa kontrak,TR17,1,tepat,0,1
+2026-07-23,Pembeli tanpa kontrak,TF01,3,tepat,0,1
+2026-07-23,Gula Timur Lestari,TF03,2,tepat,0,1
+2026-07-23,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-07-23,Tani Jaya Mekar,TF09,2,tepat,0,1
+2026-07-23,Tani Jaya Mekar,TF13,1,tepat,0,1
+2026-07-23,Tani Jaya Mekar,TF14,3,tepat,0,1
+2026-07-23,Gula Timur Lestari,TF17,1,tepat,0,1
+2026-07-23,Tani Jaya Mekar,TF18,3,tepat,0,1
+2026-07-23,Pembeli tanpa kontrak,TH03,1,tepat,0,1
+2026-07-23,Pembeli tanpa kontrak,FR02,1,tepat,0,1
+2026-07-23,Pembeli tanpa kontrak,GF01,2,tepat,0,1
+2026-07-23,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-07-23,Pembeli tanpa kontrak,GF04,2,tepat,0,1
+2026-07-23,Menara Sinyal Nusa,GF06,1,tepat,0,1
+2026-07-23,Pembeli tanpa kontrak,GF08,2,tepat,0,1
+2026-07-23,Pembeli tanpa kontrak,GF11,7,tepat,0,1
+2026-07-24,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-07-24,Tani Jaya Mekar,TR12,3,tepat,0,1
+2026-07-24,Pembeli tanpa kontrak,TR15,1,tepat,0,1
+2026-07-24,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-07-24,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-07-24,Tani Jaya Mekar,TF03,4,tepat,0,1
+2026-07-24,Tani Jaya Mekar,TF05,7,tepat,0,1
+2026-07-24,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-07-24,Gula Timur Lestari,TF07,1,tepat,0,1
+2026-07-24,Pembeli tanpa kontrak,TF11,2,tepat,0,1
+2026-07-24,Tani Jaya Mekar,TF15,3,tepat,0,1
+2026-07-24,Gula Timur Lestari,TK05,3,tepat,0,1
+2026-07-24,Tani Jaya Mekar,TH02,1,tepat,0,1
+2026-07-24,Pembeli tanpa kontrak,TH03,3,tepat,0,1
+2026-07-24,Tani Jaya Mekar,TH14,1,tepat,0,1
+2026-07-24,Pembeli tanpa kontrak,FR09,1,tepat,0,1
+2026-07-24,Kertas Brantas,FB12,10,stok hantu,8,0
+2026-07-24,Pembeli tanpa kontrak,GF01,3,tepat,0,1
+2026-07-24,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-07-24,Pembeli tanpa kontrak,GF05,5,tepat,0,1
+2026-07-24,Pembeli tanpa kontrak,GF08,1,salah kirim,2,1
+2026-07-24,Menara Sinyal Nusa,GF09,2,tepat,0,1
+2026-07-24,Menara Sinyal Nusa,GF10,2,tepat,0,1
+2026-07-24,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-07-25,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-07-25,Gula Timur Lestari,TR12,1,tepat,0,1
+2026-07-25,Tani Jaya Mekar,TR14,2,tepat,0,1
+2026-07-25,Tani Jaya Mekar,TR16,1,tepat,0,1
+2026-07-25,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-07-25,Pembeli tanpa kontrak,TF06,3,tepat,0,1
+2026-07-25,Tani Jaya Mekar,TF10,1,tepat,0,1
+2026-07-25,Gula Timur Lestari,TF14,2,tepat,0,1
+2026-07-25,Gula Timur Lestari,TF15,3,tepat,0,1
+2026-07-25,Gula Timur Lestari,TF18,3,tepat,0,1
+2026-07-25,Pembeli tanpa kontrak,TH05,2,tepat,0,1
+2026-07-25,Pembeli tanpa kontrak,TH12,2,tepat,0,1
+2026-07-25,Tani Jaya Mekar,TH13,1,tepat,0,1
+2026-07-25,Gudang Rantai Dingin Utama,FR04,1,tepat,0,1
+2026-07-25,Gudang Rantai Dingin Utama,FR10,2,tepat,0,1
+2026-07-25,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-07-25,Pembeli tanpa kontrak,GF02,2,tepat,0,1
+2026-07-25,Menara Sinyal Nusa,GF05,1,tepat,0,1
+2026-07-25,Menara Sinyal Nusa,GF06,1,tepat,0,1
+2026-07-25,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-07-25,Pembeli tanpa kontrak,GF09,2,tepat,0,1
+2026-07-25,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-07-25,Pembeli tanpa kontrak,GF16,3,tepat,0,1
+2026-07-25,Menara Sinyal Nusa,GF17,2,tepat,0,1
+2026-07-27,Pembeli tanpa kontrak,TR04,2,tepat,0,1
+2026-07-27,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-07-27,Pembeli tanpa kontrak,TR10,3,tepat,0,1
+2026-07-27,Tani Jaya Mekar,TR11,2,tepat,0,1
+2026-07-27,Tani Jaya Mekar,TR17,2,tepat,0,1
+2026-07-27,Pembeli tanpa kontrak,TF02,1,tepat,0,1
+2026-07-27,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-07-27,Pembeli tanpa kontrak,TF07,1,tepat,0,1
+2026-07-27,Gula Timur Lestari,TF09,3,tepat,0,1
+2026-07-27,Pembeli tanpa kontrak,TF10,7,tepat,0,1
+2026-07-27,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-07-27,Tani Jaya Mekar,TF14,4,tepat,0,1
+2026-07-27,Gula Timur Lestari,TH02,7,tepat,0,1
+2026-07-27,Pembeli tanpa kontrak,TH11,2,tepat,0,1
+2026-07-27,Gudang Rantai Dingin Utama,FR16,1,tepat,0,1
+2026-07-27,Pembeli tanpa kontrak,GF04,2,salah kirim,2,1
+2026-07-27,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-07-27,Menara Sinyal Nusa,GF09,1,tepat,0,1
+2026-07-27,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-07-27,Pembeli tanpa kontrak,GF14,4,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,TR06,1,tepat,0,1
+2026-07-28,Tani Jaya Mekar,TR07,4,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,TR09,1,tepat,0,1
+2026-07-28,Tani Jaya Mekar,TR14,1,tepat,0,1
+2026-07-28,Tani Jaya Mekar,TF02,2,tepat,0,1
+2026-07-28,Gula Timur Lestari,TF04,2,tepat,0,1
+2026-07-28,Gula Timur Lestari,TF06,2,tepat,0,1
+2026-07-28,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,TF09,6,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,TF11,1,tepat,0,1
+2026-07-28,Tani Jaya Mekar,TF13,1,tepat,0,1
+2026-07-28,Tani Jaya Mekar,TF14,3,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,TF16,1,tepat,0,1
+2026-07-28,Tani Jaya Mekar,TF17,2,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,TK15,6,stok habis,7,0
+2026-07-28,Gula Timur Lestari,TH08,2,tepat,0,1
+2026-07-28,Tani Jaya Mekar,TH14,7,tepat,0,1
+2026-07-28,Kertas Brantas,FR09,1,tepat,0,1
+2026-07-28,Gudang Rantai Dingin Utama,FR16,3,tepat,0,1
+2026-07-28,Menara Sinyal Nusa,GF01,4,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,GF02,4,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,GF03,3,tepat,0,1
+2026-07-28,Menara Sinyal Nusa,GF08,1,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,GF10,2,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-07-28,Pembeli tanpa kontrak,GF17,1,tepat,0,1
+2026-07-29,Gula Timur Lestari,TR04,2,tepat,0,1
+2026-07-29,Pembeli tanpa kontrak,TR06,2,tepat,0,1
+2026-07-29,Pembeli tanpa kontrak,TR08,2,tepat,0,1
+2026-07-29,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-07-29,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-07-29,Tani Jaya Mekar,TR11,2,tepat,0,1
+2026-07-29,Tani Jaya Mekar,TR14,2,tepat,0,1
+2026-07-29,Gula Timur Lestari,TR15,1,tepat,0,1
+2026-07-29,Gula Timur Lestari,TR19,2,tepat,0,1
+2026-07-29,Gula Timur Lestari,TR20,1,tepat,0,1
+2026-07-29,Gula Timur Lestari,TF01,3,tepat,0,1
+2026-07-29,Pembeli tanpa kontrak,TF03,1,salah kirim,2,1
+2026-07-29,Tani Jaya Mekar,TF09,2,tepat,0,1
+2026-07-29,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-07-29,Pembeli tanpa kontrak,TF13,4,tepat,0,1
+2026-07-29,Tani Jaya Mekar,TF14,1,tepat,0,1
+2026-07-29,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-07-29,Pembeli tanpa kontrak,TF17,2,tepat,0,1
+2026-07-29,Gula Timur Lestari,TH03,1,tepat,0,1
+2026-07-29,Pembeli tanpa kontrak,TH11,4,stok habis,7,0
+2026-07-29,Tani Jaya Mekar,TH12,1,tepat,0,1
+2026-07-29,Tani Jaya Mekar,TH14,3,tepat,0,1
+2026-07-29,Kertas Brantas,FR01,2,stok hantu,9,0
+2026-07-29,Gudang Rantai Dingin Utama,FB05,4,stok habis,9,0
+2026-07-29,Gudang Rantai Dingin Utama,FB09,2,tepat,0,1
+2026-07-29,Menara Sinyal Nusa,GF03,2,tepat,0,1
+2026-07-29,Menara Sinyal Nusa,GF06,1,tepat,0,1
+2026-07-29,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-07-29,Pembeli tanpa kontrak,GF09,1,tepat,0,1
+2026-07-29,Menara Sinyal Nusa,GF10,4,tepat,0,1
+2026-07-29,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-07-30,Tani Jaya Mekar,TR11,2,tepat,0,1
+2026-07-30,Tani Jaya Mekar,TR14,3,tepat,0,1
+2026-07-30,Pembeli tanpa kontrak,TR16,2,tepat,0,1
+2026-07-30,Gula Timur Lestari,TR17,1,tepat,0,1
+2026-07-30,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-07-30,Gula Timur Lestari,TR20,2,tepat,0,1
+2026-07-30,Tani Jaya Mekar,TF02,2,tepat,0,1
+2026-07-30,Tani Jaya Mekar,TF03,1,tepat,0,1
+2026-07-30,Gula Timur Lestari,TF04,1,tepat,0,1
+2026-07-30,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-07-30,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-07-30,Pembeli tanpa kontrak,TF07,2,tepat,0,1
+2026-07-30,Gula Timur Lestari,TF08,1,tepat,0,1
+2026-07-30,Gula Timur Lestari,TF09,2,tepat,0,1
+2026-07-30,Gula Timur Lestari,TF11,3,tepat,0,1
+2026-07-30,Pembeli tanpa kontrak,TF14,3,tepat,0,1
+2026-07-30,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-07-30,Gula Timur Lestari,TF18,2,tepat,0,1
+2026-07-30,Gula Timur Lestari,TH06,1,tepat,0,1
+2026-07-30,Gula Timur Lestari,TH07,1,tepat,0,1
+2026-07-30,Pembeli tanpa kontrak,FB05,2,stok hantu,7,0
+2026-07-30,Menara Sinyal Nusa,GF06,3,tepat,0,1
+2026-07-30,Pembeli tanpa kontrak,GF13,3,tepat,0,1
+2026-07-30,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-07-30,Pembeli tanpa kontrak,GF16,6,tepat,0,1
+2026-07-30,Pembeli tanpa kontrak,GF17,2,tepat,0,1
+2026-07-30,Menara Sinyal Nusa,GA05,4,stok habis,11,0
+2026-07-31,Gula Timur Lestari,TR04,1,tepat,0,1
+2026-07-31,Pembeli tanpa kontrak,TR06,3,tepat,0,1
+2026-07-31,Pembeli tanpa kontrak,TR08,2,tepat,0,1
+2026-07-31,Tani Jaya Mekar,TR19,4,tepat,0,1
+2026-07-31,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-07-31,Gula Timur Lestari,TF09,2,tepat,0,1
+2026-07-31,Pembeli tanpa kontrak,TF10,3,tepat,0,1
+2026-07-31,Gula Timur Lestari,TF13,2,tepat,0,1
+2026-07-31,Tani Jaya Mekar,TF14,3,tepat,0,1
+2026-07-31,Tani Jaya Mekar,TF15,10,tepat,0,1
+2026-07-31,Gula Timur Lestari,TF17,2,tepat,0,1
+2026-07-31,Pembeli tanpa kontrak,TF18,1,tepat,0,1
+2026-07-31,Pembeli tanpa kontrak,TK14,2,tepat,0,1
+2026-07-31,Gula Timur Lestari,TH02,1,tepat,0,1
+2026-07-31,Tani Jaya Mekar,TH05,2,tepat,0,1
+2026-07-31,Gula Timur Lestari,TH08,2,stok habis,14,0
+2026-07-31,Kertas Brantas,FR01,1,tepat,0,1
+2026-07-31,Gudang Rantai Dingin Utama,FR09,1,tepat,0,1
+2026-07-31,Gudang Rantai Dingin Utama,FR10,1,tepat,0,1
+2026-07-31,Kertas Brantas,FB09,3,salah rak,2,0
+2026-07-31,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-07-31,Pembeli tanpa kontrak,GF07,2,tepat,0,1
+2026-07-31,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-08-01,Gula Timur Lestari,TR01,3,tepat,0,1
+2026-08-01,Tani Jaya Mekar,TR04,2,tepat,0,1
+2026-08-01,Tani Jaya Mekar,TR07,2,tepat,0,1
+2026-08-01,Tani Jaya Mekar,TR08,2,tepat,0,1
+2026-08-01,Tani Jaya Mekar,TR15,1,tepat,0,1
+2026-08-01,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-08-01,Pembeli tanpa kontrak,TR20,1,tepat,0,1
+2026-08-01,Pembeli tanpa kontrak,TF05,1,tepat,0,1
+2026-08-01,Tani Jaya Mekar,TF07,2,tepat,0,1
+2026-08-01,Gula Timur Lestari,TF08,1,tepat,0,1
+2026-08-01,Pembeli tanpa kontrak,TF09,1,tepat,0,1
+2026-08-01,Gula Timur Lestari,TF15,2,tepat,0,1
+2026-08-01,Tani Jaya Mekar,TK09,2,tepat,0,1
+2026-08-01,Tani Jaya Mekar,TH03,3,tepat,0,1
+2026-08-01,Tani Jaya Mekar,TH12,1,tepat,0,1
+2026-08-01,Gudang Rantai Dingin Utama,FR01,2,stok habis,8,0
+2026-08-01,Pembeli tanpa kontrak,FR09,2,tepat,0,1
+2026-08-01,Kertas Brantas,FB13,2,tepat,0,1
+2026-08-01,Pembeli tanpa kontrak,GF01,2,tepat,0,1
+2026-08-01,Pembeli tanpa kontrak,GF02,3,tepat,0,1
+2026-08-01,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-08-01,Menara Sinyal Nusa,GF13,1,tepat,0,1
+2026-08-01,Menara Sinyal Nusa,GF15,8,tepat,0,1
+2026-08-03,Gula Timur Lestari,TR08,2,tepat,0,1
+2026-08-03,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-08-03,Tani Jaya Mekar,TR10,3,tepat,0,1
+2026-08-03,Gula Timur Lestari,TR15,1,tepat,0,1
+2026-08-03,Pembeli tanpa kontrak,TR16,4,tepat,0,1
+2026-08-03,Gula Timur Lestari,TR20,2,tepat,0,1
+2026-08-03,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-08-03,Tani Jaya Mekar,TF06,2,tepat,0,1
+2026-08-03,Tani Jaya Mekar,TF09,2,tepat,0,1
+2026-08-03,Tani Jaya Mekar,TF10,7,tepat,0,1
+2026-08-03,Gula Timur Lestari,TF11,3,tepat,0,1
+2026-08-03,Gula Timur Lestari,TF12,1,tepat,0,1
+2026-08-03,Pembeli tanpa kontrak,TF14,2,tepat,0,1
+2026-08-03,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-08-03,Pembeli tanpa kontrak,TF17,2,tepat,0,1
+2026-08-03,Gula Timur Lestari,TK14,1,tepat,0,1
+2026-08-03,Pembeli tanpa kontrak,TH02,1,tepat,0,1
+2026-08-03,Tani Jaya Mekar,TH03,1,tepat,0,1
+2026-08-03,Kertas Brantas,FR04,1,tepat,0,1
+2026-08-03,Pembeli tanpa kontrak,FB03,2,tepat,0,1
+2026-08-03,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-08-03,Pembeli tanpa kontrak,GF06,1,tepat,0,1
+2026-08-03,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-08-03,Pembeli tanpa kontrak,GF15,4,tepat,0,1
+2026-08-03,Pembeli tanpa kontrak,GF17,2,tepat,0,1
+2026-08-04,Tani Jaya Mekar,TR04,6,tepat,0,1
+2026-08-04,Gula Timur Lestari,TR10,2,tepat,0,1
+2026-08-04,Gula Timur Lestari,TR12,1,tepat,0,1
+2026-08-04,Gula Timur Lestari,TR16,3,tepat,0,1
+2026-08-04,Pembeli tanpa kontrak,TR17,3,tepat,0,1
+2026-08-04,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-08-04,Tani Jaya Mekar,TF01,2,tepat,0,1
+2026-08-04,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-08-04,Tani Jaya Mekar,TF07,3,tepat,0,1
+2026-08-04,Tani Jaya Mekar,TF08,1,tepat,0,1
+2026-08-04,Pembeli tanpa kontrak,TF09,3,tepat,0,1
+2026-08-04,Gula Timur Lestari,TF15,2,tepat,0,1
+2026-08-04,Gula Timur Lestari,TF17,5,tepat,0,1
+2026-08-04,Gula Timur Lestari,TK09,2,tepat,0,1
+2026-08-04,Gudang Rantai Dingin Utama,FR01,1,stok hantu,13,0
+2026-08-04,Menara Sinyal Nusa,GF05,3,stok hantu,6,0
+2026-08-04,Pembeli tanpa kontrak,GF12,1,tepat,0,1
+2026-08-04,Menara Sinyal Nusa,GF16,2,tepat,0,1
+2026-08-04,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-08-05,Tani Jaya Mekar,TR14,1,tepat,0,1
+2026-08-05,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-08-05,Gula Timur Lestari,TR19,3,tepat,0,1
+2026-08-05,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-08-05,Gula Timur Lestari,TF02,5,tepat,0,1
+2026-08-05,Pembeli tanpa kontrak,TF03,2,tepat,0,1
+2026-08-05,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-08-05,Tani Jaya Mekar,TF12,3,tepat,0,1
+2026-08-05,Pembeli tanpa kontrak,TF13,1,tepat,0,1
+2026-08-05,Tani Jaya Mekar,TF14,1,tepat,0,1
+2026-08-05,Gula Timur Lestari,TF15,2,tepat,0,1
+2026-08-05,Gula Timur Lestari,TF16,1,tepat,0,1
+2026-08-05,Pembeli tanpa kontrak,TF17,6,stok hantu,4,0
+2026-08-05,Tani Jaya Mekar,TF18,1,tepat,0,1
+2026-08-05,Tani Jaya Mekar,TK05,5,stok habis,7,0
+2026-08-05,Gula Timur Lestari,TK08,12,stok habis,5,0
+2026-08-05,Gudang Rantai Dingin Utama,FR06,4,stok habis,14,0
+2026-08-05,Menara Sinyal Nusa,GF02,3,tepat,0,1
+2026-08-05,Pembeli tanpa kontrak,GF08,3,tepat,0,1
+2026-08-05,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-08-05,Pembeli tanpa kontrak,GF16,2,tepat,0,1
+2026-08-06,Gula Timur Lestari,TR08,2,tepat,0,1
+2026-08-06,Gula Timur Lestari,TR20,3,tepat,0,1
+2026-08-06,Gula Timur Lestari,TF02,3,tepat,0,1
+2026-08-06,Pembeli tanpa kontrak,TF05,1,tepat,0,1
+2026-08-06,Gula Timur Lestari,TF07,1,tepat,0,1
+2026-08-06,Tani Jaya Mekar,TF09,3,tepat,0,1
+2026-08-06,Pembeli tanpa kontrak,TF10,6,tepat,0,1
+2026-08-06,Gula Timur Lestari,TF12,2,tepat,0,1
+2026-08-06,Tani Jaya Mekar,TF14,10,tepat,0,1
+2026-08-06,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-08-06,Pembeli tanpa kontrak,TK02,1,tepat,0,1
+2026-08-06,Tani Jaya Mekar,TH01,3,tepat,0,1
+2026-08-06,Tani Jaya Mekar,TH04,2,tepat,0,1
+2026-08-06,Gudang Rantai Dingin Utama,FR13,3,tepat,0,1
+2026-08-06,Gudang Rantai Dingin Utama,FB02,6,stok habis,10,0
+2026-08-06,Gudang Rantai Dingin Utama,FB03,1,tepat,0,1
+2026-08-06,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-08-06,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-08-06,Menara Sinyal Nusa,GF17,3,tepat,0,1
+2026-08-06,Menara Sinyal Nusa,GF18,1,salah kirim,2,0
+2026-08-07,Tani Jaya Mekar,TR06,1,tepat,0,1
+2026-08-07,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-08-07,Pembeli tanpa kontrak,TR16,6,tepat,0,1
+2026-08-07,Gula Timur Lestari,TR17,1,tepat,0,1
+2026-08-07,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-08-07,Pembeli tanpa kontrak,TF05,5,tepat,0,1
+2026-08-07,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-08-07,Tani Jaya Mekar,TF10,2,tepat,0,1
+2026-08-07,Gula Timur Lestari,TF11,3,tepat,0,1
+2026-08-07,Gula Timur Lestari,TF14,1,tepat,0,1
+2026-08-07,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-08-07,Gula Timur Lestari,TF17,6,stok hantu,8,0
+2026-08-07,Pembeli tanpa kontrak,TK02,5,stok habis,10,0
+2026-08-07,Tani Jaya Mekar,TH11,1,tepat,0,1
+2026-08-07,Tani Jaya Mekar,TH12,2,tepat,0,1
+2026-08-07,Tani Jaya Mekar,TH14,2,stok hantu,6,0
+2026-08-07,Kertas Brantas,FR09,1,tepat,0,1
+2026-08-07,Gudang Rantai Dingin Utama,FR16,1,tepat,0,1
+2026-08-07,Pembeli tanpa kontrak,FB08,1,tepat,0,1
+2026-08-07,Pembeli tanpa kontrak,GF02,1,tepat,0,1
+2026-08-07,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-08-07,Menara Sinyal Nusa,GF08,1,tepat,0,1
+2026-08-07,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-08-07,Pembeli tanpa kontrak,GF14,2,tepat,0,1
+2026-08-07,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-08-07,Menara Sinyal Nusa,GF16,5,tepat,0,1
+2026-08-08,Gula Timur Lestari,TR06,1,tepat,0,1
+2026-08-08,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-08-08,Gula Timur Lestari,TR10,4,tepat,0,1
+2026-08-08,Pembeli tanpa kontrak,TR15,2,tepat,0,1
+2026-08-08,Tani Jaya Mekar,TR17,5,tepat,0,1
+2026-08-08,Pembeli tanpa kontrak,TR19,1,tepat,0,1
+2026-08-08,Gula Timur Lestari,TR20,1,tepat,0,1
+2026-08-08,Gula Timur Lestari,TF04,1,tepat,0,1
+2026-08-08,Pembeli tanpa kontrak,TF06,4,tepat,0,1
+2026-08-08,Gula Timur Lestari,TF07,4,tepat,0,1
+2026-08-08,Gula Timur Lestari,TF09,1,tepat,0,1
+2026-08-08,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-08-08,Tani Jaya Mekar,TF17,1,stok hantu,5,0
+2026-08-08,Tani Jaya Mekar,TH06,1,tepat,0,1
+2026-08-08,Pembeli tanpa kontrak,FR17,3,stok habis,15,0
+2026-08-08,Pembeli tanpa kontrak,GF01,6,tepat,0,1
+2026-08-08,Pembeli tanpa kontrak,GF02,1,tepat,0,1
+2026-08-08,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-08-08,Pembeli tanpa kontrak,GF11,2,tepat,0,1
+2026-08-08,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-08-08,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-08-10,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-08-10,Gula Timur Lestari,TR14,1,tepat,0,1
+2026-08-10,Gula Timur Lestari,TR15,7,tepat,0,1
+2026-08-10,Pembeli tanpa kontrak,TR17,4,tepat,0,1
+2026-08-10,Pembeli tanpa kontrak,TR20,1,tepat,0,1
+2026-08-10,Pembeli tanpa kontrak,TF01,1,tepat,0,1
+2026-08-10,Gula Timur Lestari,TF04,1,tepat,0,1
+2026-08-10,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-08-10,Tani Jaya Mekar,TF14,6,stok hantu,5,0
+2026-08-10,Tani Jaya Mekar,TF16,3,tepat,0,1
+2026-08-10,Tani Jaya Mekar,TH01,5,stok habis,9,0
+2026-08-10,Tani Jaya Mekar,TH14,1,stok habis,7,0
+2026-08-10,Pembeli tanpa kontrak,FR20,1,tepat,0,1
+2026-08-10,Pembeli tanpa kontrak,FB06,1,tepat,0,1
+2026-08-10,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-08-10,Pembeli tanpa kontrak,GF05,6,tepat,0,1
+2026-08-10,Pembeli tanpa kontrak,GF08,2,tepat,0,1
+2026-08-10,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-08-10,Pembeli tanpa kontrak,GA04,1,tepat,0,1
+2026-08-11,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-08-11,Gula Timur Lestari,TR12,2,tepat,0,1
+2026-08-11,Pembeli tanpa kontrak,TR16,4,tepat,0,1
+2026-08-11,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-08-11,Pembeli tanpa kontrak,TR20,3,tepat,0,1
+2026-08-11,Tani Jaya Mekar,TF01,1,tepat,0,1
+2026-08-11,Tani Jaya Mekar,TF02,2,tepat,0,1
+2026-08-11,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-08-11,Gula Timur Lestari,TF09,2,tepat,0,1
+2026-08-11,Gula Timur Lestari,TF11,3,tepat,0,1
+2026-08-11,Gula Timur Lestari,TF14,1,stok hantu,4,0
+2026-08-11,Gula Timur Lestari,TF15,2,tepat,0,1
+2026-08-11,Tani Jaya Mekar,TF17,3,stok hantu,4,0
+2026-08-11,Tani Jaya Mekar,TF18,1,tepat,0,1
+2026-08-11,Tani Jaya Mekar,TK09,1,tepat,0,1
+2026-08-11,Pembeli tanpa kontrak,TK13,1,tepat,0,1
+2026-08-11,Gula Timur Lestari,TH06,1,tepat,0,1
+2026-08-11,Kertas Brantas,FR06,10,stok habis,12,0
+2026-08-11,Gudang Rantai Dingin Utama,FB09,1,tepat,0,1
+2026-08-11,Pembeli tanpa kontrak,GF07,2,tepat,0,1
+2026-08-11,Menara Sinyal Nusa,GF11,3,tepat,0,1
+2026-08-11,Pembeli tanpa kontrak,GF15,2,tepat,0,1
+2026-08-11,Menara Sinyal Nusa,GF17,1,tepat,0,1
+2026-08-11,Menara Sinyal Nusa,GF18,2,tepat,0,1
+2026-08-12,Tani Jaya Mekar,TR06,2,tepat,0,1
+2026-08-12,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-08-12,Tani Jaya Mekar,TR12,1,tepat,0,1
+2026-08-12,Pembeli tanpa kontrak,TR19,1,tepat,0,1
+2026-08-12,Pembeli tanpa kontrak,TR20,1,tepat,0,1
+2026-08-12,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-08-12,Pembeli tanpa kontrak,TF04,2,tepat,0,1
+2026-08-12,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-08-12,Gula Timur Lestari,TF07,1,tepat,0,1
+2026-08-12,Pembeli tanpa kontrak,TF08,1,tepat,0,1
+2026-08-12,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-08-12,Gula Timur Lestari,TF14,2,stok hantu,6,0
+2026-08-12,Gula Timur Lestari,TF17,2,stok hantu,7,0
+2026-08-12,Pembeli tanpa kontrak,TF18,1,tepat,0,1
+2026-08-12,Pembeli tanpa kontrak,FR02,1,tepat,0,1
+2026-08-12,Pembeli tanpa kontrak,FR19,2,tepat,0,1
+2026-08-12,Kertas Brantas,FB04,1,tepat,0,1
+2026-08-12,Pembeli tanpa kontrak,GF01,5,tepat,0,1
+2026-08-12,Pembeli tanpa kontrak,GF02,5,tepat,0,1
+2026-08-12,Menara Sinyal Nusa,GF05,1,tepat,0,1
+2026-08-12,Pembeli tanpa kontrak,GF11,3,tepat,0,1
+2026-08-12,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-08-12,Menara Sinyal Nusa,GF16,1,tepat,0,1
+2026-08-12,Menara Sinyal Nusa,GF17,3,tepat,0,1
+2026-08-12,Pembeli tanpa kontrak,GA07,2,tepat,0,1
+2026-08-13,Gula Timur Lestari,TR04,1,tepat,0,1
+2026-08-13,Gula Timur Lestari,TR11,3,tepat,0,1
+2026-08-13,Pembeli tanpa kontrak,TR19,2,tepat,0,1
+2026-08-13,Pembeli tanpa kontrak,TR20,1,tepat,0,1
+2026-08-13,Pembeli tanpa kontrak,TF02,2,tepat,0,1
+2026-08-13,Gula Timur Lestari,TF03,2,tepat,0,1
+2026-08-13,Tani Jaya Mekar,TF05,2,tepat,0,1
+2026-08-13,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-08-13,Pembeli tanpa kontrak,TF11,1,tepat,0,1
+2026-08-13,Gula Timur Lestari,TF14,2,stok hantu,4,0
+2026-08-13,Tani Jaya Mekar,TF15,3,tepat,0,1
+2026-08-13,Pembeli tanpa kontrak,TF16,3,tepat,0,1
+2026-08-13,Tani Jaya Mekar,TK09,1,tepat,0,1
+2026-08-13,Gula Timur Lestari,TK13,2,tepat,0,1
+2026-08-13,Tani Jaya Mekar,TH12,2,tepat,0,1
+2026-08-13,Gudang Rantai Dingin Utama,FR02,1,salah kirim,2,0
+2026-08-13,Pembeli tanpa kontrak,FR05,2,tepat,0,1
+2026-08-13,Kertas Brantas,FR11,1,tepat,0,1
+2026-08-13,Gudang Rantai Dingin Utama,FR13,1,tepat,0,1
+2026-08-13,Kertas Brantas,FR17,1,stok hantu,10,0
+2026-08-13,Kertas Brantas,FR19,2,tepat,0,1
+2026-08-13,Pembeli tanpa kontrak,GF02,2,tepat,0,1
+2026-08-13,Menara Sinyal Nusa,GF07,3,tepat,0,1
+2026-08-13,Menara Sinyal Nusa,GF09,2,tepat,0,1
+2026-08-13,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-08-13,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-08-13,Menara Sinyal Nusa,GF17,4,salah rak,3,0
+2026-08-14,Tani Jaya Mekar,TR06,3,tepat,0,1
+2026-08-14,Tani Jaya Mekar,TR07,2,tepat,0,1
+2026-08-14,Pembeli tanpa kontrak,TR09,5,tepat,0,1
+2026-08-14,Pembeli tanpa kontrak,TR15,1,tepat,0,1
+2026-08-14,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-08-14,Gula Timur Lestari,TR20,4,tepat,0,1
+2026-08-14,Gula Timur Lestari,TF01,3,tepat,0,1
+2026-08-14,Gula Timur Lestari,TF02,2,tepat,0,1
+2026-08-14,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-08-14,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-08-14,Tani Jaya Mekar,TF09,5,tepat,0,1
+2026-08-14,Gula Timur Lestari,TF12,2,tepat,0,1
+2026-08-14,Gula Timur Lestari,TF13,6,tepat,0,1
+2026-08-14,Gula Timur Lestari,TF14,4,stok hantu,4,0
+2026-08-14,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-08-14,Tani Jaya Mekar,TF16,2,tepat,0,1
+2026-08-14,Pembeli tanpa kontrak,TF18,4,tepat,0,1
+2026-08-14,Tani Jaya Mekar,TK14,1,tepat,0,1
+2026-08-14,Tani Jaya Mekar,TK16,2,tepat,0,1
+2026-08-14,Tani Jaya Mekar,TH03,1,tepat,0,1
+2026-08-14,Pembeli tanpa kontrak,TH11,1,tepat,0,1
+2026-08-14,Pembeli tanpa kontrak,TH12,5,tepat,0,1
+2026-08-14,Gudang Rantai Dingin Utama,FR17,1,stok hantu,10,0
+2026-08-14,Gudang Rantai Dingin Utama,FB05,2,tepat,0,1
+2026-08-14,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-08-14,Pembeli tanpa kontrak,GF04,2,tepat,0,1
+2026-08-14,Pembeli tanpa kontrak,GF06,3,tepat,0,1
+2026-08-14,Menara Sinyal Nusa,GF08,2,tepat,0,1
+2026-08-14,Pembeli tanpa kontrak,GF14,2,tepat,0,1
+2026-08-14,Menara Sinyal Nusa,GF15,2,tepat,0,1
+2026-08-15,Gula Timur Lestari,TR06,1,tepat,0,1
+2026-08-15,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-08-15,Tani Jaya Mekar,TR11,1,tepat,0,1
+2026-08-15,Pembeli tanpa kontrak,TR12,1,tepat,0,1
+2026-08-15,Pembeli tanpa kontrak,TR15,4,tepat,0,1
+2026-08-15,Gula Timur Lestari,TR16,1,tepat,0,1
+2026-08-15,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-08-15,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-08-15,Tani Jaya Mekar,TF02,2,tepat,0,1
+2026-08-15,Tani Jaya Mekar,TF06,4,tepat,0,1
+2026-08-15,Pembeli tanpa kontrak,TF12,1,tepat,0,1
+2026-08-15,Tani Jaya Mekar,TF13,3,tepat,0,1
+2026-08-15,Pembeli tanpa kontrak,TF16,4,tepat,0,1
+2026-08-15,Pembeli tanpa kontrak,TF18,1,tepat,0,1
+2026-08-15,Gula Timur Lestari,TH07,1,tepat,0,1
+2026-08-15,Pembeli tanpa kontrak,TH12,1,tepat,0,1
+2026-08-15,Gudang Rantai Dingin Utama,FR02,1,tepat,0,1
+2026-08-15,Kertas Brantas,FR17,3,stok habis,9,0
+2026-08-15,Pembeli tanpa kontrak,FB04,7,tepat,0,1
+2026-08-15,Menara Sinyal Nusa,GF05,1,tepat,0,1
+2026-08-15,Menara Sinyal Nusa,GF13,2,tepat,0,1
+2026-08-15,Menara Sinyal Nusa,GF14,2,tepat,0,1
+2026-08-15,Pembeli tanpa kontrak,GF16,2,tepat,0,1
+2026-08-17,Tani Jaya Mekar,TR02,1,tepat,0,1
+2026-08-17,Pembeli tanpa kontrak,TR08,2,tepat,0,1
+2026-08-17,Tani Jaya Mekar,TR09,1,tepat,0,1
+2026-08-17,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-08-17,Gula Timur Lestari,TR11,4,tepat,0,1
+2026-08-17,Gula Timur Lestari,TR15,1,tepat,0,1
+2026-08-17,Tani Jaya Mekar,TR17,2,tepat,0,1
+2026-08-17,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-08-17,Tani Jaya Mekar,TR22,3,tepat,0,1
+2026-08-17,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-08-17,Tani Jaya Mekar,TF04,2,tepat,0,1
+2026-08-17,Gula Timur Lestari,TF07,2,tepat,0,1
+2026-08-17,Pembeli tanpa kontrak,TF08,3,tepat,0,1
+2026-08-17,Gula Timur Lestari,TF09,4,tepat,0,1
+2026-08-17,Tani Jaya Mekar,TF13,1,tepat,0,1
+2026-08-17,Pembeli tanpa kontrak,TF14,2,tepat,0,1
+2026-08-17,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-08-17,Tani Jaya Mekar,TF17,1,stok habis,7,0
+2026-08-17,Tani Jaya Mekar,TH14,2,tepat,0,1
+2026-08-17,Kertas Brantas,FR05,2,tepat,0,1
+2026-08-17,Pembeli tanpa kontrak,FR16,4,tepat,0,1
+2026-08-17,Pembeli tanpa kontrak,FB10,3,salah rak,9,0
+2026-08-17,Menara Sinyal Nusa,GF05,2,tepat,0,1
+2026-08-17,Menara Sinyal Nusa,GF13,2,tepat,0,1
+2026-08-17,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-08-17,Pembeli tanpa kontrak,GF17,4,salah rak,7,0
+2026-08-18,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-08-18,Gula Timur Lestari,TR06,7,tepat,0,1
+2026-08-18,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-08-18,Gula Timur Lestari,TR15,8,tepat,0,1
+2026-08-18,Pembeli tanpa kontrak,TR20,1,tepat,0,1
+2026-08-18,Pembeli tanpa kontrak,TF04,4,tepat,0,1
+2026-08-18,Pembeli tanpa kontrak,TF05,7,tepat,0,1
+2026-08-18,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-08-18,Pembeli tanpa kontrak,TF07,8,tepat,0,1
+2026-08-18,Tani Jaya Mekar,TF11,3,tepat,0,1
+2026-08-18,Pembeli tanpa kontrak,TF15,2,tepat,0,1
+2026-08-18,Pembeli tanpa kontrak,TF17,8,stok habis,6,0
+2026-08-18,Pembeli tanpa kontrak,TH05,1,tepat,0,1
+2026-08-18,Gudang Rantai Dingin Utama,FR01,1,stok hantu,14,0
+2026-08-18,Pembeli tanpa kontrak,FR09,2,tepat,0,1
+2026-08-18,Kertas Brantas,FR19,2,tepat,0,1
+2026-08-18,Gudang Rantai Dingin Utama,FB08,1,stok habis,17,0
+2026-08-18,Pembeli tanpa kontrak,GF02,2,tepat,0,1
+2026-08-18,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-08-18,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-08-18,Menara Sinyal Nusa,GF09,5,tepat,0,1
+2026-08-18,Pembeli tanpa kontrak,GF10,2,tepat,0,1
+2026-08-18,Pembeli tanpa kontrak,GF14,2,salah kirim,2,1
+2026-08-18,Pembeli tanpa kontrak,GF16,6,tepat,0,1
+2026-08-18,Pembeli tanpa kontrak,GF17,1,salah rak,2,1
+2026-08-18,Pembeli tanpa kontrak,GF18,1,tepat,0,1
+2026-08-19,Gula Timur Lestari,TR07,2,tepat,0,1
+2026-08-19,Gula Timur Lestari,TR08,4,tepat,0,1
+2026-08-19,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-08-19,Pembeli tanpa kontrak,TR11,3,tepat,0,1
+2026-08-19,Gula Timur Lestari,TR15,1,tepat,0,1
+2026-08-19,Pembeli tanpa kontrak,TR16,1,tepat,0,1
+2026-08-19,Gula Timur Lestari,TR20,2,tepat,0,1
+2026-08-19,Pembeli tanpa kontrak,TF02,2,tepat,0,1
+2026-08-19,Gula Timur Lestari,TF06,2,tepat,0,1
+2026-08-19,Pembeli tanpa kontrak,TF09,3,tepat,0,1
+2026-08-19,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-08-19,Tani Jaya Mekar,TF13,2,tepat,0,1
+2026-08-19,Gula Timur Lestari,TF14,1,tepat,0,1
+2026-08-19,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-08-19,Tani Jaya Mekar,TF16,1,tepat,0,1
+2026-08-19,Tani Jaya Mekar,TF17,1,stok habis,6,0
+2026-08-19,Gula Timur Lestari,TK09,4,tepat,0,1
+2026-08-19,Gula Timur Lestari,TH14,4,tepat,0,1
+2026-08-19,Pembeli tanpa kontrak,FR14,2,tepat,0,1
+2026-08-19,Pembeli tanpa kontrak,FB03,2,salah rak,3,0
+2026-08-19,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-08-19,Menara Sinyal Nusa,GF04,2,tepat,0,1
+2026-08-19,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-08-19,Pembeli tanpa kontrak,GF07,2,tepat,0,1
+2026-08-19,Menara Sinyal Nusa,GF10,3,tepat,0,1
+2026-08-19,Pembeli tanpa kontrak,GF13,2,tepat,0,1
+2026-08-19,Pembeli tanpa kontrak,GF14,3,tepat,0,1
+2026-08-19,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-08-19,Pembeli tanpa kontrak,GF16,6,tepat,0,1
+2026-08-19,Menara Sinyal Nusa,GF18,1,salah kirim,2,0
+2026-08-20,Gula Timur Lestari,TR04,1,tepat,0,1
+2026-08-20,Pembeli tanpa kontrak,TR08,6,tepat,0,1
+2026-08-20,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-08-20,Tani Jaya Mekar,TR10,7,tepat,0,1
+2026-08-20,Pembeli tanpa kontrak,TR11,2,tepat,0,1
+2026-08-20,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-08-20,Pembeli tanpa kontrak,TF02,1,tepat,0,1
+2026-08-20,Pembeli tanpa kontrak,TF03,2,tepat,0,1
+2026-08-20,Tani Jaya Mekar,TF04,2,tepat,0,1
+2026-08-20,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-08-20,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-08-20,Tani Jaya Mekar,TF07,3,tepat,0,1
+2026-08-20,Tani Jaya Mekar,TF15,3,tepat,0,1
+2026-08-20,Tani Jaya Mekar,TK09,3,tepat,0,1
+2026-08-20,Tani Jaya Mekar,TK13,2,tepat,0,1
+2026-08-20,Pembeli tanpa kontrak,TH08,2,tepat,0,1
+2026-08-20,Kertas Brantas,FB11,1,tepat,0,1
+2026-08-20,Pembeli tanpa kontrak,GF04,5,tepat,0,1
+2026-08-20,Menara Sinyal Nusa,GF06,2,tepat,0,1
+2026-08-20,Menara Sinyal Nusa,GF11,4,tepat,0,1
+2026-08-20,Pembeli tanpa kontrak,GF17,1,tepat,0,1
+2026-08-20,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-08-20,Pembeli tanpa kontrak,GA11,1,tepat,0,1
+2026-08-21,Gula Timur Lestari,TR06,4,tepat,0,1
+2026-08-21,Tani Jaya Mekar,TR07,4,tepat,0,1
+2026-08-21,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-08-21,Gula Timur Lestari,TR11,4,stok hantu,6,0
+2026-08-21,Tani Jaya Mekar,TR12,1,tepat,0,1
+2026-08-21,Pembeli tanpa kontrak,TR17,1,tepat,0,1
+2026-08-21,Gula Timur Lestari,TR19,2,tepat,0,1
+2026-08-21,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-08-21,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-08-21,Gula Timur Lestari,TF08,1,tepat,0,1
+2026-08-21,Pembeli tanpa kontrak,TF09,2,tepat,0,1
+2026-08-21,Pembeli tanpa kontrak,TF14,3,tepat,0,1
+2026-08-21,Gula Timur Lestari,TF17,1,salah rak,2,0
+2026-08-21,Gula Timur Lestari,TK02,1,tepat,0,1
+2026-08-21,Tani Jaya Mekar,TH01,3,stok habis,8,0
+2026-08-21,Gula Timur Lestari,TH05,1,tepat,0,1
+2026-08-21,Kertas Brantas,FR13,2,tepat,0,1
+2026-08-21,Gudang Rantai Dingin Utama,FR16,2,tepat,0,1
+2026-08-21,Pembeli tanpa kontrak,FB05,17,stok habis,5,0
+2026-08-21,Gudang Rantai Dingin Utama,FB06,2,tepat,0,1
+2026-08-21,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-08-21,Pembeli tanpa kontrak,GF02,1,tepat,0,1
+2026-08-21,Menara Sinyal Nusa,GF03,2,tepat,0,1
+2026-08-21,Menara Sinyal Nusa,GF06,2,tepat,0,1
+2026-08-21,Pembeli tanpa kontrak,GF09,2,tepat,0,1
+2026-08-21,Menara Sinyal Nusa,GF13,8,tepat,0,1
+2026-08-21,Menara Sinyal Nusa,GF14,4,tepat,0,1
+2026-08-22,Tani Jaya Mekar,TR02,1,tepat,0,1
+2026-08-22,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-08-22,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-08-22,Pembeli tanpa kontrak,TR11,1,tepat,0,1
+2026-08-22,Tani Jaya Mekar,TR14,2,tepat,0,1
+2026-08-22,Gula Timur Lestari,TR16,3,tepat,0,1
+2026-08-22,Pembeli tanpa kontrak,TR19,1,tepat,0,1
+2026-08-22,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-08-22,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-08-22,Tani Jaya Mekar,TF16,3,tepat,0,1
+2026-08-22,Gula Timur Lestari,TK01,2,stok hantu,12,0
+2026-08-22,Gula Timur Lestari,TH05,2,tepat,0,1
+2026-08-22,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-08-22,Pembeli tanpa kontrak,GF04,1,tepat,0,1
+2026-08-22,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-08-22,Menara Sinyal Nusa,GF08,5,tepat,0,1
+2026-08-22,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-08-22,Pembeli tanpa kontrak,GF14,6,tepat,0,1
+2026-08-22,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-08-22,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-08-22,Menara Sinyal Nusa,GF17,3,tepat,0,1
+2026-08-24,Tani Jaya Mekar,TR02,6,salah rak,6,0
+2026-08-24,Tani Jaya Mekar,TR08,4,tepat,0,1
+2026-08-24,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-08-24,Pembeli tanpa kontrak,TR16,1,tepat,0,1
+2026-08-24,Gula Timur Lestari,TR19,4,tepat,0,1
+2026-08-24,Gula Timur Lestari,TR20,1,tepat,0,1
+2026-08-24,Pembeli tanpa kontrak,TF02,4,tepat,0,1
+2026-08-24,Tani Jaya Mekar,TF03,2,tepat,0,1
+2026-08-24,Tani Jaya Mekar,TF05,5,tepat,0,1
+2026-08-24,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-08-24,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-08-24,Tani Jaya Mekar,TF09,3,tepat,0,1
+2026-08-24,Tani Jaya Mekar,TF10,1,tepat,0,1
+2026-08-24,Pembeli tanpa kontrak,TF11,2,tepat,0,1
+2026-08-24,Pembeli tanpa kontrak,TF14,2,tepat,0,1
+2026-08-24,Gula Timur Lestari,TF15,3,tepat,0,1
+2026-08-24,Gula Timur Lestari,TK09,2,stok habis,8,0
+2026-08-24,Gula Timur Lestari,TH03,2,tepat,0,1
+2026-08-24,Gula Timur Lestari,TH06,6,tepat,0,1
+2026-08-24,Gudang Rantai Dingin Utama,FB03,1,salah rak,5,0
+2026-08-24,Pembeli tanpa kontrak,FB04,1,tepat,0,1
+2026-08-24,Pembeli tanpa kontrak,GF02,4,tepat,0,1
+2026-08-24,Menara Sinyal Nusa,GF03,3,tepat,0,1
+2026-08-24,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-08-24,Pembeli tanpa kontrak,GF09,1,tepat,0,1
+2026-08-24,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-08-24,Pembeli tanpa kontrak,GF12,1,tepat,0,1
+2026-08-24,Menara Sinyal Nusa,GF13,2,tepat,0,1
+2026-08-24,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-08-24,Menara Sinyal Nusa,GF17,1,tepat,0,1
+2026-08-25,Gula Timur Lestari,TR04,3,tepat,0,1
+2026-08-25,Tani Jaya Mekar,TR07,1,tepat,0,1
+2026-08-25,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-08-25,Gula Timur Lestari,TR10,2,tepat,0,1
+2026-08-25,Tani Jaya Mekar,TR11,1,stok hantu,4,0
+2026-08-25,Tani Jaya Mekar,TR17,7,tepat,0,1
+2026-08-25,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-08-25,Tani Jaya Mekar,TR20,2,tepat,0,1
+2026-08-25,Gula Timur Lestari,TF01,1,tepat,0,1
+2026-08-25,Tani Jaya Mekar,TF02,5,tepat,0,1
+2026-08-25,Gula Timur Lestari,TF03,2,tepat,0,1
+2026-08-25,Tani Jaya Mekar,TF06,2,tepat,0,1
+2026-08-25,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-08-25,Gula Timur Lestari,TF11,3,tepat,0,1
+2026-08-25,Pembeli tanpa kontrak,TF15,5,tepat,0,1
+2026-08-25,Gula Timur Lestari,TF17,1,salah rak,2,0
+2026-08-25,Tani Jaya Mekar,TF18,5,tepat,0,1
+2026-08-25,Kertas Brantas,FR01,2,tepat,0,1
+2026-08-25,Gudang Rantai Dingin Utama,FR09,1,tepat,0,1
+2026-08-25,Kertas Brantas,FR14,2,tepat,0,1
+2026-08-25,Gudang Rantai Dingin Utama,FR20,1,tepat,0,1
+2026-08-25,Pembeli tanpa kontrak,FB04,1,tepat,0,1
+2026-08-25,Kertas Brantas,FB11,1,tepat,0,1
+2026-08-25,Menara Sinyal Nusa,GF01,2,tepat,0,1
+2026-08-25,Pembeli tanpa kontrak,GF06,1,tepat,0,1
+2026-08-25,Menara Sinyal Nusa,GF10,2,tepat,0,1
+2026-08-25,Menara Sinyal Nusa,GF11,2,tepat,0,1
+2026-08-25,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-08-25,Pembeli tanpa kontrak,GF15,4,tepat,0,1
+2026-08-25,Menara Sinyal Nusa,GF17,2,tepat,0,1
+2026-08-25,Menara Sinyal Nusa,GA09,1,tepat,0,1
+2026-08-26,Gula Timur Lestari,TR20,2,tepat,0,1
+2026-08-26,Gula Timur Lestari,TF01,1,tepat,0,1
+2026-08-26,Gula Timur Lestari,TF02,2,salah kirim,2,0
+2026-08-26,Pembeli tanpa kontrak,TF11,4,tepat,0,1
+2026-08-26,Gula Timur Lestari,TF12,1,tepat,0,1
+2026-08-26,Pembeli tanpa kontrak,TF14,2,tepat,0,1
+2026-08-26,Pembeli tanpa kontrak,TF15,3,tepat,0,1
+2026-08-26,Tani Jaya Mekar,TF17,1,salah rak,4,0
+2026-08-26,Pembeli tanpa kontrak,TH05,3,tepat,0,1
+2026-08-26,Tani Jaya Mekar,TH09,4,tepat,0,1
+2026-08-26,Tani Jaya Mekar,TH12,1,tepat,0,1
+2026-08-26,Pembeli tanpa kontrak,FR05,1,tepat,0,1
+2026-08-26,Gudang Rantai Dingin Utama,FR19,3,tepat,0,1
+2026-08-26,Pembeli tanpa kontrak,GF02,4,tepat,0,1
+2026-08-26,Pembeli tanpa kontrak,GF06,2,tepat,0,1
+2026-08-26,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-08-26,Pembeli tanpa kontrak,GF15,3,tepat,0,1
+2026-08-26,Menara Sinyal Nusa,GF17,1,stok hantu,6,0
+2026-08-26,Menara Sinyal Nusa,GA06,3,stok hantu,16,0
+2026-08-27,Tani Jaya Mekar,TR07,3,tepat,0,1
+2026-08-27,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-08-27,Gula Timur Lestari,TR12,2,tepat,0,1
+2026-08-27,Gula Timur Lestari,TR15,3,tepat,0,1
+2026-08-27,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-08-27,Tani Jaya Mekar,TR20,4,tepat,0,1
+2026-08-27,Gula Timur Lestari,TF02,3,tepat,0,1
+2026-08-27,Pembeli tanpa kontrak,TF03,1,tepat,0,1
+2026-08-27,Pembeli tanpa kontrak,TF04,2,tepat,0,1
+2026-08-27,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-08-27,Gula Timur Lestari,TF15,3,tepat,0,1
+2026-08-27,Gula Timur Lestari,TH02,1,tepat,0,1
+2026-08-27,Pembeli tanpa kontrak,TH07,1,stok hantu,8,0
+2026-08-27,Gula Timur Lestari,TH13,7,stok habis,13,0
+2026-08-27,Gudang Rantai Dingin Utama,FR01,1,tepat,0,1
+2026-08-27,Gudang Rantai Dingin Utama,FR02,1,tepat,0,1
+2026-08-27,Kertas Brantas,FR04,1,tepat,0,1
+2026-08-27,Gudang Rantai Dingin Utama,FR09,2,stok habis,12,0
+2026-08-27,Kertas Brantas,FR18,5,tepat,0,1
+2026-08-27,Pembeli tanpa kontrak,FR19,2,tepat,0,1
+2026-08-27,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-08-27,Pembeli tanpa kontrak,GF04,1,tepat,0,1
+2026-08-27,Pembeli tanpa kontrak,GF06,2,tepat,0,1
+2026-08-27,Pembeli tanpa kontrak,GF07,3,stok hantu,7,0
+2026-08-27,Menara Sinyal Nusa,GF08,1,tepat,0,1
+2026-08-27,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-08-27,Menara Sinyal Nusa,GF12,1,tepat,0,1
+2026-08-27,Pembeli tanpa kontrak,GF16,3,tepat,0,1
+2026-08-28,Pembeli tanpa kontrak,TR04,1,tepat,0,1
+2026-08-28,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-08-28,Pembeli tanpa kontrak,TR14,1,tepat,0,1
+2026-08-28,Pembeli tanpa kontrak,TR15,2,tepat,0,1
+2026-08-28,Tani Jaya Mekar,TR17,1,tepat,0,1
+2026-08-28,Tani Jaya Mekar,TR19,5,salah rak,5,0
+2026-08-28,Tani Jaya Mekar,TF02,2,tepat,0,1
+2026-08-28,Tani Jaya Mekar,TF03,1,tepat,0,1
+2026-08-28,Tani Jaya Mekar,TF05,3,tepat,0,1
+2026-08-28,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-08-28,Tani Jaya Mekar,TF07,2,tepat,0,1
+2026-08-28,Pembeli tanpa kontrak,TF11,1,tepat,0,1
+2026-08-28,Tani Jaya Mekar,TF13,2,tepat,0,1
+2026-08-28,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-08-28,Pembeli tanpa kontrak,TF18,3,tepat,0,1
+2026-08-28,Tani Jaya Mekar,TH05,2,tepat,0,1
+2026-08-28,Gula Timur Lestari,TH06,1,tepat,0,1
+2026-08-28,Kertas Brantas,FR06,1,tepat,0,1
+2026-08-28,Pembeli tanpa kontrak,FB05,1,tepat,0,1
+2026-08-28,Pembeli tanpa kontrak,FB06,1,tepat,0,1
+2026-08-28,Gudang Rantai Dingin Utama,FB09,4,tepat,0,1
+2026-08-28,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-08-29,Pembeli tanpa kontrak,TR04,1,tepat,0,1
+2026-08-29,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-08-29,Tani Jaya Mekar,TR11,1,stok hantu,7,0
+2026-08-29,Tani Jaya Mekar,TF02,3,tepat,0,1
+2026-08-29,Pembeli tanpa kontrak,TF03,1,tepat,0,1
+2026-08-29,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-08-29,Pembeli tanpa kontrak,TF05,2,tepat,0,1
+2026-08-29,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-08-29,Tani Jaya Mekar,TF10,2,tepat,0,1
+2026-08-29,Gula Timur Lestari,TF11,3,tepat,0,1
+2026-08-29,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-08-29,Gula Timur Lestari,TF17,3,salah rak,2,0
+2026-08-29,Gula Timur Lestari,TH02,2,tepat,0,1
+2026-08-29,Tani Jaya Mekar,TH03,6,tepat,0,1
+2026-08-29,Pembeli tanpa kontrak,TH11,2,tepat,0,1
+2026-08-29,Gula Timur Lestari,TH14,1,tepat,0,1
+2026-08-29,Gudang Rantai Dingin Utama,FR13,1,tepat,0,1
+2026-08-29,Pembeli tanpa kontrak,FR14,2,tepat,0,1
+2026-08-29,Menara Sinyal Nusa,GF01,2,tepat,0,1
+2026-08-29,Menara Sinyal Nusa,GF05,2,tepat,0,1
+2026-08-29,Pembeli tanpa kontrak,GF11,3,tepat,0,1
+2026-08-29,Menara Sinyal Nusa,GF16,1,tepat,0,1
+2026-08-29,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-08-31,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-08-31,Gula Timur Lestari,TR11,3,stok hantu,5,0
+2026-08-31,Gula Timur Lestari,TR12,1,tepat,0,1
+2026-08-31,Gula Timur Lestari,TR16,1,tepat,0,1
+2026-08-31,Pembeli tanpa kontrak,TR20,1,tepat,0,1
+2026-08-31,Pembeli tanpa kontrak,TF04,2,tepat,0,1
+2026-08-31,Tani Jaya Mekar,TF05,2,tepat,0,1
+2026-08-31,Tani Jaya Mekar,TF06,3,tepat,0,1
+2026-08-31,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-08-31,Gula Timur Lestari,TF11,2,tepat,0,1
+2026-08-31,Tani Jaya Mekar,TF12,1,tepat,0,1
+2026-08-31,Gula Timur Lestari,TF18,2,tepat,0,1
+2026-08-31,Tani Jaya Mekar,TH14,2,tepat,0,1
+2026-08-31,Kertas Brantas,FR02,3,tepat,0,1
+2026-08-31,Gudang Rantai Dingin Utama,FB09,5,stok habis,9,0
+2026-08-31,Menara Sinyal Nusa,GF08,1,tepat,0,1
+2026-08-31,Pembeli tanpa kontrak,GF09,2,tepat,0,1
+2026-08-31,Menara Sinyal Nusa,GF12,2,tepat,0,1
+2026-08-31,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-08-31,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-08-31,Pembeli tanpa kontrak,GF16,2,tepat,0,1
+2026-09-01,Pembeli tanpa kontrak,TR02,2,tepat,0,1
+2026-09-01,Tani Jaya Mekar,TR04,2,tepat,0,1
+2026-09-01,Gula Timur Lestari,TR07,1,tepat,0,1
+2026-09-01,Gula Timur Lestari,TR08,2,tepat,0,1
+2026-09-01,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-09-01,Tani Jaya Mekar,TR15,1,tepat,0,1
+2026-09-01,Tani Jaya Mekar,TF02,2,tepat,0,1
+2026-09-01,Gula Timur Lestari,TF03,1,tepat,0,1
+2026-09-01,Pembeli tanpa kontrak,TF04,1,tepat,0,1
+2026-09-01,Pembeli tanpa kontrak,TF05,1,tepat,0,1
+2026-09-01,Gula Timur Lestari,TF07,1,tepat,0,1
+2026-09-01,Gula Timur Lestari,TF10,6,tepat,0,1
+2026-09-01,Gula Timur Lestari,TF11,2,salah kirim,2,0
+2026-09-01,Gula Timur Lestari,TF14,3,tepat,0,1
+2026-09-01,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-09-01,Gula Timur Lestari,TK15,2,tepat,0,1
+2026-09-01,Gula Timur Lestari,TH05,4,tepat,0,1
+2026-09-01,Gudang Rantai Dingin Utama,FR09,1,tepat,0,1
+2026-09-01,Pembeli tanpa kontrak,FR17,1,tepat,0,1
+2026-09-01,Pembeli tanpa kontrak,FB02,4,stok habis,7,0
+2026-09-01,Gudang Rantai Dingin Utama,FB06,2,tepat,0,1
+2026-09-01,Gudang Rantai Dingin Utama,FB09,1,tepat,0,1
+2026-09-01,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-09-01,Pembeli tanpa kontrak,GA07,2,stok habis,12,0
+2026-09-02,Tani Jaya Mekar,TR02,3,tepat,0,1
+2026-09-02,Pembeli tanpa kontrak,TR06,2,tepat,0,1
+2026-09-02,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-09-02,Tani Jaya Mekar,TR11,2,tepat,0,1
+2026-09-02,Gula Timur Lestari,TR14,1,tepat,0,1
+2026-09-02,Tani Jaya Mekar,TR17,1,salah kirim,2,0
+2026-09-02,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-09-02,Pembeli tanpa kontrak,TF03,1,tepat,0,1
+2026-09-02,Tani Jaya Mekar,TF06,2,tepat,0,1
+2026-09-02,Gula Timur Lestari,TF07,2,tepat,0,1
+2026-09-02,Tani Jaya Mekar,TF10,4,tepat,0,1
+2026-09-02,Tani Jaya Mekar,TF11,2,tepat,0,1
+2026-09-02,Gula Timur Lestari,TF12,2,tepat,0,1
+2026-09-02,Gula Timur Lestari,TF13,2,tepat,0,1
+2026-09-02,Gula Timur Lestari,TF14,1,tepat,0,1
+2026-09-02,Tani Jaya Mekar,TF15,6,tepat,0,1
+2026-09-02,Gula Timur Lestari,TF16,1,tepat,0,1
+2026-09-02,Tani Jaya Mekar,TF18,2,tepat,0,1
+2026-09-02,Gula Timur Lestari,TH03,1,stok habis,9,0
+2026-09-02,Pembeli tanpa kontrak,TH04,1,tepat,0,1
+2026-09-02,Pembeli tanpa kontrak,FB05,2,tepat,0,1
+2026-09-02,Pembeli tanpa kontrak,FB09,5,stok habis,11,0
+2026-09-02,Gudang Rantai Dingin Utama,FB10,2,tepat,0,1
+2026-09-02,Menara Sinyal Nusa,GF04,4,tepat,0,1
+2026-09-02,Menara Sinyal Nusa,GF06,1,salah kirim,2,0
+2026-09-02,Menara Sinyal Nusa,GF08,1,tepat,0,1
+2026-09-02,Menara Sinyal Nusa,GF09,1,tepat,0,1
+2026-09-02,Menara Sinyal Nusa,GF10,1,tepat,0,1
+2026-09-02,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-09-02,Pembeli tanpa kontrak,GF18,3,tepat,0,1
+2026-09-03,Pembeli tanpa kontrak,TR02,3,salah kirim,2,1
+2026-09-03,Gula Timur Lestari,TR04,4,tepat,0,1
+2026-09-03,Tani Jaya Mekar,TR06,3,tepat,0,1
+2026-09-03,Pembeli tanpa kontrak,TR10,2,tepat,0,1
+2026-09-03,Tani Jaya Mekar,TR16,2,tepat,0,1
+2026-09-03,Tani Jaya Mekar,TR17,2,tepat,0,1
+2026-09-03,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-09-03,Pembeli tanpa kontrak,TR20,4,tepat,0,1
+2026-09-03,Tani Jaya Mekar,TF02,3,tepat,0,1
+2026-09-03,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-09-03,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-09-03,Pembeli tanpa kontrak,TF07,3,tepat,0,1
+2026-09-03,Tani Jaya Mekar,TF13,2,tepat,0,1
+2026-09-03,Tani Jaya Mekar,TF14,1,tepat,0,1
+2026-09-03,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-09-03,Gula Timur Lestari,TH05,3,stok habis,10,0
+2026-09-03,Gula Timur Lestari,TH06,1,tepat,0,1
+2026-09-03,Gula Timur Lestari,TH12,3,stok habis,16,0
+2026-09-03,Gudang Rantai Dingin Utama,FR02,5,tepat,0,1
+2026-09-03,Kertas Brantas,FR05,2,tepat,0,1
+2026-09-03,Pembeli tanpa kontrak,FR14,1,tepat,0,1
+2026-09-03,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-09-03,Pembeli tanpa kontrak,GF06,1,tepat,0,1
+2026-09-03,Menara Sinyal Nusa,GF07,1,stok hantu,5,0
+2026-09-03,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-09-03,Menara Sinyal Nusa,GF16,2,tepat,0,1
+2026-09-03,Menara Sinyal Nusa,GF17,1,stok hantu,6,0
+2026-09-03,Pembeli tanpa kontrak,GA06,2,tepat,0,1
+2026-09-04,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-09-04,Tani Jaya Mekar,TR08,2,tepat,0,1
+2026-09-04,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-09-04,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-09-04,Pembeli tanpa kontrak,TR14,1,tepat,0,1
+2026-09-04,Pembeli tanpa kontrak,TR16,3,tepat,0,1
+2026-09-04,Pembeli tanpa kontrak,TR19,2,tepat,0,1
+2026-09-04,Pembeli tanpa kontrak,TR20,1,tepat,0,1
+2026-09-04,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-09-04,Tani Jaya Mekar,TF03,4,tepat,0,1
+2026-09-04,Pembeli tanpa kontrak,TF04,10,tepat,0,1
+2026-09-04,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-09-04,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-09-04,Pembeli tanpa kontrak,TF11,2,tepat,0,1
+2026-09-04,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-09-04,Pembeli tanpa kontrak,TF14,1,tepat,0,1
+2026-09-04,Tani Jaya Mekar,TF15,4,tepat,0,1
+2026-09-04,Gula Timur Lestari,TF16,2,tepat,0,1
+2026-09-04,Gula Timur Lestari,TF17,1,salah rak,9,0
+2026-09-04,Gula Timur Lestari,TH02,2,tepat,0,1
+2026-09-04,Tani Jaya Mekar,TH11,3,stok hantu,8,0
+2026-09-04,Pembeli tanpa kontrak,TH12,1,stok habis,11,0
+2026-09-04,Gula Timur Lestari,TH14,2,tepat,0,1
+2026-09-04,Pembeli tanpa kontrak,FR08,2,tepat,0,1
+2026-09-04,Gudang Rantai Dingin Utama,FR13,2,tepat,0,1
+2026-09-04,Kertas Brantas,FR17,3,tepat,0,1
+2026-09-04,Kertas Brantas,FB04,2,tepat,0,1
+2026-09-04,Gudang Rantai Dingin Utama,FB14,2,tepat,0,1
+2026-09-04,Pembeli tanpa kontrak,GF01,7,tepat,0,1
+2026-09-04,Menara Sinyal Nusa,GF02,3,tepat,0,1
+2026-09-04,Menara Sinyal Nusa,GF03,2,tepat,0,1
+2026-09-04,Menara Sinyal Nusa,GF04,1,tepat,0,1
+2026-09-04,Menara Sinyal Nusa,GF06,2,tepat,0,1
+2026-09-04,Menara Sinyal Nusa,GF11,4,tepat,0,1
+2026-09-04,Pembeli tanpa kontrak,GF16,2,tepat,0,1
+2026-09-04,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-09-05,Tani Jaya Mekar,TR06,5,tepat,0,1
+2026-09-05,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-09-05,Tani Jaya Mekar,TR10,3,tepat,0,1
+2026-09-05,Pembeli tanpa kontrak,TR20,2,salah kirim,2,1
+2026-09-05,Pembeli tanpa kontrak,TF03,2,tepat,0,1
+2026-09-05,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-09-05,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-09-05,Tani Jaya Mekar,TF07,5,tepat,0,1
+2026-09-05,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-09-05,Gula Timur Lestari,TF14,3,tepat,0,1
+2026-09-05,Gula Timur Lestari,TF18,4,tepat,0,1
+2026-09-05,Pembeli tanpa kontrak,TH05,5,stok habis,7,0
+2026-09-05,Gula Timur Lestari,TH06,2,stok habis,9,0
+2026-09-05,Tani Jaya Mekar,TH12,2,stok habis,16,0
+2026-09-05,Pembeli tanpa kontrak,FR13,1,stok habis,6,0
+2026-09-05,Gudang Rantai Dingin Utama,FR18,1,tepat,0,1
+2026-09-05,Gudang Rantai Dingin Utama,FB04,1,tepat,0,1
+2026-09-05,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-09-05,Pembeli tanpa kontrak,GF04,1,tepat,0,1
+2026-09-05,Menara Sinyal Nusa,GF05,1,tepat,0,1
+2026-09-05,Pembeli tanpa kontrak,GF08,2,tepat,0,1
+2026-09-05,Pembeli tanpa kontrak,GF10,4,tepat,0,1
+2026-09-05,Menara Sinyal Nusa,GF11,2,tepat,0,1
+2026-09-05,Pembeli tanpa kontrak,GA09,1,salah rak,4,0
+2026-09-07,Pembeli tanpa kontrak,TR02,1,tepat,0,1
+2026-09-07,Tani Jaya Mekar,TR04,3,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,TR07,3,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,TR09,3,tepat,0,1
+2026-09-07,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-09-07,Gula Timur Lestari,TR12,3,tepat,0,1
+2026-09-07,Tani Jaya Mekar,TR15,1,tepat,0,1
+2026-09-07,Tani Jaya Mekar,TR16,1,tepat,0,1
+2026-09-07,Tani Jaya Mekar,TR19,2,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,TR20,5,salah kirim,2,1
+2026-09-07,Gula Timur Lestari,TF01,5,tepat,0,1
+2026-09-07,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-09-07,Tani Jaya Mekar,TF06,3,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,TF07,1,tepat,0,1
+2026-09-07,Gula Timur Lestari,TF08,3,tepat,0,1
+2026-09-07,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-09-07,Tani Jaya Mekar,TF11,2,tepat,0,1
+2026-09-07,Gula Timur Lestari,TF13,3,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-09-07,Gula Timur Lestari,TF16,8,tepat,0,1
+2026-09-07,Tani Jaya Mekar,TK06,1,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,TK09,2,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,TH06,4,stok habis,13,0
+2026-09-07,Gula Timur Lestari,TH13,3,tepat,0,1
+2026-09-07,Tani Jaya Mekar,TH14,2,tepat,0,1
+2026-09-07,Gudang Rantai Dingin Utama,FR14,3,stok habis,5,0
+2026-09-07,Pembeli tanpa kontrak,FR17,2,tepat,0,1
+2026-09-07,Kertas Brantas,FB03,3,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,GF02,2,tepat,0,1
+2026-09-07,Menara Sinyal Nusa,GF04,1,tepat,0,1
+2026-09-07,Menara Sinyal Nusa,GF08,2,tepat,0,1
+2026-09-07,Menara Sinyal Nusa,GF09,1,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,GF18,1,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,GA02,1,tepat,0,1
+2026-09-07,Pembeli tanpa kontrak,GA09,1,tepat,0,1
+2026-09-08,Tani Jaya Mekar,TR12,1,tepat,0,1
+2026-09-08,Tani Jaya Mekar,TR19,2,tepat,0,1
+2026-09-08,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-09-08,Tani Jaya Mekar,TF03,3,tepat,0,1
+2026-09-08,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-09-08,Pembeli tanpa kontrak,TF08,4,tepat,0,1
+2026-09-08,Pembeli tanpa kontrak,TF09,1,tepat,0,1
+2026-09-08,Gula Timur Lestari,TF10,6,tepat,0,1
+2026-09-08,Tani Jaya Mekar,TF11,2,tepat,0,1
+2026-09-08,Tani Jaya Mekar,TF16,2,tepat,0,1
+2026-09-08,Pembeli tanpa kontrak,TF18,5,tepat,0,1
+2026-09-08,Gudang Rantai Dingin Utama,FR06,1,tepat,0,1
+2026-09-08,Pembeli tanpa kontrak,GF01,7,salah kirim,2,1
+2026-09-08,Pembeli tanpa kontrak,GF14,2,stok hantu,8,0
+2026-09-08,Menara Sinyal Nusa,GF15,2,tepat,0,1
+2026-09-08,Pembeli tanpa kontrak,GF18,1,tepat,0,1
+2026-09-09,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-09-09,Pembeli tanpa kontrak,TR07,2,tepat,0,1
+2026-09-09,Tani Jaya Mekar,TR11,1,tepat,0,1
+2026-09-09,Tani Jaya Mekar,TR16,1,tepat,0,1
+2026-09-09,Pembeli tanpa kontrak,TR17,2,tepat,0,1
+2026-09-09,Tani Jaya Mekar,TR19,4,tepat,0,1
+2026-09-09,Pembeli tanpa kontrak,TR20,2,tepat,0,1
+2026-09-09,Pembeli tanpa kontrak,TF01,1,tepat,0,1
+2026-09-09,Gula Timur Lestari,TF03,1,tepat,0,1
+2026-09-09,Gula Timur Lestari,TF04,2,tepat,0,1
+2026-09-09,Gula Timur Lestari,TF05,2,tepat,0,1
+2026-09-09,Pembeli tanpa kontrak,TF07,1,tepat,0,1
+2026-09-09,Tani Jaya Mekar,TF08,3,stok hantu,8,0
+2026-09-09,Pembeli tanpa kontrak,TF09,5,tepat,0,1
+2026-09-09,Gula Timur Lestari,TF10,7,tepat,0,1
+2026-09-09,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-09-09,Pembeli tanpa kontrak,TF15,2,tepat,0,1
+2026-09-09,Gula Timur Lestari,TF17,1,salah rak,4,0
+2026-09-09,Pembeli tanpa kontrak,TH02,1,tepat,0,1
+2026-09-09,Pembeli tanpa kontrak,TH05,1,tepat,0,1
+2026-09-09,Kertas Brantas,FR06,2,tepat,0,1
+2026-09-09,Pembeli tanpa kontrak,FR19,4,tepat,0,1
+2026-09-09,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-09-09,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-09-09,Pembeli tanpa kontrak,GF10,1,tepat,0,1
+2026-09-09,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-09-10,Gula Timur Lestari,TR06,1,salah rak,2,0
+2026-09-10,Gula Timur Lestari,TR08,3,salah kirim,2,0
+2026-09-10,Tani Jaya Mekar,TR10,9,tepat,0,1
+2026-09-10,Tani Jaya Mekar,TR11,1,tepat,0,1
+2026-09-10,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-09-10,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-09-10,Gula Timur Lestari,TF08,1,tepat,0,1
+2026-09-10,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-09-10,Pembeli tanpa kontrak,TF16,1,tepat,0,1
+2026-09-10,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-09-10,Pembeli tanpa kontrak,TK13,1,tepat,0,1
+2026-09-10,Gula Timur Lestari,TH02,1,tepat,0,1
+2026-09-10,Gula Timur Lestari,TH03,5,tepat,0,1
+2026-09-10,Tani Jaya Mekar,TH05,3,stok habis,7,0
+2026-09-10,Tani Jaya Mekar,TH06,1,tepat,0,1
+2026-09-10,Pembeli tanpa kontrak,FR09,2,stok habis,18,0
+2026-09-10,Kertas Brantas,FR17,4,tepat,0,1
+2026-09-10,Pembeli tanpa kontrak,FB08,1,tepat,0,1
+2026-09-10,Pembeli tanpa kontrak,FB12,1,tepat,0,1
+2026-09-10,Menara Sinyal Nusa,GF01,5,tepat,0,1
+2026-09-10,Pembeli tanpa kontrak,GF02,1,tepat,0,1
+2026-09-10,Pembeli tanpa kontrak,GF05,6,tepat,0,1
+2026-09-10,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-09-10,Menara Sinyal Nusa,GF15,3,tepat,0,1
+2026-09-10,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-09-10,Pembeli tanpa kontrak,GF18,1,tepat,0,1
+2026-09-10,Menara Sinyal Nusa,GA02,4,tepat,0,1
+2026-09-10,Menara Sinyal Nusa,GA05,1,tepat,0,1
+2026-09-10,Pembeli tanpa kontrak,GA12,2,tepat,0,1
+2026-09-11,Gula Timur Lestari,TR06,2,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,TR10,2,tepat,0,1
+2026-09-11,Tani Jaya Mekar,TR11,1,tepat,0,1
+2026-09-11,Gula Timur Lestari,TR15,3,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,TR16,1,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,TR17,1,tepat,0,1
+2026-09-11,Tani Jaya Mekar,TF04,3,tepat,0,1
+2026-09-11,Gula Timur Lestari,TF05,2,tepat,0,1
+2026-09-11,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,TF08,1,stok hantu,6,0
+2026-09-11,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,TF14,1,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-09-11,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-09-11,Gula Timur Lestari,TK15,1,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,FR05,3,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,FR19,1,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,FB08,1,tepat,0,1
+2026-09-11,Gudang Rantai Dingin Utama,FB14,1,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,GF03,2,tepat,0,1
+2026-09-11,Menara Sinyal Nusa,GF04,1,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,GF07,1,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,GF08,2,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-09-11,Pembeli tanpa kontrak,GA01,1,tepat,0,1
+2026-09-12,Gula Timur Lestari,TR04,3,tepat,0,1
+2026-09-12,Tani Jaya Mekar,TR07,4,tepat,0,1
+2026-09-12,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-09-12,Gula Timur Lestari,TR10,2,tepat,0,1
+2026-09-12,Gula Timur Lestari,TR11,3,tepat,0,1
+2026-09-12,Gula Timur Lestari,TR17,1,tepat,0,1
+2026-09-12,Pembeli tanpa kontrak,TR19,4,tepat,0,1
+2026-09-12,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-09-12,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-09-12,Gula Timur Lestari,TF07,2,tepat,0,1
+2026-09-12,Tani Jaya Mekar,TF08,1,stok hantu,7,0
+2026-09-12,Gula Timur Lestari,TF09,1,tepat,0,1
+2026-09-12,Tani Jaya Mekar,TF10,1,tepat,0,1
+2026-09-12,Gula Timur Lestari,TF12,1,tepat,0,1
+2026-09-12,Gula Timur Lestari,TF14,1,tepat,0,1
+2026-09-12,Pembeli tanpa kontrak,TF16,1,tepat,0,1
+2026-09-12,Gula Timur Lestari,TF18,2,tepat,0,1
+2026-09-12,Tani Jaya Mekar,TH03,1,tepat,0,1
+2026-09-12,Gula Timur Lestari,TH05,1,tepat,0,1
+2026-09-12,Tani Jaya Mekar,TH11,3,stok hantu,8,0
+2026-09-12,Pembeli tanpa kontrak,TH14,1,tepat,0,1
+2026-09-12,Kertas Brantas,FR02,3,tepat,0,1
+2026-09-12,Pembeli tanpa kontrak,FR19,1,tepat,0,1
+2026-09-12,Gudang Rantai Dingin Utama,FB14,1,tepat,0,1
+2026-09-12,Pembeli tanpa kontrak,GF06,1,tepat,0,1
+2026-09-12,Menara Sinyal Nusa,GF08,6,tepat,0,1
+2026-09-12,Pembeli tanpa kontrak,GF09,2,tepat,0,1
+2026-09-14,Pembeli tanpa kontrak,TR07,3,tepat,0,1
+2026-09-14,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-09-14,Gula Timur Lestari,TR16,1,tepat,0,1
+2026-09-14,Gula Timur Lestari,TR19,2,tepat,0,1
+2026-09-14,Gula Timur Lestari,TR20,1,tepat,0,1
+2026-09-14,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-09-14,Tani Jaya Mekar,TF05,3,tepat,0,1
+2026-09-14,Gula Timur Lestari,TF07,2,tepat,0,1
+2026-09-14,Tani Jaya Mekar,TF14,2,tepat,0,1
+2026-09-14,Gula Timur Lestari,TH06,4,stok habis,9,0
+2026-09-14,Pembeli tanpa kontrak,FR01,1,tepat,0,1
+2026-09-14,Gudang Rantai Dingin Utama,FR04,1,tepat,0,1
+2026-09-14,Gudang Rantai Dingin Utama,FB05,1,tepat,0,1
+2026-09-14,Menara Sinyal Nusa,GF01,6,tepat,0,1
+2026-09-14,Pembeli tanpa kontrak,GF07,2,tepat,0,1
+2026-09-14,Pembeli tanpa kontrak,GF09,2,tepat,0,1
+2026-09-14,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-09-14,Menara Sinyal Nusa,GF13,1,tepat,0,1
+2026-09-14,Pembeli tanpa kontrak,GF14,3,tepat,0,1
+2026-09-14,Menara Sinyal Nusa,GF16,2,tepat,0,1
+2026-09-14,Pembeli tanpa kontrak,GF17,1,tepat,0,1
+2026-09-14,Pembeli tanpa kontrak,GA02,1,tepat,0,1
+2026-09-14,Menara Sinyal Nusa,GA09,2,tepat,0,1
+2026-09-15,Tani Jaya Mekar,TR06,2,tepat,0,1
+2026-09-15,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-09-15,Tani Jaya Mekar,TR11,2,tepat,0,1
+2026-09-15,Gula Timur Lestari,TR16,3,tepat,0,1
+2026-09-15,Pembeli tanpa kontrak,TR19,1,tepat,0,1
+2026-09-15,Tani Jaya Mekar,TF01,3,tepat,0,1
+2026-09-15,Gula Timur Lestari,TF02,2,tepat,0,1
+2026-09-15,Pembeli tanpa kontrak,TF03,2,tepat,0,1
+2026-09-15,Tani Jaya Mekar,TF05,5,tepat,0,1
+2026-09-15,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-09-15,Pembeli tanpa kontrak,TF08,1,tepat,0,1
+2026-09-15,Tani Jaya Mekar,TF10,4,tepat,0,1
+2026-09-15,Tani Jaya Mekar,TF11,4,tepat,0,1
+2026-09-15,Tani Jaya Mekar,TF15,5,tepat,0,1
+2026-09-15,Tani Jaya Mekar,TF18,2,tepat,0,1
+2026-09-15,Tani Jaya Mekar,TH02,1,tepat,0,1
+2026-09-15,Pembeli tanpa kontrak,TH11,1,tepat,0,1
+2026-09-15,Tani Jaya Mekar,TH12,2,stok habis,14,0
+2026-09-15,Pembeli tanpa kontrak,FR02,3,stok habis,11,0
+2026-09-15,Kertas Brantas,FR09,1,tepat,0,1
+2026-09-15,Pembeli tanpa kontrak,FR10,2,tepat,0,1
+2026-09-15,Pembeli tanpa kontrak,FR16,1,tepat,0,1
+2026-09-15,Kertas Brantas,FR19,4,stok habis,9,0
+2026-09-15,Kertas Brantas,FB06,2,tepat,0,1
+2026-09-15,Pembeli tanpa kontrak,FB10,1,tepat,0,1
+2026-09-15,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-09-15,Menara Sinyal Nusa,GF08,2,tepat,0,1
+2026-09-15,Pembeli tanpa kontrak,GF12,1,tepat,0,1
+2026-09-15,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-09-16,Tani Jaya Mekar,TR02,1,tepat,0,1
+2026-09-16,Tani Jaya Mekar,TR04,3,tepat,0,1
+2026-09-16,Tani Jaya Mekar,TR06,2,tepat,0,1
+2026-09-16,Gula Timur Lestari,TR07,1,tepat,0,1
+2026-09-16,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-09-16,Pembeli tanpa kontrak,TR16,1,tepat,0,1
+2026-09-16,Pembeli tanpa kontrak,TR17,1,tepat,0,1
+2026-09-16,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-09-16,Tani Jaya Mekar,TF02,2,tepat,0,1
+2026-09-16,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-09-16,Pembeli tanpa kontrak,TF05,1,tepat,0,1
+2026-09-16,Tani Jaya Mekar,TF07,2,tepat,0,1
+2026-09-16,Gula Timur Lestari,TF08,6,tepat,0,1
+2026-09-16,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-09-16,Pembeli tanpa kontrak,TF10,2,tepat,0,1
+2026-09-16,Tani Jaya Mekar,TF12,1,tepat,0,1
+2026-09-16,Tani Jaya Mekar,TF14,5,tepat,0,1
+2026-09-16,Pembeli tanpa kontrak,TF17,2,tepat,0,1
+2026-09-16,Gudang Rantai Dingin Utama,FR05,5,tepat,0,1
+2026-09-16,Pembeli tanpa kontrak,FB09,4,stok habis,9,0
+2026-09-16,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-09-16,Menara Sinyal Nusa,GF04,1,tepat,0,1
+2026-09-16,Pembeli tanpa kontrak,GF06,2,tepat,0,1
+2026-09-16,Pembeli tanpa kontrak,GF08,1,salah kirim,2,1
+2026-09-16,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-09-16,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-09-16,Menara Sinyal Nusa,GF16,2,tepat,0,1
+2026-09-16,Menara Sinyal Nusa,GF17,3,tepat,0,1
+2026-09-17,Pembeli tanpa kontrak,TR07,1,tepat,0,1
+2026-09-17,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-09-17,Gula Timur Lestari,TR11,1,tepat,0,1
+2026-09-17,Tani Jaya Mekar,TR16,1,tepat,0,1
+2026-09-17,Gula Timur Lestari,TR20,2,tepat,0,1
+2026-09-17,Tani Jaya Mekar,TF02,4,tepat,0,1
+2026-09-17,Tani Jaya Mekar,TF07,4,tepat,0,1
+2026-09-17,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-09-17,Gula Timur Lestari,TF12,2,tepat,0,1
+2026-09-17,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-09-17,Tani Jaya Mekar,TF16,1,salah kirim,2,0
+2026-09-17,Pembeli tanpa kontrak,TF17,3,tepat,0,1
+2026-09-17,Tani Jaya Mekar,TH14,1,tepat,0,1
+2026-09-17,Gudang Rantai Dingin Utama,FR04,7,stok hantu,11,0
+2026-09-17,Kertas Brantas,FR20,2,tepat,0,1
+2026-09-17,Gudang Rantai Dingin Utama,FB08,1,tepat,0,1
+2026-09-17,Pembeli tanpa kontrak,GF05,3,tepat,0,1
+2026-09-17,Pembeli tanpa kontrak,GF14,2,tepat,0,1
+2026-09-18,Gula Timur Lestari,TR02,4,tepat,0,1
+2026-09-18,Pembeli tanpa kontrak,TR06,1,tepat,0,1
+2026-09-18,Pembeli tanpa kontrak,TR08,2,tepat,0,1
+2026-09-18,Tani Jaya Mekar,TR10,3,tepat,0,1
+2026-09-18,Gula Timur Lestari,TR11,3,tepat,0,1
+2026-09-18,Gula Timur Lestari,TR14,6,tepat,0,1
+2026-09-18,Gula Timur Lestari,TF04,2,tepat,0,1
+2026-09-18,Pembeli tanpa kontrak,TF05,2,tepat,0,1
+2026-09-18,Gula Timur Lestari,TF06,2,tepat,0,1
+2026-09-18,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-09-18,Gula Timur Lestari,TF09,1,salah kirim,2,0
+2026-09-18,Gula Timur Lestari,TF10,3,tepat,0,1
+2026-09-18,Gula Timur Lestari,TF12,1,tepat,0,1
+2026-09-18,Gula Timur Lestari,TF17,1,tepat,0,1
+2026-09-18,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-09-18,Pembeli tanpa kontrak,TK02,1,tepat,0,1
+2026-09-18,Tani Jaya Mekar,TH01,1,tepat,0,1
+2026-09-18,Tani Jaya Mekar,TH04,1,tepat,0,1
+2026-09-18,Tani Jaya Mekar,TH05,2,tepat,0,1
+2026-09-18,Tani Jaya Mekar,TH06,2,tepat,0,1
+2026-09-18,Gudang Rantai Dingin Utama,FR01,3,stok habis,14,0
+2026-09-18,Kertas Brantas,FR06,1,tepat,0,1
+2026-09-18,Kertas Brantas,FR19,3,tepat,0,1
+2026-09-18,Gudang Rantai Dingin Utama,FB10,2,salah rak,4,0
+2026-09-18,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-09-18,Pembeli tanpa kontrak,GF09,1,tepat,0,1
+2026-09-18,Pembeli tanpa kontrak,GF11,2,tepat,0,1
+2026-09-18,Pembeli tanpa kontrak,GF14,2,tepat,0,1
+2026-09-19,Tani Jaya Mekar,TR06,1,tepat,0,1
+2026-09-19,Tani Jaya Mekar,TR11,2,tepat,0,1
+2026-09-19,Tani Jaya Mekar,TR15,1,tepat,0,1
+2026-09-19,Pembeli tanpa kontrak,TR16,3,tepat,0,1
+2026-09-19,Tani Jaya Mekar,TR19,3,tepat,0,1
+2026-09-19,Gula Timur Lestari,TF01,3,tepat,0,1
+2026-09-19,Gula Timur Lestari,TF06,4,tepat,0,1
+2026-09-19,Gula Timur Lestari,TF07,1,tepat,0,1
+2026-09-19,Gula Timur Lestari,TF09,1,tepat,0,1
+2026-09-19,Pembeli tanpa kontrak,TF11,1,tepat,0,1
+2026-09-19,Gula Timur Lestari,TF13,6,tepat,0,1
+2026-09-19,Tani Jaya Mekar,TF14,1,tepat,0,1
+2026-09-19,Tani Jaya Mekar,TF15,4,tepat,0,1
+2026-09-19,Tani Jaya Mekar,TF16,4,tepat,0,1
+2026-09-19,Gula Timur Lestari,TH02,2,tepat,0,1
+2026-09-19,Pembeli tanpa kontrak,FR17,5,stok habis,17,0
+2026-09-19,Pembeli tanpa kontrak,FR19,1,stok habis,13,0
+2026-09-19,Pembeli tanpa kontrak,GF01,4,tepat,0,1
+2026-09-19,Pembeli tanpa kontrak,GF02,1,tepat,0,1
+2026-09-19,Pembeli tanpa kontrak,GF04,2,tepat,0,1
+2026-09-19,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-09-19,Pembeli tanpa kontrak,GF12,1,salah kirim,2,1
+2026-09-19,Menara Sinyal Nusa,GF16,1,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,TR04,1,tepat,0,1
+2026-09-21,Tani Jaya Mekar,TR10,4,tepat,0,1
+2026-09-21,Tani Jaya Mekar,TR12,2,tepat,0,1
+2026-09-21,Gula Timur Lestari,TR16,5,tepat,0,1
+2026-09-21,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-09-21,Gula Timur Lestari,TR19,5,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,TR20,6,tepat,0,1
+2026-09-21,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,TF03,1,tepat,0,1
+2026-09-21,Gula Timur Lestari,TF07,2,tepat,0,1
+2026-09-21,Gula Timur Lestari,TF08,2,tepat,0,1
+2026-09-21,Gula Timur Lestari,TF10,1,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,TF11,1,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,TF13,1,tepat,0,1
+2026-09-21,Tani Jaya Mekar,TF14,1,tepat,0,1
+2026-09-21,Tani Jaya Mekar,TF17,4,tepat,0,1
+2026-09-21,Gula Timur Lestari,TK13,2,tepat,0,1
+2026-09-21,Tani Jaya Mekar,TH02,2,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,FR14,7,tepat,0,1
+2026-09-21,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,GF02,2,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-09-21,Menara Sinyal Nusa,GF10,1,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,GF14,5,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,GF15,2,tepat,0,1
+2026-09-21,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-09-22,Gula Timur Lestari,TR02,2,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,TR10,3,tepat,0,1
+2026-09-22,Gula Timur Lestari,TR15,3,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,TR16,2,tepat,0,1
+2026-09-22,Tani Jaya Mekar,TR19,3,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,TF02,2,tepat,0,1
+2026-09-22,Tani Jaya Mekar,TF05,2,salah kirim,2,0
+2026-09-22,Tani Jaya Mekar,TF08,1,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,TF12,2,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,TF13,5,tepat,0,1
+2026-09-22,Gula Timur Lestari,TF14,2,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,TK14,3,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,TH02,4,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,TH03,1,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,GF04,10,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,GF05,5,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,GF06,2,tepat,0,1
+2026-09-22,Menara Sinyal Nusa,GF13,4,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,GF15,4,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,GF17,1,tepat,0,1
+2026-09-22,Pembeli tanpa kontrak,GF18,3,tepat,0,1
+2026-09-23,Tani Jaya Mekar,TR02,3,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,TR15,4,tepat,0,1
+2026-09-23,Tani Jaya Mekar,TR20,3,tepat,0,1
+2026-09-23,Tani Jaya Mekar,TF03,3,tepat,0,1
+2026-09-23,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-09-23,Tani Jaya Mekar,TF08,2,tepat,0,1
+2026-09-23,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-09-23,Tani Jaya Mekar,TF10,2,tepat,0,1
+2026-09-23,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,TF12,4,tepat,0,1
+2026-09-23,Tani Jaya Mekar,TF13,1,tepat,0,1
+2026-09-23,Gula Timur Lestari,TF17,2,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,TH02,6,stok habis,6,0
+2026-09-23,Gula Timur Lestari,TH03,1,tepat,0,1
+2026-09-23,Gula Timur Lestari,TH06,1,tepat,0,1
+2026-09-23,Gudang Rantai Dingin Utama,FR17,5,stok habis,17,0
+2026-09-23,Pembeli tanpa kontrak,FB04,1,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,GF02,2,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,GF07,2,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-09-23,Menara Sinyal Nusa,GF09,1,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,GF12,1,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,GF14,2,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-09-23,Pembeli tanpa kontrak,GF18,2,salah kirim,2,1
+2026-09-23,Menara Sinyal Nusa,GA02,1,tepat,0,1
+2026-09-24,Pembeli tanpa kontrak,TR02,1,tepat,0,1
+2026-09-24,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-09-24,Tani Jaya Mekar,TR09,6,tepat,0,1
+2026-09-24,Tani Jaya Mekar,TR11,2,tepat,0,1
+2026-09-24,Gula Timur Lestari,TR15,4,tepat,0,1
+2026-09-24,Gula Timur Lestari,TR16,2,tepat,0,1
+2026-09-24,Gula Timur Lestari,TR19,3,tepat,0,1
+2026-09-24,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-09-24,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-09-24,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-09-24,Tani Jaya Mekar,TF08,1,tepat,0,1
+2026-09-24,Gula Timur Lestari,TF09,2,tepat,0,1
+2026-09-24,Pembeli tanpa kontrak,TF11,1,salah kirim,2,1
+2026-09-24,Tani Jaya Mekar,TF12,2,tepat,0,1
+2026-09-24,Tani Jaya Mekar,TF15,3,tepat,0,1
+2026-09-24,Gula Timur Lestari,TF16,1,tepat,0,1
+2026-09-24,Tani Jaya Mekar,TH02,2,tepat,0,1
+2026-09-24,Tani Jaya Mekar,TH06,1,tepat,0,1
+2026-09-24,Pembeli tanpa kontrak,TH08,1,tepat,0,1
+2026-09-24,Pembeli tanpa kontrak,FR04,2,tepat,0,1
+2026-09-24,Pembeli tanpa kontrak,FR05,1,tepat,0,1
+2026-09-24,Pembeli tanpa kontrak,FR09,1,tepat,0,1
+2026-09-24,Pembeli tanpa kontrak,FB04,1,tepat,0,1
+2026-09-24,Kertas Brantas,FB10,2,tepat,0,1
+2026-09-24,Pembeli tanpa kontrak,GF01,5,tepat,0,1
+2026-09-24,Pembeli tanpa kontrak,GF03,3,tepat,0,1
+2026-09-24,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-09-24,Menara Sinyal Nusa,GF12,1,tepat,0,1
+2026-09-24,Menara Sinyal Nusa,GF15,5,tepat,0,1
+2026-09-24,Menara Sinyal Nusa,GF18,2,tepat,0,1
+2026-09-25,Gula Timur Lestari,TR06,2,tepat,0,1
+2026-09-25,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-09-25,Gula Timur Lestari,TR11,2,tepat,0,1
+2026-09-25,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-09-25,Gula Timur Lestari,TR20,2,tepat,0,1
+2026-09-25,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-09-25,Gula Timur Lestari,TF06,1,salah kirim,2,0
+2026-09-25,Tani Jaya Mekar,TF09,4,tepat,0,1
+2026-09-25,Tani Jaya Mekar,TF10,1,tepat,0,1
+2026-09-25,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-09-25,Gula Timur Lestari,TF17,1,tepat,0,1
+2026-09-25,Tani Jaya Mekar,TF18,1,tepat,0,1
+2026-09-25,Tani Jaya Mekar,TH02,2,tepat,0,1
+2026-09-25,Pembeli tanpa kontrak,TH14,1,tepat,0,1
+2026-09-25,Pembeli tanpa kontrak,FR09,2,tepat,0,1
+2026-09-25,Kertas Brantas,FR13,2,tepat,0,1
+2026-09-25,Pembeli tanpa kontrak,FR19,2,stok habis,10,0
+2026-09-25,Pembeli tanpa kontrak,GF01,2,tepat,0,1
+2026-09-25,Pembeli tanpa kontrak,GF02,1,tepat,0,1
+2026-09-25,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-09-25,Pembeli tanpa kontrak,GF06,2,salah kirim,2,1
+2026-09-25,Menara Sinyal Nusa,GF13,2,tepat,0,1
+2026-09-26,Gula Timur Lestari,TR04,1,tepat,0,1
+2026-09-26,Tani Jaya Mekar,TR06,1,tepat,0,1
+2026-09-26,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-09-26,Pembeli tanpa kontrak,TR09,2,tepat,0,1
+2026-09-26,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-09-26,Pembeli tanpa kontrak,TR12,1,tepat,0,1
+2026-09-26,Pembeli tanpa kontrak,TR16,1,tepat,0,1
+2026-09-26,Tani Jaya Mekar,TR19,2,tepat,0,1
+2026-09-26,Tani Jaya Mekar,TR20,5,tepat,0,1
+2026-09-26,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-09-26,Gula Timur Lestari,TF11,2,tepat,0,1
+2026-09-26,Gula Timur Lestari,TF14,4,tepat,0,1
+2026-09-26,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-09-26,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-09-26,Pembeli tanpa kontrak,TH05,3,tepat,0,1
+2026-09-26,Gudang Rantai Dingin Utama,FR01,2,tepat,0,1
+2026-09-26,Pembeli tanpa kontrak,FB05,2,tepat,0,1
+2026-09-26,Menara Sinyal Nusa,GF11,2,tepat,0,1
+2026-09-26,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-09-26,Menara Sinyal Nusa,GF14,2,tepat,0,1
+2026-09-26,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-09-28,Tani Jaya Mekar,TR04,5,tepat,0,1
+2026-09-28,Tani Jaya Mekar,TR07,1,tepat,0,1
+2026-09-28,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-09-28,Tani Jaya Mekar,TR11,2,stok hantu,5,0
+2026-09-28,Tani Jaya Mekar,TR14,7,tepat,0,1
+2026-09-28,Gula Timur Lestari,TR15,2,tepat,0,1
+2026-09-28,Tani Jaya Mekar,TR16,1,tepat,0,1
+2026-09-28,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-09-28,Gula Timur Lestari,TF02,2,tepat,0,1
+2026-09-28,Tani Jaya Mekar,TF05,2,tepat,0,1
+2026-09-28,Pembeli tanpa kontrak,TF10,1,tepat,0,1
+2026-09-28,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-09-28,Tani Jaya Mekar,TF17,1,tepat,0,1
+2026-09-28,Tani Jaya Mekar,TH02,2,stok habis,8,0
+2026-09-28,Gula Timur Lestari,TH07,2,tepat,0,1
+2026-09-28,Pembeli tanpa kontrak,FR19,1,stok habis,13,0
+2026-09-28,Gudang Rantai Dingin Utama,FB10,4,tepat,0,1
+2026-09-28,Menara Sinyal Nusa,GF01,2,tepat,0,1
+2026-09-28,Menara Sinyal Nusa,GF06,1,tepat,0,1
+2026-09-28,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-09-29,Pembeli tanpa kontrak,TR02,1,tepat,0,1
+2026-09-29,Pembeli tanpa kontrak,TR06,1,tepat,0,1
+2026-09-29,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TR14,1,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TR16,3,tepat,0,1
+2026-09-29,Gula Timur Lestari,TR17,1,tepat,0,1
+2026-09-29,Pembeli tanpa kontrak,TF02,5,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TF03,4,tepat,0,1
+2026-09-29,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TF09,2,tepat,0,1
+2026-09-29,Gula Timur Lestari,TF10,1,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TF12,2,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TF13,1,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TF14,1,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TF15,6,tepat,0,1
+2026-09-29,Gula Timur Lestari,TF16,2,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TF17,2,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TF18,2,tepat,0,1
+2026-09-29,Gula Timur Lestari,TK09,2,tepat,0,1
+2026-09-29,Pembeli tanpa kontrak,TH05,3,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TH06,6,tepat,0,1
+2026-09-29,Gula Timur Lestari,TH09,2,tepat,0,1
+2026-09-29,Tani Jaya Mekar,TH14,1,tepat,0,1
+2026-09-29,Kertas Brantas,FR10,1,tepat,0,1
+2026-09-29,Pembeli tanpa kontrak,FR14,2,stok habis,10,0
+2026-09-29,Pembeli tanpa kontrak,GF01,2,tepat,0,1
+2026-09-29,Menara Sinyal Nusa,GF04,2,tepat,0,1
+2026-09-29,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-09-29,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-09-29,Menara Sinyal Nusa,GF15,5,tepat,0,1
+2026-09-29,Pembeli tanpa kontrak,GF16,2,tepat,0,1
+2026-09-29,Pembeli tanpa kontrak,GA09,1,tepat,0,1
+2026-09-30,Pembeli tanpa kontrak,TR02,1,tepat,0,1
+2026-09-30,Gula Timur Lestari,TR04,1,tepat,0,1
+2026-09-30,Gula Timur Lestari,TR06,1,tepat,0,1
+2026-09-30,Pembeli tanpa kontrak,TR08,3,tepat,0,1
+2026-09-30,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-09-30,Tani Jaya Mekar,TR11,4,stok hantu,5,0
+2026-09-30,Gula Timur Lestari,TR15,3,tepat,0,1
+2026-09-30,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-09-30,Gula Timur Lestari,TF05,2,tepat,0,1
+2026-09-30,Tani Jaya Mekar,TF06,2,salah kirim,2,0
+2026-09-30,Gula Timur Lestari,TF09,2,tepat,0,1
+2026-09-30,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-09-30,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-09-30,Gula Timur Lestari,TF14,1,tepat,0,1
+2026-09-30,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-09-30,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-09-30,Gudang Rantai Dingin Utama,FR09,4,stok habis,10,0
+2026-09-30,Gudang Rantai Dingin Utama,FR10,1,tepat,0,1
+2026-09-30,Gudang Rantai Dingin Utama,FB03,1,tepat,0,1
+2026-09-30,Kertas Brantas,FB04,2,tepat,0,1
+2026-09-30,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-09-30,Menara Sinyal Nusa,GF05,3,tepat,0,1
+2026-09-30,Menara Sinyal Nusa,GF07,1,tepat,0,1
+2026-09-30,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-09-30,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-09-30,Menara Sinyal Nusa,GA05,2,tepat,0,1
+2026-10-01,Pembeli tanpa kontrak,TR02,3,tepat,0,1
+2026-10-01,Gula Timur Lestari,TR04,1,tepat,0,1
+2026-10-01,Gula Timur Lestari,TR06,2,tepat,0,1
+2026-10-01,Pembeli tanpa kontrak,TR10,3,tepat,0,1
+2026-10-01,Pembeli tanpa kontrak,TR16,2,tepat,0,1
+2026-10-01,Gula Timur Lestari,TR19,2,tepat,0,1
+2026-10-01,Pembeli tanpa kontrak,TR21,1,salah kirim,2,1
+2026-10-01,Pembeli tanpa kontrak,TF02,1,tepat,0,1
+2026-10-01,Gula Timur Lestari,TF04,1,tepat,0,1
+2026-10-01,Tani Jaya Mekar,TF05,4,tepat,0,1
+2026-10-01,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-10-01,Tani Jaya Mekar,TF11,7,tepat,0,1
+2026-10-01,Tani Jaya Mekar,TF14,2,tepat,0,1
+2026-10-01,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-10-01,Gula Timur Lestari,TH12,6,tepat,0,1
+2026-10-01,Pembeli tanpa kontrak,FR04,1,tepat,0,1
+2026-10-01,Pembeli tanpa kontrak,FR17,3,stok habis,20,0
+2026-10-01,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-10-01,Pembeli tanpa kontrak,GF08,2,tepat,0,1
+2026-10-01,Pembeli tanpa kontrak,GF11,3,tepat,0,1
+2026-10-01,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-10-01,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-10-01,Pembeli tanpa kontrak,GF16,4,tepat,0,1
+2026-10-01,Menara Sinyal Nusa,GF17,2,tepat,0,1
+2026-10-02,Pembeli tanpa kontrak,TR07,4,tepat,0,1
+2026-10-02,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-10-02,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-10-02,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-10-02,Pembeli tanpa kontrak,TF01,3,tepat,0,1
+2026-10-02,Gula Timur Lestari,TF02,3,tepat,0,1
+2026-10-02,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-10-02,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-10-02,Gula Timur Lestari,TF10,1,tepat,0,1
+2026-10-02,Pembeli tanpa kontrak,TF14,1,tepat,0,1
+2026-10-02,Gula Timur Lestari,TF15,4,tepat,0,1
+2026-10-02,Tani Jaya Mekar,TF16,2,tepat,0,1
+2026-10-02,Pembeli tanpa kontrak,TF18,1,tepat,0,1
+2026-10-02,Pembeli tanpa kontrak,FB05,1,tepat,0,1
+2026-10-02,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-10-02,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-10-02,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-10-02,Menara Sinyal Nusa,GF18,2,tepat,0,1
+2026-10-02,Pembeli tanpa kontrak,GA06,1,stok hantu,12,0
+2026-10-03,Gula Timur Lestari,TR02,2,tepat,0,1
+2026-10-03,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-10-03,Tani Jaya Mekar,TR11,2,tepat,0,1
+2026-10-03,Gula Timur Lestari,TR15,2,tepat,0,1
+2026-10-03,Tani Jaya Mekar,TF02,7,tepat,0,1
+2026-10-03,Gula Timur Lestari,TF04,4,salah kirim,2,0
+2026-10-03,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-10-03,Gula Timur Lestari,TF14,1,tepat,0,1
+2026-10-03,Pembeli tanpa kontrak,TF18,2,tepat,0,1
+2026-10-03,Gula Timur Lestari,TH03,1,tepat,0,1
+2026-10-03,Gula Timur Lestari,TH04,1,tepat,0,1
+2026-10-03,Gula Timur Lestari,TH14,1,tepat,0,1
+2026-10-03,Pembeli tanpa kontrak,FR02,1,tepat,0,1
+2026-10-03,Gudang Rantai Dingin Utama,FR14,1,stok habis,11,0
+2026-10-03,Pembeli tanpa kontrak,FR16,1,tepat,0,1
+2026-10-03,Gudang Rantai Dingin Utama,FR17,2,stok hantu,15,0
+2026-10-03,Menara Sinyal Nusa,GF01,2,tepat,0,1
+2026-10-03,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-10-03,Menara Sinyal Nusa,GA07,4,stok habis,17,0
+2026-10-03,Pembeli tanpa kontrak,GA09,5,stok habis,9,0
+2026-10-05,Tani Jaya Mekar,TR02,2,tepat,0,1
+2026-10-05,Gula Timur Lestari,TR04,2,tepat,0,1
+2026-10-05,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-10-05,Tani Jaya Mekar,TR10,3,tepat,0,1
+2026-10-05,Pembeli tanpa kontrak,TR17,13,tepat,0,1
+2026-10-05,Tani Jaya Mekar,TR19,4,tepat,0,1
+2026-10-05,Pembeli tanpa kontrak,TF06,6,tepat,0,1
+2026-10-05,Pembeli tanpa kontrak,TF07,1,tepat,0,1
+2026-10-05,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-10-05,Tani Jaya Mekar,TF10,3,tepat,0,1
+2026-10-05,Gula Timur Lestari,TF11,4,tepat,0,1
+2026-10-05,Tani Jaya Mekar,TF13,1,tepat,0,1
+2026-10-05,Gula Timur Lestari,TF16,2,tepat,0,1
+2026-10-05,Gula Timur Lestari,TF17,1,tepat,0,1
+2026-10-05,Tani Jaya Mekar,TF18,2,tepat,0,1
+2026-10-05,Tani Jaya Mekar,TK02,4,stok habis,14,0
+2026-10-05,Gula Timur Lestari,TK13,1,tepat,0,1
+2026-10-05,Tani Jaya Mekar,TH03,3,tepat,0,1
+2026-10-05,Tani Jaya Mekar,TH13,2,tepat,0,1
+2026-10-05,Kertas Brantas,FR01,1,tepat,0,1
+2026-10-05,Pembeli tanpa kontrak,FR16,1,tepat,0,1
+2026-10-05,Pembeli tanpa kontrak,FB03,1,salah rak,4,0
+2026-10-05,Kertas Brantas,FB09,2,tepat,0,1
+2026-10-05,Menara Sinyal Nusa,GF05,1,tepat,0,1
+2026-10-05,Pembeli tanpa kontrak,GF08,5,tepat,0,1
+2026-10-05,Menara Sinyal Nusa,GF09,1,tepat,0,1
+2026-10-05,Menara Sinyal Nusa,GF10,1,tepat,0,1
+2026-10-05,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-10-05,Pembeli tanpa kontrak,GF16,2,tepat,0,1
+2026-10-05,Menara Sinyal Nusa,GF17,1,tepat,0,1
+2026-10-06,Pembeli tanpa kontrak,TR02,1,tepat,0,1
+2026-10-06,Pembeli tanpa kontrak,TR08,2,tepat,0,1
+2026-10-06,Tani Jaya Mekar,TR09,2,tepat,0,1
+2026-10-06,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-10-06,Pembeli tanpa kontrak,TR20,4,tepat,0,1
+2026-10-06,Gula Timur Lestari,TF04,2,tepat,0,1
+2026-10-06,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-10-06,Pembeli tanpa kontrak,TF11,4,salah kirim,2,1
+2026-10-06,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-10-06,Tani Jaya Mekar,TF16,1,tepat,0,1
+2026-10-06,Gula Timur Lestari,TF18,4,tepat,0,1
+2026-10-06,Pembeli tanpa kontrak,TK06,2,tepat,0,1
+2026-10-06,Gula Timur Lestari,TK14,6,stok habis,13,0
+2026-10-06,Gudang Rantai Dingin Utama,FR09,2,tepat,0,1
+2026-10-06,Kertas Brantas,FR18,8,stok habis,15,0
+2026-10-06,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-10-06,Menara Sinyal Nusa,GF08,2,tepat,0,1
+2026-10-06,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-10-06,Menara Sinyal Nusa,GF16,9,tepat,0,1
+2026-10-06,Menara Sinyal Nusa,GF18,2,tepat,0,1
+2026-10-07,Gula Timur Lestari,TR06,1,tepat,0,1
+2026-10-07,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-10-07,Gula Timur Lestari,TR10,8,tepat,0,1
+2026-10-07,Tani Jaya Mekar,TR11,3,tepat,0,1
+2026-10-07,Tani Jaya Mekar,TR15,2,tepat,0,1
+2026-10-07,Pembeli tanpa kontrak,TR16,1,tepat,0,1
+2026-10-07,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-10-07,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-10-07,Gula Timur Lestari,TF01,1,tepat,0,1
+2026-10-07,Tani Jaya Mekar,TF02,2,tepat,0,1
+2026-10-07,Pembeli tanpa kontrak,TF03,1,tepat,0,1
+2026-10-07,Tani Jaya Mekar,TF05,2,tepat,0,1
+2026-10-07,Gula Timur Lestari,TF13,4,tepat,0,1
+2026-10-07,Pembeli tanpa kontrak,TF15,1,tepat,0,1
+2026-10-07,Gula Timur Lestari,TF17,2,tepat,0,1
+2026-10-07,Pembeli tanpa kontrak,TK13,5,tepat,0,1
+2026-10-07,Tani Jaya Mekar,TH05,3,tepat,0,1
+2026-10-07,Gula Timur Lestari,TH12,1,salah rak,9,0
+2026-10-07,Pembeli tanpa kontrak,TH14,1,tepat,0,1
+2026-10-07,Gudang Rantai Dingin Utama,FR19,1,tepat,0,1
+2026-10-07,Menara Sinyal Nusa,GF03,1,tepat,0,1
+2026-10-07,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-10-07,Pembeli tanpa kontrak,GF15,4,tepat,0,1
+2026-10-07,Menara Sinyal Nusa,GA01,1,tepat,0,1
+2026-10-08,Tani Jaya Mekar,TR04,2,tepat,0,1
+2026-10-08,Tani Jaya Mekar,TR07,1,tepat,0,1
+2026-10-08,Pembeli tanpa kontrak,TR08,3,tepat,0,1
+2026-10-08,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-10-08,Gula Timur Lestari,TR12,3,tepat,0,1
+2026-10-08,Pembeli tanpa kontrak,TR15,2,tepat,0,1
+2026-10-08,Gula Timur Lestari,TR19,2,tepat,0,1
+2026-10-08,Tani Jaya Mekar,TR20,3,tepat,0,1
+2026-10-08,Tani Jaya Mekar,TR22,2,stok hantu,4,0
+2026-10-08,Tani Jaya Mekar,TF04,5,tepat,0,1
+2026-10-08,Tani Jaya Mekar,TF06,2,tepat,0,1
+2026-10-08,Gula Timur Lestari,TF07,1,tepat,0,1
+2026-10-08,Pembeli tanpa kontrak,TF11,1,tepat,0,1
+2026-10-08,Tani Jaya Mekar,TF12,1,tepat,0,1
+2026-10-08,Gula Timur Lestari,TF13,2,tepat,0,1
+2026-10-08,Gula Timur Lestari,TF17,2,tepat,0,1
+2026-10-08,Gula Timur Lestari,TK13,1,tepat,0,1
+2026-10-08,Tani Jaya Mekar,TH05,1,tepat,0,1
+2026-10-08,Pembeli tanpa kontrak,FR16,3,tepat,0,1
+2026-10-08,Gudang Rantai Dingin Utama,FR19,1,tepat,0,1
+2026-10-08,Pembeli tanpa kontrak,FB14,1,salah rak,3,0
+2026-10-08,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-10-08,Menara Sinyal Nusa,GF05,2,tepat,0,1
+2026-10-08,Pembeli tanpa kontrak,GF13,2,tepat,0,1
+2026-10-08,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-10-08,Menara Sinyal Nusa,GF16,1,tepat,0,1
+2026-10-08,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-10-09,Pembeli tanpa kontrak,TR06,1,tepat,0,1
+2026-10-09,Gula Timur Lestari,TR12,1,tepat,0,1
+2026-10-09,Pembeli tanpa kontrak,TR15,1,tepat,0,1
+2026-10-09,Tani Jaya Mekar,TR16,1,tepat,0,1
+2026-10-09,Tani Jaya Mekar,TR19,2,tepat,0,1
+2026-10-09,Pembeli tanpa kontrak,TR20,1,tepat,0,1
+2026-10-09,Tani Jaya Mekar,TF02,1,salah kirim,2,0
+2026-10-09,Pembeli tanpa kontrak,TF07,1,tepat,0,1
+2026-10-09,Tani Jaya Mekar,TF10,1,tepat,0,1
+2026-10-09,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-10-09,Tani Jaya Mekar,TF16,3,tepat,0,1
+2026-10-09,Gula Timur Lestari,TF17,2,tepat,0,1
+2026-10-09,Tani Jaya Mekar,TF18,1,tepat,0,1
+2026-10-09,Tani Jaya Mekar,TH03,1,tepat,0,1
+2026-10-09,Kertas Brantas,FR01,1,tepat,0,1
+2026-10-09,Gudang Rantai Dingin Utama,FR02,2,tepat,0,1
+2026-10-09,Gudang Rantai Dingin Utama,FR17,1,tepat,0,1
+2026-10-09,Gudang Rantai Dingin Utama,FB02,1,tepat,0,1
+2026-10-09,Kertas Brantas,FB05,2,stok hantu,7,0
+2026-10-09,Menara Sinyal Nusa,GF05,3,tepat,0,1
+2026-10-09,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-10-09,Menara Sinyal Nusa,GF17,6,salah kirim,2,0
+2026-10-09,Pembeli tanpa kontrak,GF18,1,tepat,0,1
+2026-10-10,Gula Timur Lestari,TR08,3,tepat,0,1
+2026-10-10,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-10-10,Pembeli tanpa kontrak,TR15,3,tepat,0,1
+2026-10-10,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-10-10,Tani Jaya Mekar,TF03,4,tepat,0,1
+2026-10-10,Tani Jaya Mekar,TF05,4,tepat,0,1
+2026-10-10,Gula Timur Lestari,TF07,1,tepat,0,1
+2026-10-10,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-10-10,Gula Timur Lestari,TF11,5,tepat,0,1
+2026-10-10,Gula Timur Lestari,TF12,4,tepat,0,1
+2026-10-10,Tani Jaya Mekar,TH05,1,tepat,0,1
+2026-10-10,Gula Timur Lestari,TH14,1,salah kirim,2,0
+2026-10-10,Kertas Brantas,FR13,3,salah rak,2,0
+2026-10-10,Kertas Brantas,FB05,1,tepat,0,1
+2026-10-10,Pembeli tanpa kontrak,GF02,2,tepat,0,1
+2026-10-10,Pembeli tanpa kontrak,GF05,3,tepat,0,1
+2026-10-10,Menara Sinyal Nusa,GF08,8,tepat,0,1
+2026-10-10,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-10-10,Menara Sinyal Nusa,GF16,3,tepat,0,1
+2026-10-10,Pembeli tanpa kontrak,GF17,1,tepat,0,1
+2026-10-12,Tani Jaya Mekar,TR02,1,tepat,0,1
+2026-10-12,Pembeli tanpa kontrak,TR06,1,tepat,0,1
+2026-10-12,Gula Timur Lestari,TR10,3,tepat,0,1
+2026-10-12,Tani Jaya Mekar,TR11,3,tepat,0,1
+2026-10-12,Pembeli tanpa kontrak,TR15,3,tepat,0,1
+2026-10-12,Tani Jaya Mekar,TR16,2,tepat,0,1
+2026-10-12,Pembeli tanpa kontrak,TF04,1,tepat,0,1
+2026-10-12,Tani Jaya Mekar,TF07,2,tepat,0,1
+2026-10-12,Tani Jaya Mekar,TF10,3,tepat,0,1
+2026-10-12,Pembeli tanpa kontrak,TF14,2,tepat,0,1
+2026-10-12,Tani Jaya Mekar,TF15,4,tepat,0,1
+2026-10-12,Pembeli tanpa kontrak,TF17,1,tepat,0,1
+2026-10-12,Tani Jaya Mekar,TF18,1,tepat,0,1
+2026-10-12,Pembeli tanpa kontrak,TK06,2,stok habis,20,0
+2026-10-12,Kertas Brantas,FR01,2,tepat,0,1
+2026-10-12,Gudang Rantai Dingin Utama,FR16,2,stok habis,9,0
+2026-10-12,Pembeli tanpa kontrak,FB08,1,tepat,0,1
+2026-10-12,Menara Sinyal Nusa,GF05,4,tepat,0,1
+2026-10-12,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-10-12,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-10-12,Menara Sinyal Nusa,GF14,4,tepat,0,1
+2026-10-12,Menara Sinyal Nusa,GF18,3,tepat,0,1
+2026-10-13,Gula Timur Lestari,TR07,5,tepat,0,1
+2026-10-13,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-10-13,Gula Timur Lestari,TR09,3,tepat,0,1
+2026-10-13,Tani Jaya Mekar,TR15,2,tepat,0,1
+2026-10-13,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-10-13,Tani Jaya Mekar,TR20,2,tepat,0,1
+2026-10-13,Gula Timur Lestari,TF04,2,tepat,0,1
+2026-10-13,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-10-13,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-10-13,Pembeli tanpa kontrak,TF09,2,tepat,0,1
+2026-10-13,Tani Jaya Mekar,TF10,5,tepat,0,1
+2026-10-13,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-10-13,Tani Jaya Mekar,TF13,1,tepat,0,1
+2026-10-13,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-10-13,Pembeli tanpa kontrak,TF17,2,tepat,0,1
+2026-10-13,Tani Jaya Mekar,TF18,2,tepat,0,1
+2026-10-13,Gula Timur Lestari,TH02,1,tepat,0,1
+2026-10-13,Tani Jaya Mekar,TH14,2,tepat,0,1
+2026-10-13,Gudang Rantai Dingin Utama,FR05,1,tepat,0,1
+2026-10-13,Gudang Rantai Dingin Utama,FR16,2,stok habis,10,0
+2026-10-13,Gudang Rantai Dingin Utama,FR19,3,tepat,0,1
+2026-10-13,Menara Sinyal Nusa,GF01,3,tepat,0,1
+2026-10-13,Pembeli tanpa kontrak,GF08,1,tepat,0,1
+2026-10-13,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-10-13,Menara Sinyal Nusa,GF18,1,tepat,0,1
+2026-10-14,Tani Jaya Mekar,TR07,1,tepat,0,1
+2026-10-14,Tani Jaya Mekar,TR09,1,tepat,0,1
+2026-10-14,Pembeli tanpa kontrak,TR10,2,tepat,0,1
+2026-10-14,Gula Timur Lestari,TR11,1,tepat,0,1
+2026-10-14,Pembeli tanpa kontrak,TR15,1,tepat,0,1
+2026-10-14,Tani Jaya Mekar,TR19,2,tepat,0,1
+2026-10-14,Tani Jaya Mekar,TR20,5,tepat,0,1
+2026-10-14,Pembeli tanpa kontrak,TF02,1,tepat,0,1
+2026-10-14,Pembeli tanpa kontrak,TF04,5,tepat,0,1
+2026-10-14,Pembeli tanpa kontrak,TF05,2,tepat,0,1
+2026-10-14,Gula Timur Lestari,TF09,1,tepat,0,1
+2026-10-14,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-10-14,Pembeli tanpa kontrak,TF13,1,tepat,0,1
+2026-10-14,Pembeli tanpa kontrak,TF14,1,tepat,0,1
+2026-10-14,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-10-14,Tani Jaya Mekar,TF17,2,tepat,0,1
+2026-10-14,Gula Timur Lestari,TF18,4,tepat,0,1
+2026-10-14,Tani Jaya Mekar,TK12,1,tepat,0,1
+2026-10-14,Gula Timur Lestari,TK13,2,stok habis,14,0
+2026-10-14,Pembeli tanpa kontrak,FR01,4,stok habis,14,0
+2026-10-14,Kertas Brantas,FR09,1,tepat,0,1
+2026-10-14,Kertas Brantas,FR19,1,tepat,0,1
+2026-10-14,Gudang Rantai Dingin Utama,FB11,2,tepat,0,1
+2026-10-14,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-10-14,Menara Sinyal Nusa,GF05,3,tepat,0,1
+2026-10-14,Pembeli tanpa kontrak,GF11,3,tepat,0,1
+2026-10-14,Menara Sinyal Nusa,GF13,2,tepat,0,1
+2026-10-14,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-10-14,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-10-14,Menara Sinyal Nusa,GF16,4,tepat,0,1
+2026-10-15,Pembeli tanpa kontrak,TR07,1,tepat,0,1
+2026-10-15,Gula Timur Lestari,TR08,5,tepat,0,1
+2026-10-15,Pembeli tanpa kontrak,TR11,2,tepat,0,1
+2026-10-15,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-10-15,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-10-15,Gula Timur Lestari,TF12,2,tepat,0,1
+2026-10-15,Gula Timur Lestari,TK05,1,tepat,0,1
+2026-10-15,Pembeli tanpa kontrak,FB01,1,tepat,0,1
+2026-10-15,Kertas Brantas,FB04,1,tepat,0,1
+2026-10-15,Pembeli tanpa kontrak,FB05,1,stok hantu,8,0
+2026-10-15,Pembeli tanpa kontrak,GF06,1,tepat,0,1
+2026-10-15,Pembeli tanpa kontrak,GF09,1,tepat,0,1
+2026-10-15,Pembeli tanpa kontrak,GF10,1,tepat,0,1
+2026-10-15,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-10-16,Tani Jaya Mekar,TR08,5,tepat,0,1
+2026-10-16,Gula Timur Lestari,TR10,1,tepat,0,1
+2026-10-16,Gula Timur Lestari,TR14,1,tepat,0,1
+2026-10-16,Gula Timur Lestari,TR16,1,tepat,0,1
+2026-10-16,Tani Jaya Mekar,TR19,2,tepat,0,1
+2026-10-16,Gula Timur Lestari,TF05,2,tepat,0,1
+2026-10-16,Tani Jaya Mekar,TF06,2,tepat,0,1
+2026-10-16,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-10-16,Pembeli tanpa kontrak,TF09,1,tepat,0,1
+2026-10-16,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-10-16,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-10-16,Gula Timur Lestari,TF15,5,tepat,0,1
+2026-10-16,Tani Jaya Mekar,TH05,3,tepat,0,1
+2026-10-16,Tani Jaya Mekar,TH06,2,tepat,0,1
+2026-10-16,Tani Jaya Mekar,TH14,1,tepat,0,1
+2026-10-16,Gudang Rantai Dingin Utama,FR17,1,stok habis,13,0
+2026-10-16,Kertas Brantas,FB04,3,tepat,0,1
+2026-10-16,Menara Sinyal Nusa,GF03,2,tepat,0,1
+2026-10-16,Pembeli tanpa kontrak,GF04,1,tepat,0,1
+2026-10-16,Menara Sinyal Nusa,GF05,1,tepat,0,1
+2026-10-16,Pembeli tanpa kontrak,GF07,4,tepat,0,1
+2026-10-16,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-10-16,Menara Sinyal Nusa,GF18,5,tepat,0,1
+2026-10-17,Tani Jaya Mekar,TR02,1,tepat,0,1
+2026-10-17,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-10-17,Tani Jaya Mekar,TR20,2,tepat,0,1
+2026-10-17,Tani Jaya Mekar,TF04,4,tepat,0,1
+2026-10-17,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-10-17,Tani Jaya Mekar,TF07,3,tepat,0,1
+2026-10-17,Pembeli tanpa kontrak,TF10,1,tepat,0,1
+2026-10-17,Pembeli tanpa kontrak,TF12,1,tepat,0,1
+2026-10-17,Pembeli tanpa kontrak,TF13,1,tepat,0,1
+2026-10-17,Gula Timur Lestari,TF14,13,tepat,0,1
+2026-10-17,Pembeli tanpa kontrak,TF15,5,tepat,0,1
+2026-10-17,Gula Timur Lestari,TF17,1,salah rak,9,0
+2026-10-17,Tani Jaya Mekar,TF18,2,tepat,0,1
+2026-10-17,Tani Jaya Mekar,TK14,2,tepat,0,1
+2026-10-17,Tani Jaya Mekar,TH02,1,tepat,0,1
+2026-10-17,Tani Jaya Mekar,TH06,1,tepat,0,1
+2026-10-17,Kertas Brantas,FR17,1,stok habis,19,0
+2026-10-17,Gudang Rantai Dingin Utama,FR19,5,tepat,0,1
+2026-10-17,Menara Sinyal Nusa,GF02,2,tepat,0,1
+2026-10-17,Pembeli tanpa kontrak,GF04,2,tepat,0,1
+2026-10-17,Pembeli tanpa kontrak,GF05,4,tepat,0,1
+2026-10-17,Pembeli tanpa kontrak,GF11,2,tepat,0,1
+2026-10-19,Tani Jaya Mekar,TR02,2,tepat,0,1
+2026-10-19,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-10-19,Gula Timur Lestari,TR10,3,tepat,0,1
+2026-10-19,Gula Timur Lestari,TR11,2,tepat,0,1
+2026-10-19,Gula Timur Lestari,TR15,1,tepat,0,1
+2026-10-19,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-10-19,Gula Timur Lestari,TF03,1,tepat,0,1
+2026-10-19,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-10-19,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-10-19,Pembeli tanpa kontrak,TF09,1,tepat,0,1
+2026-10-19,Pembeli tanpa kontrak,TF10,1,tepat,0,1
+2026-10-19,Pembeli tanpa kontrak,TF11,1,tepat,0,1
+2026-10-19,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-10-19,Tani Jaya Mekar,TH03,2,tepat,0,1
+2026-10-19,Pembeli tanpa kontrak,TH14,1,tepat,0,1
+2026-10-19,Pembeli tanpa kontrak,FR02,3,tepat,0,1
+2026-10-19,Kertas Brantas,FR17,1,stok habis,14,0
+2026-10-19,Menara Sinyal Nusa,GF01,5,tepat,0,1
+2026-10-19,Menara Sinyal Nusa,GF09,2,tepat,0,1
+2026-10-19,Pembeli tanpa kontrak,GF12,2,tepat,0,1
+2026-10-19,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-10-19,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-10-20,Gula Timur Lestari,TR04,2,tepat,0,1
+2026-10-20,Gula Timur Lestari,TR06,2,tepat,0,1
+2026-10-20,Tani Jaya Mekar,TR09,1,tepat,0,1
+2026-10-20,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-10-20,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-10-20,Pembeli tanpa kontrak,TF01,2,tepat,0,1
+2026-10-20,Gula Timur Lestari,TF02,4,tepat,0,1
+2026-10-20,Pembeli tanpa kontrak,TF05,1,tepat,0,1
+2026-10-20,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-10-20,Pembeli tanpa kontrak,TF07,5,tepat,0,1
+2026-10-20,Gula Timur Lestari,TF09,2,tepat,0,1
+2026-10-20,Pembeli tanpa kontrak,TF13,1,tepat,0,1
+2026-10-20,Gula Timur Lestari,TF15,2,tepat,0,1
+2026-10-20,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-10-20,Gula Timur Lestari,TK05,1,tepat,0,1
+2026-10-20,Gula Timur Lestari,TH02,3,tepat,0,1
+2026-10-20,Gudang Rantai Dingin Utama,FR01,7,stok habis,8,0
+2026-10-20,Gudang Rantai Dingin Utama,FR04,1,tepat,0,1
+2026-10-20,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-10-20,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-10-20,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-10-20,Pembeli tanpa kontrak,GF06,1,tepat,0,1
+2026-10-20,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-10-20,Pembeli tanpa kontrak,GF12,6,tepat,0,1
+2026-10-21,Tani Jaya Mekar,TR02,3,tepat,0,1
+2026-10-21,Gula Timur Lestari,TR06,2,tepat,0,1
+2026-10-21,Pembeli tanpa kontrak,TR10,3,tepat,0,1
+2026-10-21,Pembeli tanpa kontrak,TR14,1,tepat,0,1
+2026-10-21,Tani Jaya Mekar,TR15,5,tepat,0,1
+2026-10-21,Pembeli tanpa kontrak,TR16,1,tepat,0,1
+2026-10-21,Tani Jaya Mekar,TR19,3,tepat,0,1
+2026-10-21,Tani Jaya Mekar,TF02,4,tepat,0,1
+2026-10-21,Tani Jaya Mekar,TF03,4,tepat,0,1
+2026-10-21,Gula Timur Lestari,TF09,1,tepat,0,1
+2026-10-21,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-10-21,Pembeli tanpa kontrak,TF13,1,tepat,0,1
+2026-10-21,Tani Jaya Mekar,TF14,2,tepat,0,1
+2026-10-21,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-10-21,Pembeli tanpa kontrak,TK01,1,tepat,0,1
+2026-10-21,Tani Jaya Mekar,TK06,1,stok habis,19,0
+2026-10-21,Gula Timur Lestari,TH14,6,tepat,0,1
+2026-10-21,Pembeli tanpa kontrak,FR02,4,tepat,0,1
+2026-10-21,Gudang Rantai Dingin Utama,FR09,2,tepat,0,1
+2026-10-21,Kertas Brantas,FR11,1,tepat,0,1
+2026-10-21,Pembeli tanpa kontrak,FB06,1,tepat,0,1
+2026-10-21,Gudang Rantai Dingin Utama,FB14,1,tepat,0,1
+2026-10-21,Pembeli tanpa kontrak,GF04,3,tepat,0,1
+2026-10-21,Pembeli tanpa kontrak,GF07,4,tepat,0,1
+2026-10-21,Menara Sinyal Nusa,GF08,2,tepat,0,1
+2026-10-21,Menara Sinyal Nusa,GF11,4,tepat,0,1
+2026-10-21,Menara Sinyal Nusa,GF12,1,tepat,0,1
+2026-10-21,Pembeli tanpa kontrak,GF14,3,tepat,0,1
+2026-10-21,Pembeli tanpa kontrak,GA07,3,tepat,0,1
+2026-10-22,Pembeli tanpa kontrak,TR02,1,tepat,0,1
+2026-10-22,Gula Timur Lestari,TR04,3,tepat,0,1
+2026-10-22,Tani Jaya Mekar,TR14,1,tepat,0,1
+2026-10-22,Pembeli tanpa kontrak,TR17,1,tepat,0,1
+2026-10-22,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-10-22,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-10-22,Gula Timur Lestari,TF12,1,tepat,0,1
+2026-10-22,Gula Timur Lestari,TF14,3,tepat,0,1
+2026-10-22,Tani Jaya Mekar,TF16,2,salah kirim,2,0
+2026-10-22,Tani Jaya Mekar,TK13,1,stok habis,10,0
+2026-10-22,Pembeli tanpa kontrak,TH06,1,tepat,0,1
+2026-10-22,Gudang Rantai Dingin Utama,FR09,1,tepat,0,1
+2026-10-22,Gudang Rantai Dingin Utama,FR10,2,tepat,0,1
+2026-10-22,Pembeli tanpa kontrak,FR14,2,tepat,0,1
+2026-10-22,Pembeli tanpa kontrak,GF01,3,tepat,0,1
+2026-10-22,Pembeli tanpa kontrak,GF11,2,salah rak,7,0
+2026-10-22,Menara Sinyal Nusa,GF14,2,tepat,0,1
+2026-10-22,Pembeli tanpa kontrak,GF16,3,tepat,0,1
+2026-10-23,Pembeli tanpa kontrak,TR01,2,tepat,0,1
+2026-10-23,Pembeli tanpa kontrak,TR10,2,tepat,0,1
+2026-10-23,Tani Jaya Mekar,TR15,1,salah kirim,2,0
+2026-10-23,Pembeli tanpa kontrak,TR16,6,tepat,0,1
+2026-10-23,Tani Jaya Mekar,TR20,2,tepat,0,1
+2026-10-23,Gula Timur Lestari,TF02,3,salah kirim,2,0
+2026-10-23,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-10-23,Tani Jaya Mekar,TF09,2,tepat,0,1
+2026-10-23,Gula Timur Lestari,TF13,2,tepat,0,1
+2026-10-23,Pembeli tanpa kontrak,TF17,4,tepat,0,1
+2026-10-23,Gula Timur Lestari,TH02,2,tepat,0,1
+2026-10-23,Pembeli tanpa kontrak,FB11,3,tepat,0,1
+2026-10-23,Menara Sinyal Nusa,GF05,1,tepat,0,1
+2026-10-23,Pembeli tanpa kontrak,GF07,3,stok hantu,7,0
+2026-10-23,Pembeli tanpa kontrak,GF12,3,tepat,0,1
+2026-10-23,Menara Sinyal Nusa,GF13,1,tepat,0,1
+2026-10-23,Pembeli tanpa kontrak,GF14,3,tepat,0,1
+2026-10-23,Pembeli tanpa kontrak,GA12,2,tepat,0,1
+2026-10-24,Gula Timur Lestari,TR06,2,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TR07,4,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TR08,2,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-10-24,Gula Timur Lestari,TR12,1,tepat,0,1
+2026-10-24,Gula Timur Lestari,TR15,1,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TR16,2,tepat,0,1
+2026-10-24,Gula Timur Lestari,TR17,1,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TF07,7,tepat,0,1
+2026-10-24,Gula Timur Lestari,TF08,1,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TF14,2,tepat,0,1
+2026-10-24,Gula Timur Lestari,TF17,1,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TK14,1,tepat,0,1
+2026-10-24,Tani Jaya Mekar,TH02,2,tepat,0,1
+2026-10-24,Gula Timur Lestari,TH05,3,tepat,0,1
+2026-10-24,Gudang Rantai Dingin Utama,FR04,1,tepat,0,1
+2026-10-24,Pembeli tanpa kontrak,FB04,1,tepat,0,1
+2026-10-24,Pembeli tanpa kontrak,GF06,4,tepat,0,1
+2026-10-24,Menara Sinyal Nusa,GF11,1,salah rak,2,0
+2026-10-24,Pembeli tanpa kontrak,GF12,1,tepat,0,1
+2026-10-24,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-10-24,Menara Sinyal Nusa,GF16,1,tepat,0,1
+2026-10-26,Pembeli tanpa kontrak,TR10,2,tepat,0,1
+2026-10-26,Tani Jaya Mekar,TR12,2,tepat,0,1
+2026-10-26,Pembeli tanpa kontrak,TR14,1,tepat,0,1
+2026-10-26,Gula Timur Lestari,TR17,1,tepat,0,1
+2026-10-26,Pembeli tanpa kontrak,TR20,4,salah rak,7,0
+2026-10-26,Gula Timur Lestari,TF04,1,tepat,0,1
+2026-10-26,Gula Timur Lestari,TF07,3,tepat,0,1
+2026-10-26,Gula Timur Lestari,TF08,1,tepat,0,1
+2026-10-26,Tani Jaya Mekar,TF10,3,tepat,0,1
+2026-10-26,Tani Jaya Mekar,TF16,1,tepat,0,1
+2026-10-26,Tani Jaya Mekar,TK09,1,tepat,0,1
+2026-10-26,Pembeli tanpa kontrak,TH06,1,tepat,0,1
+2026-10-26,Tani Jaya Mekar,TH09,1,tepat,0,1
+2026-10-26,Kertas Brantas,FR02,1,tepat,0,1
+2026-10-26,Kertas Brantas,FR04,1,tepat,0,1
+2026-10-26,Kertas Brantas,FR06,3,salah rak,4,0
+2026-10-26,Gudang Rantai Dingin Utama,FB08,4,tepat,0,1
+2026-10-26,Pembeli tanpa kontrak,GF01,3,tepat,0,1
+2026-10-26,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-10-26,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-10-26,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-10-26,Menara Sinyal Nusa,GF16,1,tepat,0,1
+2026-10-26,Pembeli tanpa kontrak,GA03,1,tepat,0,1
+2026-10-26,Pembeli tanpa kontrak,GA09,1,tepat,0,1
+2026-10-27,Pembeli tanpa kontrak,TR02,3,tepat,0,1
+2026-10-27,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-10-27,Tani Jaya Mekar,TR09,1,tepat,0,1
+2026-10-27,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-10-27,Gula Timur Lestari,TR11,2,tepat,0,1
+2026-10-27,Pembeli tanpa kontrak,TR15,4,tepat,0,1
+2026-10-27,Pembeli tanpa kontrak,TR16,4,tepat,0,1
+2026-10-27,Tani Jaya Mekar,TR20,1,salah rak,3,0
+2026-10-27,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-10-27,Gula Timur Lestari,TF04,2,tepat,0,1
+2026-10-27,Gula Timur Lestari,TF05,2,tepat,0,1
+2026-10-27,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-10-27,Tani Jaya Mekar,TF07,2,tepat,0,1
+2026-10-27,Tani Jaya Mekar,TF09,4,salah kirim,2,0
+2026-10-27,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-10-27,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-10-27,Tani Jaya Mekar,TH06,3,tepat,0,1
+2026-10-27,Gudang Rantai Dingin Utama,FR19,1,stok habis,10,0
+2026-10-27,Kertas Brantas,FB03,5,salah rak,7,0
+2026-10-27,Gudang Rantai Dingin Utama,FB09,1,tepat,0,1
+2026-10-27,Pembeli tanpa kontrak,FB11,2,tepat,0,1
+2026-10-27,Pembeli tanpa kontrak,GF09,2,tepat,0,1
+2026-10-27,Menara Sinyal Nusa,GF16,1,salah kirim,2,0
+2026-10-27,Pembeli tanpa kontrak,GF17,1,tepat,0,1
+2026-10-27,Pembeli tanpa kontrak,GA02,8,stok habis,25,0
+2026-10-28,Pembeli tanpa kontrak,TR04,2,tepat,0,1
+2026-10-28,Pembeli tanpa kontrak,TR08,1,salah kirim,2,1
+2026-10-28,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-10-28,Gula Timur Lestari,TR14,1,tepat,0,1
+2026-10-28,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-10-28,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-10-28,Gula Timur Lestari,TF06,1,tepat,0,1
+2026-10-28,Tani Jaya Mekar,TF07,5,tepat,0,1
+2026-10-28,Pembeli tanpa kontrak,TF09,2,tepat,0,1
+2026-10-28,Tani Jaya Mekar,TF10,2,tepat,0,1
+2026-10-28,Gula Timur Lestari,TF11,5,tepat,0,1
+2026-10-28,Tani Jaya Mekar,TF12,8,tepat,0,1
+2026-10-28,Pembeli tanpa kontrak,TF13,1,tepat,0,1
+2026-10-28,Tani Jaya Mekar,TF14,2,tepat,0,1
+2026-10-28,Gula Timur Lestari,TF17,3,tepat,0,1
+2026-10-28,Tani Jaya Mekar,TK07,1,tepat,0,1
+2026-10-28,Gudang Rantai Dingin Utama,FR05,1,tepat,0,1
+2026-10-28,Kertas Brantas,FR11,1,tepat,0,1
+2026-10-28,Pembeli tanpa kontrak,GF02,1,tepat,0,1
+2026-10-28,Menara Sinyal Nusa,GF06,4,tepat,0,1
+2026-10-29,Gula Timur Lestari,TR02,1,tepat,0,1
+2026-10-29,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-10-29,Tani Jaya Mekar,TR09,1,tepat,0,1
+2026-10-29,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-10-29,Tani Jaya Mekar,TR16,3,tepat,0,1
+2026-10-29,Tani Jaya Mekar,TR17,2,tepat,0,1
+2026-10-29,Pembeli tanpa kontrak,TF03,2,tepat,0,1
+2026-10-29,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-10-29,Pembeli tanpa kontrak,TF15,1,salah kirim,2,1
+2026-10-29,Tani Jaya Mekar,TF16,3,tepat,0,1
+2026-10-29,Gula Timur Lestari,TF17,1,tepat,0,1
+2026-10-29,Pembeli tanpa kontrak,TF18,2,tepat,0,1
+2026-10-29,Tani Jaya Mekar,TK08,1,salah kirim,2,0
+2026-10-29,Gula Timur Lestari,TH02,3,tepat,0,1
+2026-10-29,Pembeli tanpa kontrak,TH12,6,stok habis,16,0
+2026-10-29,Tani Jaya Mekar,TH14,1,tepat,0,1
+2026-10-29,Gudang Rantai Dingin Utama,FR10,1,tepat,0,1
+2026-10-29,Pembeli tanpa kontrak,FB10,5,tepat,0,1
+2026-10-29,Pembeli tanpa kontrak,GF06,1,tepat,0,1
+2026-10-29,Menara Sinyal Nusa,GF11,1,salah rak,4,0
+2026-10-29,Menara Sinyal Nusa,GF17,3,tepat,0,1
+2026-10-30,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-10-30,Pembeli tanpa kontrak,TR09,1,tepat,0,1
+2026-10-30,Tani Jaya Mekar,TR10,3,tepat,0,1
+2026-10-30,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-10-30,Tani Jaya Mekar,TF03,2,tepat,0,1
+2026-10-30,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-10-30,Gula Timur Lestari,TF09,2,tepat,0,1
+2026-10-30,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-10-30,Tani Jaya Mekar,TF13,1,tepat,0,1
+2026-10-30,Pembeli tanpa kontrak,TF15,2,tepat,0,1
+2026-10-30,Gudang Rantai Dingin Utama,FR09,2,tepat,0,1
+2026-10-30,Gudang Rantai Dingin Utama,FR17,1,salah rak,3,0
+2026-10-30,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-10-30,Menara Sinyal Nusa,GF11,2,salah rak,3,0
+2026-10-30,Menara Sinyal Nusa,GF13,4,tepat,0,1
+2026-10-30,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-10-31,Tani Jaya Mekar,TR04,3,tepat,0,1
+2026-10-31,Tani Jaya Mekar,TR06,1,tepat,0,1
+2026-10-31,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-10-31,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-10-31,Gula Timur Lestari,TR14,1,tepat,0,1
+2026-10-31,Tani Jaya Mekar,TR15,5,tepat,0,1
+2026-10-31,Gula Timur Lestari,TR19,2,tepat,0,1
+2026-10-31,Tani Jaya Mekar,TF02,6,tepat,0,1
+2026-10-31,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-10-31,Pembeli tanpa kontrak,TF06,3,tepat,0,1
+2026-10-31,Gula Timur Lestari,TF10,1,tepat,0,1
+2026-10-31,Tani Jaya Mekar,TF12,2,stok hantu,5,0
+2026-10-31,Gula Timur Lestari,TF14,3,tepat,0,1
+2026-10-31,Tani Jaya Mekar,TF15,3,salah kirim,2,0
+2026-10-31,Tani Jaya Mekar,TF16,1,tepat,0,1
+2026-10-31,Pembeli tanpa kontrak,TF17,1,tepat,0,1
+2026-10-31,Gula Timur Lestari,TF18,1,tepat,0,1
+2026-10-31,Pembeli tanpa kontrak,TK15,2,tepat,0,1
+2026-10-31,Gula Timur Lestari,TH03,4,tepat,0,1
+2026-10-31,Tani Jaya Mekar,TH05,2,salah rak,2,0
+2026-10-31,Pembeli tanpa kontrak,TH12,2,tepat,0,1
+2026-10-31,Pembeli tanpa kontrak,TH14,1,tepat,0,1
+2026-10-31,Gudang Rantai Dingin Utama,FR09,5,stok habis,13,0
+2026-10-31,Kertas Brantas,FR14,2,tepat,0,1
+2026-10-31,Kertas Brantas,FR19,4,tepat,0,1
+2026-10-31,Menara Sinyal Nusa,GF05,1,tepat,0,1
+2026-10-31,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-11-02,Tani Jaya Mekar,TR04,2,tepat,0,1
+2026-11-02,Tani Jaya Mekar,TR06,4,tepat,0,1
+2026-11-02,Tani Jaya Mekar,TR07,1,tepat,0,1
+2026-11-02,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-11-02,Pembeli tanpa kontrak,TR09,5,tepat,0,1
+2026-11-02,Pembeli tanpa kontrak,TR12,1,tepat,0,1
+2026-11-02,Gula Timur Lestari,TR15,2,tepat,0,1
+2026-11-02,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-11-02,Pembeli tanpa kontrak,TF03,1,tepat,0,1
+2026-11-02,Tani Jaya Mekar,TF05,9,tepat,0,1
+2026-11-02,Tani Jaya Mekar,TF06,1,tepat,0,1
+2026-11-02,Tani Jaya Mekar,TF08,2,tepat,0,1
+2026-11-02,Pembeli tanpa kontrak,TF10,2,tepat,0,1
+2026-11-02,Pembeli tanpa kontrak,TF11,1,tepat,0,1
+2026-11-02,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-11-02,Gula Timur Lestari,TF14,5,tepat,0,1
+2026-11-02,Gula Timur Lestari,TK13,2,stok habis,19,0
+2026-11-02,Tani Jaya Mekar,TH02,1,tepat,0,1
+2026-11-02,Pembeli tanpa kontrak,TH06,1,tepat,0,1
+2026-11-02,Kertas Brantas,FR17,3,salah rak,2,0
+2026-11-02,Pembeli tanpa kontrak,FR19,3,tepat,0,1
+2026-11-02,Kertas Brantas,FB14,5,stok habis,18,0
+2026-11-02,Menara Sinyal Nusa,GF01,8,tepat,0,1
+2026-11-02,Menara Sinyal Nusa,GF02,3,tepat,0,1
+2026-11-02,Menara Sinyal Nusa,GF03,1,tepat,0,1
+2026-11-02,Menara Sinyal Nusa,GF05,3,tepat,0,1
+2026-11-02,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-11-02,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-11-02,Menara Sinyal Nusa,GF14,4,tepat,0,1
+2026-11-02,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-11-03,Tani Jaya Mekar,TR02,1,tepat,0,1
+2026-11-03,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-11-03,Gula Timur Lestari,TR15,1,tepat,0,1
+2026-11-03,Pembeli tanpa kontrak,TR16,1,tepat,0,1
+2026-11-03,Tani Jaya Mekar,TR20,1,tepat,0,1
+2026-11-03,Gula Timur Lestari,TR21,2,tepat,0,1
+2026-11-03,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-11-03,Tani Jaya Mekar,TF06,4,tepat,0,1
+2026-11-03,Pembeli tanpa kontrak,TF12,4,stok hantu,4,0
+2026-11-03,Gula Timur Lestari,TH12,1,tepat,0,1
+2026-11-03,Kertas Brantas,FR05,8,tepat,0,1
+2026-11-03,Gudang Rantai Dingin Utama,FR13,1,tepat,0,1
+2026-11-03,Pembeli tanpa kontrak,FR19,1,tepat,0,1
+2026-11-03,Gudang Rantai Dingin Utama,FB05,2,tepat,0,1
+2026-11-03,Kertas Brantas,FB08,1,tepat,0,1
+2026-11-03,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-11-03,Menara Sinyal Nusa,GF18,8,tepat,0,1
+2026-11-04,Tani Jaya Mekar,TR02,5,tepat,0,1
+2026-11-04,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-11-04,Gula Timur Lestari,TR12,1,tepat,0,1
+2026-11-04,Tani Jaya Mekar,TR14,2,tepat,0,1
+2026-11-04,Gula Timur Lestari,TR15,1,tepat,0,1
+2026-11-04,Gula Timur Lestari,TR19,2,tepat,0,1
+2026-11-04,Pembeli tanpa kontrak,TF07,1,tepat,0,1
+2026-11-04,Gula Timur Lestari,TF09,1,tepat,0,1
+2026-11-04,Tani Jaya Mekar,TF12,1,tepat,0,1
+2026-11-04,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-11-04,Pembeli tanpa kontrak,TF17,1,tepat,0,1
+2026-11-04,Pembeli tanpa kontrak,TK05,2,tepat,0,1
+2026-11-04,Tani Jaya Mekar,TK06,1,stok habis,17,0
+2026-11-04,Gula Timur Lestari,TH02,3,tepat,0,1
+2026-11-04,Kertas Brantas,FR04,5,stok habis,12,0
+2026-11-04,Kertas Brantas,FB08,4,stok habis,9,0
+2026-11-04,Pembeli tanpa kontrak,GF05,2,tepat,0,1
+2026-11-04,Pembeli tanpa kontrak,GF08,4,tepat,0,1
+2026-11-04,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-11-04,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-11-04,Menara Sinyal Nusa,GF17,3,tepat,0,1
+2026-11-04,Pembeli tanpa kontrak,GA07,4,stok habis,13,0
+2026-11-05,Tani Jaya Mekar,TR06,1,tepat,0,1
+2026-11-05,Gula Timur Lestari,TR08,1,tepat,0,1
+2026-11-05,Pembeli tanpa kontrak,TR16,3,tepat,0,1
+2026-11-05,Pembeli tanpa kontrak,TF02,3,tepat,0,1
+2026-11-05,Gula Timur Lestari,TF04,1,tepat,0,1
+2026-11-05,Gula Timur Lestari,TF07,2,tepat,0,1
+2026-11-05,Tani Jaya Mekar,TF10,1,tepat,0,1
+2026-11-05,Tani Jaya Mekar,TF14,1,tepat,0,1
+2026-11-05,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-11-05,Pembeli tanpa kontrak,TF17,1,tepat,0,1
+2026-11-05,Gula Timur Lestari,TH02,1,tepat,0,1
+2026-11-05,Gudang Rantai Dingin Utama,FB04,3,tepat,0,1
+2026-11-05,Gudang Rantai Dingin Utama,FB14,2,tepat,0,1
+2026-11-05,Pembeli tanpa kontrak,GF01,2,tepat,0,1
+2026-11-05,Menara Sinyal Nusa,GF05,5,tepat,0,1
+2026-11-05,Menara Sinyal Nusa,GF08,1,tepat,0,1
+2026-11-05,Pembeli tanpa kontrak,GF12,5,tepat,0,1
+2026-11-06,Tani Jaya Mekar,TR04,5,salah rak,5,0
+2026-11-06,Tani Jaya Mekar,TR09,1,tepat,0,1
+2026-11-06,Tani Jaya Mekar,TR14,1,tepat,0,1
+2026-11-06,Pembeli tanpa kontrak,TR15,2,tepat,0,1
+2026-11-06,Gula Timur Lestari,TR16,1,tepat,0,1
+2026-11-06,Tani Jaya Mekar,TF01,1,tepat,0,1
+2026-11-06,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-11-06,Gula Timur Lestari,TF04,3,tepat,0,1
+2026-11-06,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-11-06,Gula Timur Lestari,TF14,2,tepat,0,1
+2026-11-06,Pembeli tanpa kontrak,TF17,1,tepat,0,1
+2026-11-06,Tani Jaya Mekar,TH03,1,tepat,0,1
+2026-11-06,Gula Timur Lestari,TH05,4,salah rak,6,0
+2026-11-06,Pembeli tanpa kontrak,FR02,1,tepat,0,1
+2026-11-06,Kertas Brantas,FR06,1,salah rak,3,0
+2026-11-06,Menara Sinyal Nusa,GF01,2,tepat,0,1
+2026-11-06,Menara Sinyal Nusa,GF04,6,tepat,0,1
+2026-11-06,Pembeli tanpa kontrak,GF05,1,tepat,0,1
+2026-11-06,Pembeli tanpa kontrak,GF11,4,tepat,0,1
+2026-11-06,Pembeli tanpa kontrak,GF15,1,tepat,0,1
+2026-11-06,Pembeli tanpa kontrak,GF16,11,tepat,0,1
+2026-11-07,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-11-07,Pembeli tanpa kontrak,TR07,1,tepat,0,1
+2026-11-07,Pembeli tanpa kontrak,TR08,6,tepat,0,1
+2026-11-07,Pembeli tanpa kontrak,TR09,1,tepat,0,1
+2026-11-07,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-11-07,Tani Jaya Mekar,TR11,1,tepat,0,1
+2026-11-07,Tani Jaya Mekar,TR17,1,tepat,0,1
+2026-11-07,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-11-07,Tani Jaya Mekar,TR20,3,tepat,0,1
+2026-11-07,Tani Jaya Mekar,TF04,1,tepat,0,1
+2026-11-07,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-11-07,Tani Jaya Mekar,TF11,2,tepat,0,1
+2026-11-07,Gula Timur Lestari,TF15,5,tepat,0,1
+2026-11-07,Gula Timur Lestari,TH02,2,tepat,0,1
+2026-11-07,Kertas Brantas,FR14,1,tepat,0,1
+2026-11-07,Gudang Rantai Dingin Utama,FB01,1,tepat,0,1
+2026-11-07,Pembeli tanpa kontrak,FB06,1,tepat,0,1
+2026-11-07,Menara Sinyal Nusa,GF01,2,tepat,0,1
+2026-11-07,Menara Sinyal Nusa,GF08,2,tepat,0,1
+2026-11-07,Pembeli tanpa kontrak,GF11,4,tepat,0,1
+2026-11-07,Pembeli tanpa kontrak,GF14,2,tepat,0,1
+2026-11-07,Pembeli tanpa kontrak,GF15,2,tepat,0,1
+2026-11-07,Pembeli tanpa kontrak,GF18,3,tepat,0,1
+2026-11-09,Gula Timur Lestari,TR09,1,tepat,0,1
+2026-11-09,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-11-09,Gula Timur Lestari,TR16,2,tepat,0,1
+2026-11-09,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-11-09,Pembeli tanpa kontrak,TF02,6,salah rak,5,0
+2026-11-09,Tani Jaya Mekar,TF03,4,tepat,0,1
+2026-11-09,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-11-09,Tani Jaya Mekar,TF09,1,tepat,0,1
+2026-11-09,Tani Jaya Mekar,TF10,1,salah kirim,2,0
+2026-11-09,Tani Jaya Mekar,TF11,1,tepat,0,1
+2026-11-09,Pembeli tanpa kontrak,TF13,1,tepat,0,1
+2026-11-09,Gula Timur Lestari,TF14,1,tepat,0,1
+2026-11-09,Tani Jaya Mekar,TH03,2,tepat,0,1
+2026-11-09,Gula Timur Lestari,TH05,2,salah rak,9,0
+2026-11-09,Pembeli tanpa kontrak,TH06,1,tepat,0,1
+2026-11-09,Gula Timur Lestari,TH09,1,tepat,0,1
+2026-11-09,Pembeli tanpa kontrak,FR01,1,tepat,0,1
+2026-11-09,Gudang Rantai Dingin Utama,FR11,2,stok habis,13,0
+2026-11-09,Menara Sinyal Nusa,GF02,1,tepat,0,1
+2026-11-09,Pembeli tanpa kontrak,GF06,4,tepat,0,1
+2026-11-09,Menara Sinyal Nusa,GF10,2,tepat,0,1
+2026-11-09,Menara Sinyal Nusa,GF11,1,tepat,0,1
+2026-11-09,Pembeli tanpa kontrak,GF12,1,salah kirim,2,1
+2026-11-09,Menara Sinyal Nusa,GF15,2,tepat,0,1
+2026-11-09,Menara Sinyal Nusa,GF18,2,tepat,0,1
+2026-11-10,Gula Timur Lestari,TR07,2,tepat,0,1
+2026-11-10,Pembeli tanpa kontrak,TR11,3,tepat,0,1
+2026-11-10,Pembeli tanpa kontrak,TR14,2,tepat,0,1
+2026-11-10,Pembeli tanpa kontrak,TR19,2,tepat,0,1
+2026-11-10,Gula Timur Lestari,TF01,5,tepat,0,1
+2026-11-10,Tani Jaya Mekar,TF04,2,tepat,0,1
+2026-11-10,Gula Timur Lestari,TF05,1,tepat,0,1
+2026-11-10,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-11-10,Pembeli tanpa kontrak,TF11,2,tepat,0,1
+2026-11-10,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-11-10,Tani Jaya Mekar,TF15,1,tepat,0,1
+2026-11-10,Tani Jaya Mekar,TF16,4,tepat,0,1
+2026-11-10,Tani Jaya Mekar,TF17,4,tepat,0,1
+2026-11-10,Tani Jaya Mekar,TK13,2,tepat,0,1
+2026-11-10,Tani Jaya Mekar,TH06,1,tepat,0,1
+2026-11-10,Gudang Rantai Dingin Utama,FR04,1,stok hantu,7,0
+2026-11-10,Kertas Brantas,FR09,1,tepat,0,1
+2026-11-10,Gudang Rantai Dingin Utama,FB08,2,stok habis,19,0
+2026-11-10,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-11-10,Pembeli tanpa kontrak,GF04,2,tepat,0,1
+2026-11-10,Pembeli tanpa kontrak,GF06,4,tepat,0,1
+2026-11-10,Menara Sinyal Nusa,GF08,3,tepat,0,1
+2026-11-10,Menara Sinyal Nusa,GF13,3,tepat,0,1
+2026-11-10,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-11-10,Menara Sinyal Nusa,GF15,1,tepat,0,1
+2026-11-11,Gula Timur Lestari,TR06,1,tepat,0,1
+2026-11-11,Pembeli tanpa kontrak,TR07,4,tepat,0,1
+2026-11-11,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-11-11,Gula Timur Lestari,TR11,2,tepat,0,1
+2026-11-11,Tani Jaya Mekar,TR15,6,tepat,0,1
+2026-11-11,Tani Jaya Mekar,TR20,5,tepat,0,1
+2026-11-11,Tani Jaya Mekar,TF01,2,tepat,0,1
+2026-11-11,Gula Timur Lestari,TF03,3,salah rak,4,0
+2026-11-11,Gula Timur Lestari,TF04,1,tepat,0,1
+2026-11-11,Tani Jaya Mekar,TF05,2,tepat,0,1
+2026-11-11,Gula Timur Lestari,TF07,1,tepat,0,1
+2026-11-11,Pembeli tanpa kontrak,TF09,2,tepat,0,1
+2026-11-11,Pembeli tanpa kontrak,TF11,2,tepat,0,1
+2026-11-11,Gula Timur Lestari,TF14,1,tepat,0,1
+2026-11-11,Tani Jaya Mekar,TF16,3,tepat,0,1
+2026-11-11,Tani Jaya Mekar,TF17,2,tepat,0,1
+2026-11-11,Pembeli tanpa kontrak,FR02,3,tepat,0,1
+2026-11-11,Kertas Brantas,FR09,1,tepat,0,1
+2026-11-11,Gudang Rantai Dingin Utama,FB04,1,tepat,0,1
+2026-11-11,Menara Sinyal Nusa,GF01,2,tepat,0,1
+2026-11-11,Pembeli tanpa kontrak,GF06,3,tepat,0,1
+2026-11-11,Menara Sinyal Nusa,GF08,1,tepat,0,1
+2026-11-11,Pembeli tanpa kontrak,GF11,2,tepat,0,1
+2026-11-11,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-11-11,Pembeli tanpa kontrak,GF17,2,tepat,0,1
+2026-11-11,Menara Sinyal Nusa,GA05,1,tepat,0,1
+2026-11-12,Pembeli tanpa kontrak,TR02,1,tepat,0,1
+2026-11-12,Tani Jaya Mekar,TR06,3,tepat,0,1
+2026-11-12,Gula Timur Lestari,TR07,4,tepat,0,1
+2026-11-12,Pembeli tanpa kontrak,TR10,1,salah kirim,2,1
+2026-11-12,Gula Timur Lestari,TR11,1,tepat,0,1
+2026-11-12,Pembeli tanpa kontrak,TF03,1,salah kirim,2,1
+2026-11-12,Gula Timur Lestari,TF04,1,tepat,0,1
+2026-11-12,Pembeli tanpa kontrak,TF05,3,tepat,0,1
+2026-11-12,Gula Timur Lestari,TF06,3,tepat,0,1
+2026-11-12,Tani Jaya Mekar,TF07,1,tepat,0,1
+2026-11-12,Gula Timur Lestari,TF08,1,salah kirim,2,0
+2026-11-12,Pembeli tanpa kontrak,TF14,2,tepat,0,1
+2026-11-12,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-11-12,Gula Timur Lestari,TF16,1,tepat,0,1
+2026-11-12,Tani Jaya Mekar,TK05,1,tepat,0,1
+2026-11-12,Gula Timur Lestari,TK07,2,stok habis,12,0
+2026-11-12,Gula Timur Lestari,TK08,4,stok habis,7,0
+2026-11-12,Gula Timur Lestari,TH03,2,tepat,0,1
+2026-11-12,Kertas Brantas,FR17,1,salah rak,5,0
+2026-11-12,Pembeli tanpa kontrak,GF02,1,tepat,0,1
+2026-11-12,Pembeli tanpa kontrak,GF04,2,tepat,0,1
+2026-11-12,Pembeli tanpa kontrak,GF06,1,tepat,0,1
+2026-11-12,Pembeli tanpa kontrak,GF11,4,tepat,0,1
+2026-11-12,Menara Sinyal Nusa,GF15,8,tepat,0,1
+2026-11-12,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-11-13,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-11-13,Gula Timur Lestari,TR09,5,tepat,0,1
+2026-11-13,Tani Jaya Mekar,TR10,1,tepat,0,1
+2026-11-13,Tani Jaya Mekar,TR14,1,tepat,0,1
+2026-11-13,Pembeli tanpa kontrak,TR15,1,tepat,0,1
+2026-11-13,Gula Timur Lestari,TR19,1,tepat,0,1
+2026-11-13,Tani Jaya Mekar,TF03,2,tepat,0,1
+2026-11-13,Gula Timur Lestari,TF05,4,tepat,0,1
+2026-11-13,Pembeli tanpa kontrak,TF06,3,tepat,0,1
+2026-11-13,Pembeli tanpa kontrak,TF07,1,tepat,0,1
+2026-11-13,Tani Jaya Mekar,TF08,3,tepat,0,1
+2026-11-13,Pembeli tanpa kontrak,TF09,1,tepat,0,1
+2026-11-13,Tani Jaya Mekar,TF10,2,tepat,0,1
+2026-11-13,Tani Jaya Mekar,TF15,5,tepat,0,1
+2026-11-13,Tani Jaya Mekar,TF17,1,tepat,0,1
+2026-11-13,Tani Jaya Mekar,TH01,4,stok habis,10,0
+2026-11-13,Pembeli tanpa kontrak,TH02,3,tepat,0,1
+2026-11-13,Tani Jaya Mekar,TH06,1,tepat,0,1
+2026-11-13,Kertas Brantas,FR08,3,stok hantu,6,0
+2026-11-13,Kertas Brantas,FR09,3,salah rak,7,0
+2026-11-13,Pembeli tanpa kontrak,FR14,1,tepat,0,1
+2026-11-13,Kertas Brantas,FR17,2,salah rak,3,0
+2026-11-13,Kertas Brantas,FB11,1,tepat,0,1
+2026-11-13,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-11-13,Pembeli tanpa kontrak,GF02,1,tepat,0,1
+2026-11-13,Pembeli tanpa kontrak,GF06,5,tepat,0,1
+2026-11-13,Pembeli tanpa kontrak,GF08,2,tepat,0,1
+2026-11-13,Pembeli tanpa kontrak,GF11,5,tepat,0,1
+2026-11-13,Menara Sinyal Nusa,GF17,5,tepat,0,1
+2026-11-14,Tani Jaya Mekar,TR11,3,tepat,0,1
+2026-11-14,Gula Timur Lestari,TR16,2,tepat,0,1
+2026-11-14,Gula Timur Lestari,TR19,5,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,TF02,1,salah rak,5,0
+2026-11-14,Gula Timur Lestari,TF05,2,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,TF06,4,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,TF07,4,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,TF10,1,tepat,0,1
+2026-11-14,Tani Jaya Mekar,TF11,2,tepat,0,1
+2026-11-14,Tani Jaya Mekar,TF12,4,salah kirim,2,0
+2026-11-14,Pembeli tanpa kontrak,TF15,3,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,TF18,4,tepat,0,1
+2026-11-14,Tani Jaya Mekar,TH03,2,stok habis,13,0
+2026-11-14,Pembeli tanpa kontrak,TH08,1,tepat,0,1
+2026-11-14,Tani Jaya Mekar,TH11,4,stok hantu,6,0
+2026-11-14,Tani Jaya Mekar,TH12,1,tepat,0,1
+2026-11-14,Kertas Brantas,FR17,2,salah rak,3,0
+2026-11-14,Menara Sinyal Nusa,GF03,3,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,GF06,1,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,GF11,1,tepat,0,1
+2026-11-14,Menara Sinyal Nusa,GF12,2,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,GF13,1,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,GF14,1,tepat,0,1
+2026-11-14,Menara Sinyal Nusa,GF15,3,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,GF16,1,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,GF17,2,tepat,0,1
+2026-11-14,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-11-16,Tani Jaya Mekar,TR04,1,tepat,0,1
+2026-11-16,Gula Timur Lestari,TR07,2,tepat,0,1
+2026-11-16,Pembeli tanpa kontrak,TR08,1,tepat,0,1
+2026-11-16,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-11-16,Pembeli tanpa kontrak,TR11,5,tepat,0,1
+2026-11-16,Pembeli tanpa kontrak,TR15,3,tepat,0,1
+2026-11-16,Gula Timur Lestari,TR19,7,tepat,0,1
+2026-11-16,Pembeli tanpa kontrak,TR20,4,tepat,0,1
+2026-11-16,Tani Jaya Mekar,TF03,1,tepat,0,1
+2026-11-16,Tani Jaya Mekar,TF05,1,tepat,0,1
+2026-11-16,Tani Jaya Mekar,TF07,3,tepat,0,1
+2026-11-16,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-11-16,Pembeli tanpa kontrak,TF13,2,tepat,0,1
+2026-11-16,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-11-16,Gula Timur Lestari,TK08,2,tepat,0,1
+2026-11-16,Gudang Rantai Dingin Utama,FR01,2,tepat,0,1
+2026-11-16,Gudang Rantai Dingin Utama,FR18,3,tepat,0,1
+2026-11-16,Pembeli tanpa kontrak,FB04,1,stok habis,8,0
+2026-11-16,Menara Sinyal Nusa,GF05,1,tepat,0,1
+2026-11-16,Pembeli tanpa kontrak,GF11,2,tepat,0,1
+2026-11-16,Menara Sinyal Nusa,GF12,1,tepat,0,1
+2026-11-16,Menara Sinyal Nusa,GF13,3,tepat,0,1
+2026-11-16,Menara Sinyal Nusa,GF14,1,tepat,0,1
+2026-11-16,Pembeli tanpa kontrak,GF17,2,tepat,0,1
+2026-11-16,Pembeli tanpa kontrak,GF18,2,tepat,0,1
+2026-11-17,Tani Jaya Mekar,TR02,1,tepat,0,1
+2026-11-17,Pembeli tanpa kontrak,TR10,3,tepat,0,1
+2026-11-17,Pembeli tanpa kontrak,TR11,2,tepat,0,1
+2026-11-17,Tani Jaya Mekar,TR15,3,tepat,0,1
+2026-11-17,Gula Timur Lestari,TR16,1,tepat,0,1
+2026-11-17,Gula Timur Lestari,TR17,2,tepat,0,1
+2026-11-17,Tani Jaya Mekar,TR19,3,tepat,0,1
+2026-11-17,Gula Timur Lestari,TF04,2,tepat,0,1
+2026-11-17,Gula Timur Lestari,TF07,4,tepat,0,1
+2026-11-17,Gula Timur Lestari,TF11,1,tepat,0,1
+2026-11-17,Pembeli tanpa kontrak,TF13,1,tepat,0,1
+2026-11-17,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-11-17,Gula Timur Lestari,TF16,1,tepat,0,1
+2026-11-17,Pembeli tanpa kontrak,TH03,2,stok habis,15,0
+2026-11-17,Pembeli tanpa kontrak,FR05,1,tepat,0,1
+2026-11-17,Menara Sinyal Nusa,GF01,9,tepat,0,1
+2026-11-17,Pembeli tanpa kontrak,GF10,1,tepat,0,1
+2026-11-17,Pembeli tanpa kontrak,GF11,3,salah rak,2,1
+2026-11-17,Menara Sinyal Nusa,GF14,3,tepat,0,1
+2026-11-17,Menara Sinyal Nusa,GF16,6,tepat,0,1
+2026-11-17,Menara Sinyal Nusa,GF17,3,tepat,0,1
+2026-11-17,Pembeli tanpa kontrak,GF18,4,tepat,0,1
+2026-11-18,Tani Jaya Mekar,TR10,2,tepat,0,1
+2026-11-18,Gula Timur Lestari,TR16,1,tepat,0,1
+2026-11-18,Tani Jaya Mekar,TR17,1,tepat,0,1
+2026-11-18,Tani Jaya Mekar,TF03,3,tepat,0,1
+2026-11-18,Gula Timur Lestari,TF04,2,tepat,0,1
+2026-11-18,Pembeli tanpa kontrak,TF06,1,tepat,0,1
+2026-11-18,Gula Timur Lestari,TF07,4,tepat,0,1
+2026-11-18,Tani Jaya Mekar,TF09,2,tepat,0,1
+2026-11-18,Gula Timur Lestari,TF10,2,tepat,0,1
+2026-11-18,Tani Jaya Mekar,TF14,1,tepat,0,1
+2026-11-18,Gula Timur Lestari,TF15,1,tepat,0,1
+2026-11-18,Pembeli tanpa kontrak,TF16,1,tepat,0,1
+2026-11-18,Pembeli tanpa kontrak,TH02,2,tepat,0,1
+2026-11-18,Gula Timur Lestari,TH03,1,tepat,0,1
+2026-11-18,Tani Jaya Mekar,TH07,1,tepat,0,1
+2026-11-18,Gula Timur Lestari,TH14,1,tepat,0,1
+2026-11-18,Gudang Rantai Dingin Utama,FR10,2,tepat,0,1
+2026-11-18,Pembeli tanpa kontrak,FR17,1,salah rak,3,0
+2026-11-18,Gudang Rantai Dingin Utama,FR19,5,stok habis,11,0
+2026-11-18,Gudang Rantai Dingin Utama,FB04,3,tepat,0,1
+2026-11-18,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-11-18,Menara Sinyal Nusa,GF02,8,tepat,0,1
+2026-11-18,Menara Sinyal Nusa,GF03,1,tepat,0,1
+2026-11-18,Menara Sinyal Nusa,GF05,2,tepat,0,1
+2026-11-18,Pembeli tanpa kontrak,GF08,8,tepat,0,1
+2026-11-19,Tani Jaya Mekar,TR08,1,tepat,0,1
+2026-11-19,Pembeli tanpa kontrak,TR10,1,tepat,0,1
+2026-11-19,Gula Timur Lestari,TR12,1,tepat,0,1
+2026-11-19,Pembeli tanpa kontrak,TR14,3,tepat,0,1
+2026-11-19,Gula Timur Lestari,TR17,6,tepat,0,1
+2026-11-19,Pembeli tanpa kontrak,TR19,1,tepat,0,1
+2026-11-19,Gula Timur Lestari,TF04,1,salah rak,3,0
+2026-11-19,Pembeli tanpa kontrak,TF05,2,tepat,0,1
+2026-11-19,Gula Timur Lestari,TF06,3,tepat,0,1
+2026-11-19,Pembeli tanpa kontrak,TF07,1,tepat,0,1
+2026-11-19,Gula Timur Lestari,TF09,3,tepat,0,1
+2026-11-19,Gula Timur Lestari,TF14,4,tepat,0,1
+2026-11-19,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-11-19,Gula Timur Lestari,TH05,1,tepat,0,1
+2026-11-19,Pembeli tanpa kontrak,FR13,1,tepat,0,1
+2026-11-19,Gudang Rantai Dingin Utama,FR14,2,tepat,0,1
+2026-11-19,Pembeli tanpa kontrak,FB05,1,tepat,0,1
+2026-11-19,Menara Sinyal Nusa,GF01,1,tepat,0,1
+2026-11-19,Pembeli tanpa kontrak,GF09,1,tepat,0,1
+2026-11-19,Menara Sinyal Nusa,GF15,3,tepat,0,1
+2026-11-20,Tani Jaya Mekar,TR02,3,tepat,0,1
+2026-11-20,Pembeli tanpa kontrak,TR07,2,tepat,0,1
+2026-11-20,Tani Jaya Mekar,TR08,2,tepat,0,1
+2026-11-20,Tani Jaya Mekar,TR12,3,tepat,0,1
+2026-11-20,Tani Jaya Mekar,TR15,2,tepat,0,1
+2026-11-20,Gula Timur Lestari,TR16,2,tepat,0,1
+2026-11-20,Gula Timur Lestari,TR19,4,tepat,0,1
+2026-11-20,Tani Jaya Mekar,TF02,1,tepat,0,1
+2026-11-20,Tani Jaya Mekar,TF03,1,tepat,0,1
+2026-11-20,Gula Timur Lestari,TF06,2,tepat,0,1
+2026-11-20,Pembeli tanpa kontrak,TF07,1,tepat,0,1
+2026-11-20,Tani Jaya Mekar,TF08,1,tepat,0,1
+2026-11-20,Pembeli tanpa kontrak,TF09,1,tepat,0,1
+2026-11-20,Gula Timur Lestari,TF13,1,tepat,0,1
+2026-11-20,Tani Jaya Mekar,TF15,2,tepat,0,1
+2026-11-20,Gula Timur Lestari,TK11,3,stok habis,9,0
+2026-11-20,Tani Jaya Mekar,TH05,5,tepat,0,1
+2026-11-20,Gula Timur Lestari,TH06,2,tepat,0,1
+2026-11-20,Gudang Rantai Dingin Utama,FR06,1,tepat,0,1
+2026-11-20,Pembeli tanpa kontrak,FR16,1,tepat,0,1
+2026-11-20,Pembeli tanpa kontrak,GF02,1,tepat,0,1
+2026-11-20,Pembeli tanpa kontrak,GF03,1,tepat,0,1
+2026-11-20,Menara Sinyal Nusa,GF05,7,salah rak,8,0
+2026-11-21,Tani Jaya Mekar,TR10,4,tepat,0,1
+2026-11-21,Pembeli tanpa kontrak,TR15,1,tepat,0,1
+2026-11-21,Tani Jaya Mekar,TR16,1,tepat,0,1
+2026-11-21,Tani Jaya Mekar,TR19,1,tepat,0,1
+2026-11-21,Gula Timur Lestari,TF02,1,tepat,0,1
+2026-11-21,Gula Timur Lestari,TF04,2,salah rak,3,0
+2026-11-21,Tani Jaya Mekar,TF07,1,salah rak,4,0
+2026-11-21,Gula Timur Lestari,TF10,2,salah kirim,2,0
+2026-11-21,Pembeli tanpa kontrak,TF11,1,tepat,0,1
+2026-11-21,Pembeli tanpa kontrak,TF16,3,tepat,0,1
+2026-11-21,Kertas Brantas,FR01,2,tepat,0,1
+2026-11-21,Pembeli tanpa kontrak,FB10,1,tepat,0,1
+2026-11-21,Pembeli tanpa kontrak,GF01,1,tepat,0,1
+2026-11-21,Menara Sinyal Nusa,GF06,1,tepat,0,1
+2026-11-21,Menara Sinyal Nusa,GF08,2,tepat,0,1
+2026-11-21,Pembeli tanpa kontrak,GF10,3,tepat,0,1
+2026-11-21,Menara Sinyal Nusa,GF11,1,salah rak,2,0
+2026-11-21,Pembeli tanpa kontrak,GF13,2,tepat,0,1

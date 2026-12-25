@@ -1,0 +1,36 @@
+{
+"dihitung": 35,
+"berbeda": 28,
+"muncul": 5,
+"berubah": 10,
+"nilai_koreksi_juta": 125.4,
+"pesan_sebelum": 52,
+"pesan_sesudah": 55,
+"barang_muncul": [
+[
+"TR09",
+"Pelat samping rotary tipe A",
+0
+],
+[
+"FR04",
+"Silinder rem roda tipe A",
+0
+],
+[
+"FB05",
+"Sakelar kunci tipe A",
+0
+],
+[
+"GF02",
+"Filter solar genset tipe A",
+0
+],
+[
+"GF09",
+"Saringan udara genset tipe A",
+1
+]
+]
+}

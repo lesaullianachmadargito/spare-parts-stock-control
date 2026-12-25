@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kendali stok suku cadang: rak yang kosong di balik angka</title>
+<meta name="description" content="Stok 136 suku cadang traktor, forklift, dan genset: selisih catatan dan rak, stok tua, pemenuhan kontrak, uji hitung bergilir, dan penerapan di Odoo 18. Data fiktif.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<section id="atas">
+  <h1>Komputer bilang ada. Raknya kosong.</h1>
+  <div class="kolom"><p class="lead">Dalam 26 minggu, 325 dari 3.846 baris pesanan suku cadang terlambat dikirim. Lebih dari separuhnya, 170 baris, terlambat saat sistem menyatakan barangnya tersedia.</p><p>Tekan sakelar di bawah untuk membandingkan catatan dengan isi rak. Tekan satu kotak untuk melihat barangnya. Gudang ini menyimpan 136 suku cadang traktor, forklift, dan genset. Perusahaan dan datanya fiktif.</p></div>
+  <div class="atur"><div class="saklar" role="group" aria-label="Sumber angka"><button aria-pressed="true" data-m="0">Menurut sistem</button><button aria-pressed="false" data-m="1">Yang ada di rak</button></div><p id="hitung" aria-live="polite"></p></div>
+  <div class="gudang"><div class="gulir"><div id="rak"></div></div><aside id="label" aria-live="polite"></aside></div>
+</section>
+<section id="sebab">
+  <h2>Menambah stok hanya menjawab separuh masalah</h2>
+  <div class="kolom"><p class="lead">155 baris terlambat karena barang memang habis. Sisanya terjadi karena catatan salah.</p><p>Stok hantu berarti sistem mencatat barang yang sudah tidak ada. Salah rak berarti barangnya ada, tetapi tidak ditemukan saat dibutuhkan. Hanya 37% barang yang jumlahnya sama antara sistem dan rak.</p></div>
+  <div class="gulir"><div id="gsebab"></div></div>
+</section>
+<section id="pilihan">
+  <h2>Hitung rak bergilir setara dengan stok tambahan Rp180 juta</h2>
+  <div class="kolom"><p class="lead">Lima cara dicoba masing-masing 40 kali untuk 26 minggu berikutnya.</p><p>Saran saya: mulai dengan menghitung rak bergilir. Barang kelas A dihitung tiap empat minggu, kelas B tiap delapan minggu, kelas C dua kali setahun. Petugas malah lebih hemat waktu, karena jarang mencari barang yang hilang. Sesudah catatannya benar, baru batas pesan diubah menurut waktu kirim pemasok.</p></div>
+  <div class="gulir"><div id="guji"></div></div>
+</section>
+<section id="kontrak">
+  <h2>Dua kontrak forklift paling jauh dari janji</h2>
+  <p class="lead">Batas kirimnya satu hari kerja, sementara suku cadangnya datang dari pemasok dalam satu sampai lima minggu.</p>
+  <div class="gulir"><table id="tkontrak"></table></div>
+</section>
+<section id="tua">
+  <h2>Rp304 juta tertahan di barang yang tidak bergerak setahun</h2>
+  <div class="kolom"><div><p class="lead">Ada 21 barang seperti itu, semuanya untuk mesin model lama.</p><p>Urutan yang saya sarankan: tawarkan kembali ke pemasok, jual ke bengkel yang masih merawat model lama dengan potongan 35%, lalu hapus buku sisanya. Potongan itu mengembalikan sekitar Rp165 juta, cukup untuk membayar stok barang cepat habis.</p></div><div class="gulir"><table id="ttua"></table></div></div>
+</section>
+<section id="odoo">
+  <h2>Dicoba di Odoo: lima barang ternyata harus dipesan</h2>
+  <div class="kolom"><p class="lead">Saya memasang Odoo 18 di komputer sendiri dan memuat gudang ini: 136 barang, 159 lokasi rak, 39 pesanan pembelian, dan batas pesan untuk setiap barang.</p><p>Lalu 35 barang kelas A dihitung. Jumlah 28 barang berbeda dari catatan, senilai Rp125 juta. Setelah dibetulkan, lima barang yang semula dianggap cukup masuk ke daftar pesan. Sebelum dipakai, saran jumlah pesanan dari Odoo saya hitung ulang secara terpisah, dan hasilnya sama untuk semua barang.</p></div>
+  <div class="layar"><figure class="lebar"><img src="img/hitung-rak.jpg" width="1360" height="800" alt="Layar hitung stok Odoo dengan jumlah terhitung dan selisih per rak"><figcaption>Hitung rak. TR09 tercatat 18, yang ada 8. TR16 tercatat 20, yang ada 7.</figcaption></figure><figure><img src="img/riwayat-koreksi.jpg" width="1360" height="800" loading="lazy" alt="Riwayat pergerakan stok hasil hitung bergilir"><figcaption>Setiap koreksi tersimpan dengan tanggal dan alasannya, jadi bisa ditelusuri.</figcaption></figure><figure><img src="img/pesanan-pembelian.jpg" width="1360" height="800" loading="lazy" alt="Daftar pesanan pembelian di Odoo"><figcaption>55 barang yang perlu dipesan menjadi delapan pesanan, satu untuk tiap pemasok.</figcaption></figure><figure><img src="img/pengiriman.jpg" width="1360" height="800" loading="lazy" alt="Surat pengiriman WH/OUT/00001 berstatus selesai"><figcaption>Pesanan pelanggan pertama dikirim lengkap dan stoknya berkurang di rak yang benar.</figcaption></figure></div>
+</section>
+<section id="berkas" class="kolom">
+  <div><h2>Berkas</h2><ul><li><a href="files/buku-kerja-stok.xlsx">Buku kerja stok</a>: batas pesan, jadwal hitung bergilir, umur stok, dan pemenuhan kontrak; 3.860 rumus</li><li><a href="sql/angka.sql">Kueri SQL</a> untuk semua angka di halaman ini</li><li><a href="data/barang.csv">Data 136 barang</a> dan <a href="data/baris_pesanan.csv">3.846 baris pesanan</a></li><li>Skrip Odoo: <a href="odoo/muat_odoo.py">memuat gudang</a>, <a href="odoo/hitung_bergilir.py">hitung bergilir</a>, <a href="odoo/pesan_dan_kirim.py">pesan dan kirim</a></li><li><a href="https://github.com/lesaullianachmadargito/spare-parts-stock-control">Kode sumber dan simulasi</a></li></ul></div>
+  <div><h2>Batasan</h2><p>Pesanan, harga, dan tingkat kesalahan catatan adalah anggapan dalam simulasi. Karena itu persentasenya tidak berlaku untuk gudang lain. Yang bisa dipakai ulang adalah cara membacanya: pisahkan keterlambatan karena stok habis dari keterlambatan karena catatan salah, sebelum memutuskan membeli lebih banyak.</p><p>Les' Aullian Achmad Argito, Desember 2026. <a href="https://lesaullianachmadargito.github.io/">Portofolio lain</a></p></div>
+</section>
+</main>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

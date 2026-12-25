@@ -1,0 +1,16 @@
+{
+"barang_dipesan": 55,
+"pesanan_baru": 8,
+"draf": 8,
+"nilai_draf_juta": 492.2,
+"terima": [
+"WH/IN/00004",
+"Pemasok forklift, roda, rem, dan rantai",
+"done"
+],
+"kirim": [
+"WH/OUT/00001",
+"Tani Jaya Mekar",
+"done"
+]
+}

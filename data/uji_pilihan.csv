@@ -1,0 +1,6 @@
+pilihan,tepat_rata,tepat_p5,tepat_p95,gagal_stok_habis,gagal_stok_hantu,gagal_salah_rak,catatan_benar,nilai_stok_juta,jam_per_minggu,ongkos_mendadak_juta
+Cara sekarang,0.912,0.9048,0.9197,0.0383,0.0191,0.0306,0.3634,1076.6,3.52,193.6
+Semua stok ditambah 15%,0.9319,0.9252,0.9397,0.0256,0.013,0.0295,0.3382,1257.4,2.8,146.6
+Batas pesan menurut waktu kirim,0.933,0.9258,0.9416,0.0175,0.0182,0.0313,0.3471,1254.8,3.56,114.0
+Hitung rak bergilir,0.9347,0.9265,0.9412,0.042,0.0056,0.0177,0.7871,1088.8,2.47,174.4
+Hitung bergilir dan batas pesan baru,0.9589,0.9529,0.964,0.0195,0.0039,0.0177,0.7772,1273.3,2.28,94.9
