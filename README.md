@@ -7,7 +7,7 @@ Stok 136 suku cadang traktor, forklift, dan genset selama 26 minggu: 3.846 baris
 ## Temuan
 
 - 325 baris terlambat. 170 di antaranya terlambat saat sistem menyatakan barangnya ada.
-- Catatan sistem sama dengan isi rak hanya untuk 37% barang.
+- Isi rak sama dengan catatan hanya untuk 31% barang, atau 37% bila barang yang tersimpan di rak lain ikut dihitung.
 - Dalam 40 kali percobaan, menghitung rak bergilir menaikkan ketepatan dari 91,2% ke 93,5%. Menambah semua stok 15% hanya mencapai 93,2% dan menahan Rp180 juta lebih banyak.
 - Hitung bergilir ditambah batas pesan baru mencapai 95,9%.
 
